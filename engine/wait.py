@@ -26,6 +26,7 @@ class Table:
         self._open: dict = {}  # ask id -> ask
         self._outstanding: dict = {}  # window id -> number of asks not yet answered
         self._windows_opened = 0
+        self._answers: dict = {}  # window id -> [(seat, card, play), ...] in answer order
 
     @classmethod
     def replay(cls, log: EventLog) -> "Table":
@@ -40,7 +41,14 @@ class Table:
             elif event["type"] == "WINDOW_ANSWERED":
                 table._open.pop(event["ask"], None)
                 table._outstanding[event["window"]] -= 1
+                table._answers.setdefault(event["window"], []).append(
+                    (event["seat"], event["card"], event["play"])
+                )
         return table
+
+    def answers(self, window: int) -> list:
+        """What each asked seat answered in this window: [(seat, card, play)], in answer order."""
+        return list(self._answers.get(window, []))
 
     def open_window(self, about: dict, asks: list) -> int | None:
         """Hold an ask for each seat in `asks`. Returns the window id, or None if nobody is asked."""
@@ -85,6 +93,7 @@ class Table:
             play=play,
         )
         del self._open[ask_id]
+        self._answers.setdefault(ask["window"], []).append((seat, ask["card"], play))
         self._outstanding[ask["window"]] -= 1
         if self._outstanding[ask["window"]] == 0:
             self.log.append("WINDOW_CLOSED", window=ask["window"])

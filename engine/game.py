@@ -20,6 +20,7 @@ from dataclasses import dataclass, field
 from engine.deeds import Deed, DeedTable
 from engine.event_log import EventLog
 from engine.movement import Position, move
+from engine.windows import open_window
 
 _BOARD = "main"
 # The speed die: 1, 2 and 3 pips, Mr. Monopoly twice, and the Bus (SpeedDieFaces.png). A roll of
@@ -59,7 +60,15 @@ class Game:
         starting_cash: int,
         board=None,
         start=None,
+        table=None,
+        hands=None,
+        cards=None,
     ):
+        self.table = table
+        self.hands = hands if hands is not None else {}
+        self.cards = cards if cards is not None else {}
+        self.bank_paid = 0  # rent the Bank paid an owner (Check Fraud); the books subtract it
+        self.pending_rent = None
         self.log = log
         self.deeds = deeds
         self.board = board
@@ -84,6 +93,11 @@ class Game:
         game.log = log
         game.deeds = deeds
         game.board = board
+        game.table = None
+        game.hands = {}
+        game.cards = {}
+        game.bank_paid = 0
+        game.pending_rent = None
         game.seats = []
         game.cash = {}
         game.positions = {}
@@ -113,6 +127,9 @@ class Game:
             elif kind == "RENT_PAID":
                 game.cash[event["payer"]] -= event["amount"]
                 game.cash[event["payee"]] += event["amount"]
+            elif kind == "RENT_PAID_BY_BANK":
+                game.cash[event["payee"]] += event["amount"]
+                game.bank_paid += event["amount"]
         return game
 
     def move_seat(self, seat: str, rng=None, choose_lane=None) -> Landing:
@@ -245,15 +262,58 @@ class Game:
         self.log.append("PROPERTY_BOUGHT", seat=seat, deed=deed.name, price=deed.price)
         return "bought"
 
-    def pay_rent(self, payer: str, square) -> None:
+    def pay_rent(self, payer: str, square) -> str | None:
+        """Owe rent. Returns None (nothing owed), "paid", or "waiting" (a seat holds a card that
+        could answer it; no money moves until `settle_rent`)."""
         due = self.deeds.rent_due(square)
         if due.owner is None or due.owner == payer or due.amount == 0:
-            return
-        if self.cash[payer] < due.amount:
+            return None
+        if self.pending_rent is not None:
+            raise GameError("a rent is already waiting to be settled")
+        if self.table is not None:
+            event = {"type": "RENT_OWED", "payer": payer, "payee": due.owner, "amount": due.amount}
+            window = self.table.open_window(event, open_window(event, self.hands, self.cards))
+            if window is not None:
+                self.pending_rent = {"window": window, "payer": payer, "payee": due.owner,
+                                     "amount": due.amount}
+                return "waiting"
+        self._collect(payer, due.owner, due.amount)
+        return "paid"
+
+    def _collect(self, payer: str, payee: str, amount: int) -> None:
+        if self.cash[payer] < amount:
             raise GameError(
-                f"{payer} holds {self.cash[payer]} and owes {due.amount}: the obligation record is "
+                f"{payer} holds {self.cash[payer]} and owes {amount}: the obligation record is "
                 "not built yet, so this is refused and not silently clipped"
             )
-        self.cash[payer] -= due.amount
-        self.cash[due.owner] += due.amount
-        self.log.append("RENT_PAID", payer=payer, payee=due.owner, amount=due.amount)
+        self.cash[payer] -= amount
+        self.cash[payee] += amount
+        self.log.append("RENT_PAID", payer=payer, payee=payee, amount=amount)
+
+    def settle_rent(self) -> str:
+        """Apply the answers to the waiting rent. The first card played decides; none played pays."""
+        pending = self.pending_rent
+        if pending is None:
+            raise GameError("no rent is waiting")
+        if self.table.blocked():
+            raise GameError("a seat has not answered yet")
+        payer, payee, amount = pending["payer"], pending["payee"], pending["amount"]
+        played = [(seat, card) for seat, card, play in self.table.answers(pending["window"]) if play]
+        if not played:
+            self.pending_rent = None
+            self._collect(payer, payee, amount)
+            return "paid"
+        seat, card = played[0]
+        if card == "sh_rent_dodge":
+            self.log.append("RENT_AVOIDED", payer=payer, payee=payee, amount=amount, card=card)
+            outcome = "avoided"
+        elif card == "sb_check_fraud":
+            self.cash[payee] += amount
+            self.bank_paid += amount
+            self.log.append("RENT_PAID_BY_BANK", payee=payee, payer=payer, amount=amount, card=card)
+            outcome = "bank_paid"
+        else:
+            raise GameError(f"the effect of {card!r} is not built yet; nothing was moved")
+        self.hands[seat].remove(card)
+        self.pending_rent = None
+        return outcome
