@@ -127,6 +127,9 @@ class Game:
             elif kind == "RENT_PAID":
                 game.cash[event["payer"]] -= event["amount"]
                 game.cash[event["payee"]] += event["amount"]
+            elif kind == "RENT_STOLEN":
+                game.cash[event["payer"]] += event["amount"]
+                game.bank_paid += event["amount"]
             elif kind == "RENT_PAID_BY_BANK":
                 game.cash[event["payee"]] += event["amount"]
                 game.bank_paid += event["amount"]
@@ -327,6 +330,12 @@ class Game:
         if card == "sh_rent_dodge":
             self.log.append("RENT_AVOIDED", payer=payer, payee=payee, amount=amount, card=card)
             outcome = "avoided"
+        elif card == "ch_cunning_disguise":
+            # CHECK: wording cut on the card picture; see tests/test_cunning_disguise.py
+            self.cash[payer] += amount
+            self.bank_paid += amount
+            self.log.append("RENT_STOLEN", payer=payer, payee=payee, amount=amount, card=card)
+            outcome = "stolen"
         elif card == "sb_check_fraud":
             self.cash[payee] += amount
             self.bank_paid += amount
