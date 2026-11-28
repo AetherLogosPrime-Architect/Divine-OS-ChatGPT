@@ -290,8 +290,12 @@ class Game:
         self.cash[payee] += amount
         self.log.append("RENT_PAID", payer=payer, payee=payee, amount=amount)
 
-    def settle_rent(self) -> str:
-        """Apply the answers to the waiting rent. The first card played decides; none played pays."""
+    def settle_rent(self, target: str | None = None) -> str:
+        """Apply the answers to the waiting rent. The first card played decides; none played pays.
+
+        `target` is the seat a played Deflect Rent names. Returns "waiting" when the named seat
+        holds a rent card of its own and so gets a window: the rent stays pending until it is
+        answered, and `settle_rent()` is called again."""
         pending = self.pending_rent
         if pending is None:
             raise GameError("no rent is waiting")
@@ -302,8 +306,24 @@ class Game:
         if not played:
             self.pending_rent = None
             self._collect(payer, payee, amount)
-            return "paid"
+            return "deflected" if pending.get("deflected") else "paid"
         seat, card = played[0]
+        if card == "ch_deflect_rent":
+            if target is None:
+                raise GameError("Deflect Rent needs a seat to name; nothing was moved")
+            if target not in self.seats or target in (payer, payee):
+                raise GameError(f"{target!r} cannot be named: not the payer and not the owner")
+            self.hands[seat].remove(card)
+            self.log.append("RENT_DEFLECTED", payer=payer, target=target, payee=payee, amount=amount)
+            event = {"type": "RENT_OWED", "payer": target, "payee": payee, "amount": amount}
+            window = self.table.open_window(event, open_window(event, self.hands, self.cards))
+            if window is not None:
+                self.pending_rent = {"window": window, "payer": target, "payee": payee,
+                                     "amount": amount, "deflected": True}
+                return "waiting"
+            self.pending_rent = None
+            self._collect(target, payee, amount)
+            return "deflected"
         if card == "sh_rent_dodge":
             self.log.append("RENT_AVOIDED", payer=payer, payee=payee, amount=amount, card=card)
             outcome = "avoided"
