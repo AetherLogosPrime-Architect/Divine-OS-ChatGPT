@@ -1,0 +1,10 @@
+# Someone else's work, downloaded for Dad's private table: never versioned, never pushed.
+assets_original/
+rulebook_main.txt
+rulebook_pyramid.txt
+
+# Working files
+__pycache__/
+.pytest_cache/
+.benchmarks/
+*.pyc
