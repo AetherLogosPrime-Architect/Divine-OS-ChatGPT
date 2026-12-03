@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Insane Monopoly pieces</title>
+<style>
+  :root { --bg:#14171c; --ink:#e8ecf1; --muted:#98a2b0; --board:#b0e6cc; }
+  body { margin:0; padding:24px 16px; background:var(--bg); color:var(--ink); font:15px/1.4 system-ui, sans-serif; }
+  h1 { font-size:18px; margin:0 0 4px; } h2 { font-size:15px; margin:22px 0 8px; } p { color:var(--muted); margin:0 0 14px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(160px, 1fr)); gap:14px; }
+  .card { background:#1d222a; border:1px solid #323a46; border-radius:8px; padding:12px; text-align:center; }
+  .card svg { width:96px; height:96px; }
+  .strip { background:var(--board); border-radius:6px; margin-top:8px; padding:6px 4px; display:flex; flex-wrap:wrap; justify-content:center; }
+  .strip svg { width:30px; height:30px; }
+  .swatches { display:flex; flex-wrap:wrap; gap:10px; }
+  .sw { display:flex; align-items:center; gap:6px; } .sw i { width:18px; height:18px; border-radius:50%; border:2px solid #fff; display:block; }
+  .cats { display:flex; gap:14px; flex-wrap:wrap; } .cats .card { width:190px; } .pair { display:flex; justify-content:center; gap:8px; }
+  .pair svg { width:80px; height:80px; } .on-board { background:var(--board); border-radius:6px; padding:6px 0; margin-bottom:8px; }
+</style>
+</head>
+<body>
+<h1>The pieces</h1>
+<p>Hand-drawn for this game. Ten pieces, ten player colours (the game seats up to ten), and two special walkers.</p>
+<div class="swatches" id="swatches"></div>
+<h2>Each piece in all ten colours, on the board's green</h2>
+<div class="grid" id="grid"></div>
+<h2>The two cats: sitting when stationary, walking while they move</h2>
+<div class="cats" id="cats"></div>
+<script src="tokens.js"></script>
+<script>
+document.getElementById("swatches").innerHTML =
+  PLAYER_COLOURS.map(c => `<span class="sw"><i style="background:${c.hex}"></i>${c.name}</span>`).join("");
+const grid = document.getElementById("grid");
+TOKENS.forEach((t, i) => {
+  const card = document.createElement("div"); card.className = "card";
+  card.innerHTML = `${tokenSvg(t.id, PLAYER_COLOURS[i % 10].hex)}<div>${t.name}</div>` +
+    `<div class="strip">${PLAYER_COLOURS.map(c => tokenSvg(t.id, c.hex)).join("")}</div>`;
+  grid.appendChild(card);
+});
+const cats = document.getElementById("cats");
+SPECIAL.forEach(s => {
+  const card = document.createElement("div"); card.className = "card";
+  card.innerHTML = `<div class="on-board pair">${tokenSvg(s.id, null, "sit")}${tokenSvg(s.id, null, "walk")}</div>` +
+    `<div>${s.name}</div><div style="color:#98a2b0">sitting, then walking</div>`;
+  cats.appendChild(card);
+});
+</script>
+</body>
+</html>

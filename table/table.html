@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Insane Monopoly table</title>
+<style>
+  :root { --bg:#14171c; --panel:#1d222a; --ink:#e8ecf1; --muted:#98a2b0; --line:#323a46; --accent:#ffd33d; }
+  * { box-sizing: border-box; }
+  html, body { margin:0; height:100%; background:var(--bg); color:var(--ink);
+    font:15px/1.4 system-ui, "Segoe UI", sans-serif; }
+  #app { display:flex; height:100%; }
+  #stage { position:relative; flex:1; overflow:hidden; cursor:grab; touch-action:none; }
+  #stage.drag { cursor:grabbing; }
+  #world { position:absolute; left:0; top:0; transform-origin:0 0; }
+  #board { display:block; user-select:none; -webkit-user-drag:none; }
+  .token { position:absolute; transform:translate(-50%,-50%); pointer-events:none; filter:drop-shadow(0 2px 2px #000b); }
+  .token svg { width:100%; height:100%; display:block; }
+  .mini { width:22px; height:22px; flex:none; } .mini svg { width:100%; height:100%; display:block; }
+  #hover { position:absolute; border:3px solid var(--accent); background:#ffd33d33; pointer-events:none; display:none; }
+  #side { width:290px; background:var(--panel); border-left:1px solid var(--line); padding:14px 16px; overflow:auto; }
+  #side h1 { font-size:16px; margin:0 0 4px; }
+  #side p { color:var(--muted); margin:0 0 12px; }
+  #info { padding:10px; background:var(--bg); border:1px solid var(--line); border-radius:6px; min-height:56px; }
+  .who { display:flex; align-items:center; gap:8px; margin:6px 0; }
+  .dot { width:14px; height:14px; border-radius:50%; border:2px solid #fff; flex:none; }
+  .away { color:var(--accent); font-style:normal; }
+  .tabs { display:flex; gap:6px; margin-bottom:12px; }
+  button { background:#2b3340; color:var(--ink); border:1px solid var(--line); border-radius:6px; padding:6px 10px; cursor:pointer; }
+  button:hover { background:#36404f; }
+  .tabs button[aria-pressed="true"] { border-color:var(--accent); color:var(--accent); }
+  @media (max-width: 760px) { #app { flex-direction:column; } #side { width:auto; border-left:0; border-top:1px solid var(--line); max-height:38%; } }
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="stage"><div id="world"><img id="board" alt="Insane Monopoly board"><div id="hover"></div></div></div>
+  <aside id="side">
+    <h1>Insane Monopoly</h1>
+    <div class="tabs" id="tabs">
+      <button data-board="main" aria-pressed="true">Main board</button>
+      <button data-board="second" aria-pressed="false">Second board</button>
+      <button data-board="jail" aria-pressed="false">Jail board</button>
+    </div>
+    <p>Wheel to zoom, drag to move. Hover any square to see which lane and number the referee calls it.</p>
+    <div id="info">Hover a square.</div>
+    <h1 style="margin-top:16px">Demo tokens</h1>
+    <p>Not a real game. They only show that a token can sit on any square by its board, lane and number.</p>
+    <div id="who"></div>
+    <button id="step">Move everyone 5 squares</button> <button id="fit">Fit to window</button>
+  </aside>
+</div>
+<script src="tokens.js"></script>
+<script>
+const RING_NOTE = "Rings count from the outside in. Square 0 of every ring is its bottom-right corner, then clockwise.";
+const PICTURES = {main: "../assets_original/MainBoard.png", second: "../assets_original/SecondBoard.png",
+                  jail: "../assets_original/JailBoard.png"};
+const PLAYERS = [
+  {name: "Dad", colour: PLAYER_COLOURS[0].hex, piece: "hat", board: "main", lane: "outer", index: 0},
+  {name: "Aria", colour: PLAYER_COLOURS[1].hex, piece: "car", board: "second", lane: "outer", index: 0},
+  {name: "Aether", colour: PLAYER_COLOURS[2].hex, piece: "thimble", board: "main", lane: "outer", index: 0},
+  {name: "Black cat (walks backwards)", piece: "blackcat", special: true, pose: "sit", board: "main", lane: "outer", index: 20},
+];
+let squares = {}, lens = {}, board = "main", scale = 1, panX = 0, panY = 0, size = 0;
+const stage = document.getElementById("stage"), world = document.getElementById("world");
+const img = document.getElementById("board"), hover = document.getElementById("hover"), info = document.getElementById("info");
+
+function apply() { world.style.transform = `translate(${panX}px,${panY}px) scale(${scale})`; }
+function fit() {
+  const s = Math.min(stage.clientWidth, stage.clientHeight) - 20;
+  scale = s / size; panX = (stage.clientWidth - size * scale) / 2; panY = (stage.clientHeight - size * scale) / 2; apply();
+}
+function key(b, lane, i) { return `${b}:${lane}:${i}`; }
+function place(p, slot) {
+  const sq = squares[key(p.board, p.lane, p.index)];
+  const spread = [[-0.22, -0.18], [0.22, -0.18], [0, 0.2]][slot % 3];
+  const w = sq.box[2] - sq.box[0], h = sq.box[3] - sq.box[1];
+  return [(sq.centre[0] + spread[0] * w) * size, (sq.centre[1] + spread[1] * h) * size];
+}
+function drawTokens() {
+  document.querySelectorAll(".token").forEach(t => t.remove());
+  const who = document.getElementById("who"); who.innerHTML = "";
+  PLAYERS.forEach((p, i) => {
+    if (p.board === board) {
+      const [x, y] = place(p, i), d = size * 0.034, t = document.createElement("div");
+      t.className = "token";
+      Object.assign(t.style, {left: x + "px", top: y + "px", width: d + "px", height: d + "px"});
+      t.innerHTML = tokenSvg(p.piece, p.colour, p.pose);
+      world.appendChild(t);
+    }
+    const r = document.createElement("div"); r.className = "who";
+    const elsewhere = p.board === board ? "" : ` <em class="away">(on the ${p.board} board, not this one)</em>`;
+    r.innerHTML = `<span class="mini">${tokenSvg(p.piece, p.colour, p.pose)}</span><span>${p.name}: ${p.board} board, ${p.lane} ring, square ${p.index}${elsewhere}</span>`;
+    who.appendChild(r);
+  });
+}
+function squareAt(fx, fy) {
+  for (const lane of Object.keys(lens[board]).reverse()) {   // inner rings first, so they are reachable
+    for (let i = 0; i < lens[board][lane]; i++) {
+      const b = squares[key(board, lane, i)].box;
+      if (fx >= b[0] && fx < b[2] && fy >= b[1] && fy < b[3]) return [lane, i];
+    }
+  }
+  return null;
+}
+function showBoard(b) {
+  board = b;
+  document.querySelectorAll("#tabs button").forEach(x => x.setAttribute("aria-pressed", String(x.dataset.board === b)));
+  hover.style.display = "none"; info.textContent = "Hover a square.";
+  img.onload = () => { size = 1932; img.style.width = size + "px"; world.style.width = world.style.height = size + "px";
+    drawTokens(); fit(); requestAnimationFrame(() => requestAnimationFrame(fit)); };
+  img.src = PICTURES[b];
+}
+stage.addEventListener("wheel", e => {
+  e.preventDefault();
+  const r = stage.getBoundingClientRect(), mx = e.clientX - r.left, my = e.clientY - r.top;
+  const f = e.deltaY < 0 ? 1.15 : 1 / 1.15, ns = Math.min(Math.max(scale * f, 0.15), 3);
+  panX = mx - (mx - panX) * (ns / scale); panY = my - (my - panY) * (ns / scale); scale = ns; apply();
+}, {passive: false});
+let drag = null;
+stage.addEventListener("pointerdown", e => { drag = {x: e.clientX, y: e.clientY, px: panX, py: panY}; stage.classList.add("drag"); stage.setPointerCapture(e.pointerId); });
+stage.addEventListener("pointerup", () => { drag = null; stage.classList.remove("drag"); });
+stage.addEventListener("pointermove", e => {
+  if (drag) { panX = drag.px + e.clientX - drag.x; panY = drag.py + e.clientY - drag.y; apply(); return; }
+  const r = world.getBoundingClientRect();
+  const fx = (e.clientX - r.left) / (size * scale), fy = (e.clientY - r.top) / (size * scale);
+  const sq = fx >= 0 && fx < 1 && fy >= 0 && fy < 1 ? squareAt(fx, fy) : null;
+  if (!sq) { hover.style.display = "none"; info.textContent = "Hover a square."; return; }
+  const b = squares[key(board, sq[0], sq[1])].box;
+  Object.assign(hover.style, {display: "block", left: b[0] * size + "px", top: b[1] * size + "px",
+    width: (b[2] - b[0]) * size + "px", height: (b[3] - b[1]) * size + "px"});
+  info.innerHTML = `<b>${board}</b> board, <b>${sq[0]}</b> ring, square <b>${sq[1]}</b> of ${lens[board][sq[0]]}` +
+    `<br><span style="color:var(--muted)">${RING_NOTE}</span>`;
+});
+document.getElementById("step").onclick = () => {
+  const len = p => lens[p.board][p.lane];
+  PLAYERS.forEach((p, i) => {
+    if (p.special) { p.pose = "walk"; p.index = (p.index - 5 + len(p)) % len(p); }   // the cat walks backwards
+    else p.index = (p.index + 5 + i) % len(p);
+  });
+  drawTokens();
+  setTimeout(() => { PLAYERS.forEach(p => { if (p.special) p.pose = "sit"; }); drawTokens(); }, 1500);
+};
+document.getElementById("fit").onclick = fit;
+document.querySelectorAll("#tabs button").forEach(x => x.onclick = () => showBoard(x.dataset.board));
+window.addEventListener("resize", fit);
+
+fetch("squares.json").then(r => r.json()).then(data => {
+  squares = data;
+  for (const k of Object.keys(data)) { const [b, lane] = k.split(":"); (lens[b] ||= {})[lane] = (lens[b][lane] || 0) + 1; }
+  showBoard("main");
+});
+</script>
+</body>
+</html>
