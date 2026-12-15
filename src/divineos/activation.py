@@ -129,6 +129,7 @@ def inspect_local_activation(*, start: Path | None = None) -> ActivationReport:
 
     if health.readable:
         with read_connection(provenance.database) as conn:
+            checks.append(_delivery_check(conn))
             row = conn.execute(
                 "SELECT seq FROM events WHERE kind = 'session.handoff' ORDER BY seq DESC LIMIT 1"
             ).fetchone()
@@ -213,3 +214,33 @@ def _finish_static_checks(repo: Path, checks: list[Check]) -> ActivationReport:
         )
     )
     return ActivationReport(tuple(checks))
+
+
+def _delivery_check(conn) -> Check:
+    """Report recorded evidence only. Local callers can also supply hook payloads."""
+    label = "Current session"
+    session = os.environ.get("CODEX_SESSION_ID", "").strip()
+    if not session:
+        return Check("UNKNOWN", label, "No session ID available")
+    replies = set()
+    for row in conn.execute(
+        "SELECT payload_json FROM events WHERE kind = 'history.observed' ORDER BY seq DESC"
+    ):
+        payload = json.loads(row[0])
+        request = payload["request"]
+        if payload["source"] != "codex-hook" or request["session_id"] != session:
+            continue
+        event = request["hook_event_name"]
+        turn = request.get("turn_id")
+        if turn is not None and not isinstance(turn, str):
+            continue
+        if event == "Stop" and isinstance(request.get("last_assistant_message"), str):
+            if request["last_assistant_message"].strip():
+                replies.add(turn)
+        if event == "UserPromptSubmit" and isinstance(request.get("prompt"), str):
+            if not request["prompt"].strip():
+                continue
+            if turn in replies:
+                return Check("OBSERVED", label, "Prompt and reply records found; origin unproved")
+            return Check("PENDING", label, "Latest prompt has no following reply on record")
+    return Check("MISSING", label, "No prompt recorded for this session")

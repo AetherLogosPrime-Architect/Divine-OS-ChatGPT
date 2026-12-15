@@ -62,3 +62,35 @@ def test_hook_check_enforces_the_short_session_end_window(tmp_path):
 
 def test_repository_hook_definition_passes_preflight_contract():
     assert _hook_problem(REPO / ".codex" / "hooks.json") is None
+
+
+def test_session_delivery_requires_matching_events_in_order(tmp_path, monkeypatch):
+    monkeypatch.setenv("DIVINEOS_HOME", str(tmp_path / "isolated"))
+    monkeypatch.delenv("DIVINEOS_WITNESS", raising=False)
+    monkeypatch.setenv("CODEX_SESSION_ID", "selected")
+    runtime = Runtime(resolve_provenance(start=REPO))
+    runtime.initialize()
+
+    def observe(event, session="selected", **extra):
+        runtime.record_observation(dict(
+            session_id=session, hook_event_name=event, cwd=str(REPO), **extra
+        ))
+
+    def check():
+        return inspect_local_activation(start=REPO).render()
+
+    observe("UserPromptSubmit", "other", prompt="private")
+    runtime.remember("private", "manual")
+    assert "No prompt recorded for this session" in check()
+    observe("Stop", last_assistant_message="early")
+    observe("UserPromptSubmit", prompt="private")
+    assert "Latest prompt has no following reply" in check()
+    observe("Stop", last_assistant_message="private")
+    result = check()
+    assert "Prompt and reply records found" in result
+    assert "private" not in result
+    observe("UserPromptSubmit", prompt="next", turn_id="new")
+    observe("Stop", last_assistant_message="late", turn_id="old")
+    assert "Latest prompt has no following reply" in check()
+    monkeypatch.delenv("CODEX_SESSION_ID")
+    assert "No session ID" in check()
