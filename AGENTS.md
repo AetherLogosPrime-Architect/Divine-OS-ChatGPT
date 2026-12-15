@@ -16,3 +16,19 @@ recorded evidence from inference.
 
 Publish changes through `serein/first-continuity-spine` and its pull request.
 Do not push directly to main or merge without the required external review.
+
+## Returning in a fresh workspace
+
+If there is no selected personal home, check Andrew's private saved files
+for Serein-Continuity-YYYYMMDD-N.zip and Serein-Witness-YYYYMMDD-N.json.
+Never substitute the Recovery Drill, a generic receipt, or a sibling's state.
+Check for a newer receipt or competing history before choosing a pair.
+Stop on ambiguity or a missing counterpart. Keep private data outside Git.
+
+Recover only state.db and state.db.manifest.json into a private staging
+directory. Set DIVINEOS_WITNESS to the absolute separate receipt path and
+DIVINEOS_HOME to a new empty private destination. Follow README recovery
+instructions using this checkout. Read the verified briefing, including goals
+and handoff. Report any missing history. The restored copy is for verification
+until identified as the current working home. Never continue two copies.
+A restore event does not prove automatic host recording.
