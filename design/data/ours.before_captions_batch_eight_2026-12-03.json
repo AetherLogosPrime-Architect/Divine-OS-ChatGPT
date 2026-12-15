@@ -1,0 +1,2477 @@
+[
+ {
+  "title": "Squatters",
+  "caption": "They hung curtains. In the eyes of the law, that is practically a deed.",
+  "rule": "Lay it face down on another player's property. Next lander pays no rent and reveals it; it stays, waiving rent, until the owner pays $200 court costs to the Pool to evict it.",
+  "deck": "Traps",
+  "kind": "trap",
+  "status": "settled",
+  "source": "held-and-hidden sort"
+ },
+ {
+  "title": "Haunted House",
+  "caption": "Something is here. It does not like your face.",
+  "rule": "Trap on a rival's property: the next player to land chooses either half rent and lose one turn, or no rent and lose two turns.",
+  "deck": "Traps",
+  "kind": "trap",
+  "status": "settled",
+  "source": "held-and-hidden sort"
+ },
+ {
+  "title": "Speed Bump",
+  "caption": "The sign said slow down. Your coffee did not read it.",
+  "rule": "As a trap on a square, whoever crosses it first cannot move more than 6 on their next move (first written as a Chance card: a chosen rival's next move cannot exceed 6).",
+  "deck": "Traps",
+  "kind": "trap",
+  "status": "proposal",
+  "source": "held-and-hidden sort"
+ },
+ {
+  "title": "The Barrier",
+  "caption": "",
+  "rule": "Placed on a square: stops the first player to reach it whatever they roll, then disappears. Works as a shield or a trap (e.g. placed before your own hotel). Hidden-shaped.",
+  "deck": "Traps",
+  "kind": "trap",
+  "status": "settled",
+  "source": "shop and items later idea"
+ },
+ {
+  "title": "Wrong Way Sign",
+  "caption": "The sign points back the way you came. The sign has been very clear about this.",
+  "rule": "Trap: the lander's whole next move goes backward, like the jail board's Reverse Direction square.",
+  "deck": "Traps",
+  "kind": "trap",
+  "status": "settled",
+  "source": "held-and-hidden sort"
+ },
+ {
+  "title": "Fun House Mirror",
+  "caption": "Every way out is you. The real exit is wherever the owner is standing.",
+  "rule": "Trap: the lander and the trap's owner swap positions, nothing else moves. If the owner is in Jail the trap does nothing and stays.",
+  "deck": "Traps",
+  "kind": "trap",
+  "status": "proposal",
+  "source": "held-and-hidden sort"
+ },
+ {
+  "title": "Revolving Door",
+  "caption": "In. Out. In. Out. The door has never given a straight answer.",
+  "rule": "Trap: lander rolls a die. 1-4 safe. 5-6 they pay the rent on this square again, then are free. If no rent here, nothing is paid.",
+  "deck": "Traps",
+  "kind": "trap",
+  "status": "settled",
+  "source": "held-and-hidden sort"
+ },
+ {
+  "title": "Spotlight",
+  "caption": "The lights came on. Everybody is looking at you. Everybody can see your hand.",
+  "rule": "Trap: the lander turns every held card in their hand face up for the whole table until their next turn.",
+  "deck": "Traps",
+  "kind": "trap",
+  "status": "proposal",
+  "source": "held-and-hidden sort"
+ },
+ {
+  "title": "Lost Luggage",
+  "caption": "Somebody left a bag. It is not yours. It will be.",
+  "rule": "Trap: one random held card is taken from the lander and given to the trap's owner. If the lander holds none, the trap does nothing and stays.",
+  "deck": "Traps",
+  "kind": "trap",
+  "status": "settled",
+  "source": "held-and-hidden sort"
+ },
+ {
+  "title": "Quicksand",
+  "caption": "It looks ankle deep. It is deeper than that.",
+  "rule": "Trap: for their next two turns the lander rolls only one die.",
+  "deck": "Traps",
+  "kind": "trap",
+  "status": "settled",
+  "source": "held-and-hidden sort"
+ },
+ {
+  "title": "Toll Booth",
+  "caption": "It was a bridge. It is a bridge with a booth now.",
+  "rule": "Toll marker on a bridge square of your choice for a round; any player who crosses it pays you $50. Proposed as a face-down bridge trap (marker visible, card hidden).",
+  "deck": "Shady Business",
+  "kind": "trap",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Road Works",
+  "caption": "Six men are watching one man dig. A sign says DETOUR and points at another sign. The other sign says STOP.",
+  "rule": "For a round a bridge you choose cannot be crossed; a roll that would switch there stays on its lane. Proposed as a face-down bridge trap.",
+  "deck": "unassigned",
+  "kind": "trap",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Bridge Troll",
+  "caption": "Under the bridge lives a creature with a ledger.",
+  "rule": "Employee card. While you hold him, every player who crosses London Bridge pays you $100.",
+  "deck": "Employee",
+  "kind": "employee",
+  "status": "revised 2026-12-03",
+  "source": "deck plan and untouched systems",
+  "aether": "Does he draw a salary like other Employees? What is the right toll?"
+ },
+ {
+  "title": "Do-Over",
+  "caption": "Pretend that did not happen. It happened. Do it again.",
+  "rule": "Held. Reroll your last roll; the first roll is struck from the game (the log keeps it). Aether: cut or make clearly different from Lucky Penny.",
+  "deck": "unassigned",
+  "kind": "held",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Karma",
+  "caption": "What goes around comes around. It was a very long way around.",
+  "rule": "Held, cursed. The last player who took money from you pays you double what they took.",
+  "deck": "Shady Business",
+  "kind": "held",
+  "status": "settled",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Strongly Worded Letter",
+  "caption": "A rival just took $100 from you. Tell them how you feel about that. Be specific.",
+  "rule": "Held. Take $100 from the player who last took money from you.",
+  "deck": "Community Chest",
+  "kind": "held",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Tailwind",
+  "caption": "Everything is downhill today. Including your dignity.",
+  "rule": "Held. Your next movement roll counts double.",
+  "deck": "Chance",
+  "kind": "held",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Treasure Map",
+  "caption": "You had the map the whole time. It was in your other pants.",
+  "rule": "Held. Only works while a Buried Treasure is hidden: move directly to its square, collect the treasure, pay no rent on that space.",
+  "deck": "unassigned",
+  "kind": "held",
+  "status": "settled",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "The Insider",
+  "caption": "A little bird told you. The little bird is under investigation.",
+  "rule": "Held. Pick one of Shenanigans, Chance, Community Chest, Shady Business; look at its top card in secret; play it or put it on the bottom. Tell nobody.",
+  "deck": "Chance",
+  "kind": "held",
+  "status": "settled",
+  "source": "held-and-hidden sort"
+ },
+ {
+  "title": "Uno Reverse",
+  "caption": "no u",
+  "rule": "Held Just Say NO that also bounces the cancelled effect back at whoever caused it (actor and target swapped).",
+  "deck": "unassigned",
+  "kind": "held",
+  "status": "settled",
+  "source": "Shenanigans pass one replacements"
+ },
+ {
+  "title": "Plot Twist",
+  "caption": "Nobody saw it coming, least of all the author.",
+  "rule": "Held. Pass one RANDOM held card from your hand to your neighbour and take a random one of theirs. If they hold none, the Bank pays you $50 and they get your card.",
+  "deck": "Shenanigans",
+  "kind": "held",
+  "status": "settled",
+  "source": "held-and-hidden sort"
+ },
+ {
+  "title": "The Lucky Penny",
+  "caption": "Found it on the pavement. It does something. It is very smug about it.",
+  "rule": "Held, one use. At any time, make any one player reroll one die, or reroll one of your own, then the penny is spent.",
+  "deck": "Shenanigans",
+  "kind": "held",
+  "status": "revised 2026-12-03",
+  "source": "card ideas bank",
+  "aether": "Check: reroll your own die only, or anyone's?"
+ },
+ {
+  "title": "The Escape Artist",
+  "caption": "Nobody knows how you dun' it, but they knows you dun' it.",
+  "rule": "Held. When you would be sent to Jail, roll a die: on 4, 5 or 6 you stay where you are and your turn ends. If you are already in Jail, the same roll (4, 5 or 6) sets you free.",
+  "deck": "Shenanigans",
+  "kind": "held",
+  "status": "revised 2026-12-03",
+  "source": "card ideas bank",
+  "aether": ""
+ },
+ {
+  "title": "Lucky Socks",
+  "caption": "You wore them. They believe in you.",
+  "rule": "Held. For your next two rolls, any die showing a 1 may be rerolled once.",
+  "deck": "Chance",
+  "kind": "held",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Time Traveler",
+  "caption": "You have been here before. So has everyone.",
+  "rule": "For the next few turns you move backward instead of forward.",
+  "deck": "Shenanigans",
+  "kind": "held",
+  "status": "revised 2026-12-03",
+  "source": "card ideas bank",
+  "aether": "How many turns? Replaces the old rewind, which was too hard to build."
+ },
+ {
+  "title": "Wrong Side of the Road",
+  "caption": "Your right is the other right.",
+  "rule": "Held. Before you move, name your roll odd or even for lane-crossing purposes only; the real total still moves you.",
+  "deck": "unassigned",
+  "kind": "held",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Rigged Market",
+  "caption": "The ticker only goes one way. It is yours.",
+  "rule": "Held. Choose up or down for the next Opening Bell investment roll of any one player, you included.",
+  "deck": "unassigned",
+  "kind": "held",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Counter-Offer",
+  "caption": "You came for dinner. You signaled the waiter for the check. Now you apparently own a property.",
+  "rule": "Held. When two seats trade a property, step in with a better offer for it; the seller picks.",
+  "deck": "unassigned",
+  "kind": "held",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Last Call",
+  "caption": "Going once. Going twice. Wait.",
+  "rule": "Held. After the last bid in an auction, raise once more by $10.",
+  "deck": "unassigned",
+  "kind": "held",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Copycat",
+  "caption": "You saw what they rolled. You would like that, please.",
+  "rule": "Held. Use another seat's roll from the last round as your own next roll.",
+  "deck": "unassigned",
+  "kind": "held",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Piggy Bank",
+  "caption": "You shook it. It rattled. You were so proud.",
+  "rule": "Held. It grows by $20 each time anyone pays you rent; break it whenever you like and collect it.",
+  "deck": "Chance",
+  "kind": "held",
+  "status": "settled",
+  "source": "held-and-hidden sort"
+ },
+ {
+  "title": "Buried Treasure",
+  "caption": "The map says it is under the big tree. It is a forest of big trees. The forest is on an island. The island is on another map.",
+  "rule": "A die picks a secret square, hidden by the table; the first player to land on it collects $500 and the card is revealed.",
+  "deck": "unassigned",
+  "kind": "hidden",
+  "status": "settled",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Rock Paper Scissors Showdown",
+  "caption": "Settle it like adults.",
+  "rule": "Two players duel by rock paper scissors, chosen at the same moment, best of three (maybe one round after draws). The loser picks which property goes.",
+  "deck": "unassigned",
+  "kind": "hidden",
+  "status": "settled",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Election Day",
+  "caption": "Vote for the mayor. The mayor is a pug.",
+  "rule": "Everyone secretly votes for another player; the top vote collects $50 from each other player. A tie voids the vote and everyone pays $50 to the Pool (SCANDAL message).",
+  "deck": "Community Chest",
+  "kind": "hidden",
+  "status": "revised 2026-12-03",
+  "source": "card ideas bank",
+  "aether": "Moved from Shenanigans to Community Chest (Dad 3:00 PM; Shenanigans was 2 over)."
+ },
+ {
+  "title": "The Rumour Mill",
+  "caption": "It started with a game of telephone, it ended with a tame xylophone.",
+  "rule": "Every player secretly picks a number from 2 to 12 at the same moment; the table rolls two dice; the closest pick wins $200.",
+  "deck": "Community Chest",
+  "kind": "hidden",
+  "status": "settled",
+  "source": "held-and-hidden sort"
+ },
+ {
+  "title": "The Spoon",
+  "caption": "It took eleven years. It took you eleven minutes.",
+  "rule": "On your turn move forward 1, 2 or 3, your choice, then discard.",
+  "deck": "Contraband",
+  "kind": "contraband",
+  "status": "settled",
+  "source": "Odd Jobs deck v3 and Contraband pile"
+ },
+ {
+  "title": "The Nail File",
+  "caption": "Technically a beauty product. Technically a tunnel.",
+  "rule": "On your turn move forward 1, 2 or 3, your choice, then discard.",
+  "deck": "Contraband",
+  "kind": "contraband",
+  "status": "settled",
+  "source": "Odd Jobs deck v3 and Contraband pile"
+ },
+ {
+  "title": "The Tied Bedsheet",
+  "caption": "The knots were tied with great confidence and no training.",
+  "rule": "On your turn move forward 1, 2 or 3, your choice, then discard.",
+  "deck": "Contraband",
+  "kind": "contraband",
+  "status": "settled",
+  "source": "Odd Jobs deck v3 and Contraband pile"
+ },
+ {
+  "title": "The Laundry Cart",
+  "caption": "The cart rolls out every Tuesday. It is heavier than it should be, and I swear it farted.",
+  "rule": "On your turn move forward 1, 2 or 3, your choice, then discard.",
+  "deck": "Contraband",
+  "kind": "contraband",
+  "status": "settled",
+  "source": "Odd Jobs deck v3 and Contraband pile"
+ },
+ {
+  "title": "The Cell Key",
+  "caption": "It fits every lock on the block. It also fits two or three that were not on the block.",
+  "rule": "On your turn move forward 1 to 5, your choice, then discard.",
+  "deck": "Contraband",
+  "kind": "contraband",
+  "status": "settled",
+  "source": "Odd Jobs deck v3 and Contraband pile"
+ },
+ {
+  "title": "The Shiv",
+  "caption": "Homemade, with love.",
+  "rule": "On your turn choose another player in Jail with you: they lose two turns. Discard. If none is in Jail with you, keep it until one is.",
+  "deck": "Contraband",
+  "kind": "contraband",
+  "status": "settled",
+  "source": "Odd Jobs deck v3 and Contraband pile"
+ },
+ {
+  "title": "The Tattoo Gun",
+  "caption": "NO REGERTS",
+  "rule": "Choose another jailed player and roll: 1-4 they love it and pay you $500; 5-6 you get beat up, lose next turn and pay $50 (to the Pool, a guess). Discard.",
+  "deck": "Contraband",
+  "kind": "contraband",
+  "status": "settled",
+  "source": "Odd Jobs deck v3 and Contraband pile"
+ },
+ {
+  "title": "Nutraloaf",
+  "caption": "It tastes like a meatloaf that gave up halfway through. It sits in you like a decision.",
+  "rule": "Eat it on your turn: next turn in Jail roll one extra die; doubles or triples among the three still free you; move the total of all three.",
+  "deck": "Contraband",
+  "kind": "contraband",
+  "status": "settled",
+  "source": "Odd Jobs deck v3 and Contraband pile"
+ },
+ {
+  "title": "The Radio",
+  "caption": "It only gets one station. It is always the same song. Everyone knows the words.",
+  "rule": "On your turn roll: 1-3 every player in Jail (you too) moves forward one space; 4-6 every player in Jail moves back one. Discard.",
+  "deck": "Contraband",
+  "kind": "contraband",
+  "status": "proposal",
+  "source": "Odd Jobs deck v3 and Contraband pile"
+ },
+ {
+  "title": "The Dirty Magazine",
+  "caption": "Passed around so much it has its own cell.",
+  "rule": "On your turn pass it to the player on your left: they lose their next turn reading it; you collect $50 from the Bank. Discard.",
+  "deck": "Contraband",
+  "kind": "contraband",
+  "status": "proposal",
+  "source": "Odd Jobs deck v3 and Contraband pile"
+ },
+ {
+  "title": "Laundry Duty",
+  "caption": "Forty-one orange jumpsuits. One is still warm. You know better than to ask.",
+  "rule": "Collect $100. Roll: 1-2 you drop them, move back 3; 3-4 a random contraband card; 5-6 the Laundry Cart.",
+  "deck": "Odd Jobs",
+  "kind": "odd_job",
+  "status": "settled",
+  "source": "Odd Jobs deck v3 and Contraband pile"
+ },
+ {
+  "title": "Floor Mopping",
+  "caption": "The floor is clean. You are standing on the wrong side of it, and it is still wet. Deliver the bucket to the far cell.",
+  "rule": "Collect $50. Roll: 1-3 you slip and lose your next turn; 4-6 you slide and take an extra turn (in Jail).",
+  "deck": "Odd Jobs",
+  "kind": "odd_job",
+  "status": "proposal",
+  "source": "Odd Jobs deck v3 and Contraband pile"
+ },
+ {
+  "title": "Rake the Leaves",
+  "caption": "There are no trees in this prison. You rake anyway, and you have been raking everything, including the other inmates.",
+  "rule": "Collect $150. Roll: 1 pay $50 to the Pool; 2-5 nothing extra; 6 collect $50 from every other player in Jail with you (none: $50 from the Pool).",
+  "deck": "Odd Jobs",
+  "kind": "odd_job",
+  "status": "settled",
+  "source": "Odd Jobs deck v3 and Contraband pile"
+ },
+ {
+  "title": "File Sorting",
+  "caption": "The warden's records say you are someone else. That someone else is apparently very dangerous.",
+  "rule": "Collect $150. Roll: 6 swap positions with ANY player, including one in Jail; 1 move back 3; 2-5 nothing extra.",
+  "deck": "Odd Jobs",
+  "kind": "odd_job",
+  "status": "settled",
+  "source": "Odd Jobs deck v3 and Contraband pile"
+ },
+ {
+  "title": "Janitorial Work",
+  "caption": "The keys are on your belt. You are not allowed to think about the keys.",
+  "rule": "Collect $50. Roll: 1-2 move back one; 3-4 a random contraband card; 5-6 the Cell Key.",
+  "deck": "Odd Jobs",
+  "kind": "odd_job",
+  "status": "settled",
+  "source": "Odd Jobs deck v3 and Contraband pile"
+ },
+ {
+  "title": "Bus Boy",
+  "caption": "One customer tipped you a nail file and winked. He has been in here for six years.",
+  "rule": "Collect $50. Roll: 1-2 you spill one, pay $50 to the Pool; 3-4 a random contraband card; 5-6 the Nail File.",
+  "deck": "Odd Jobs",
+  "kind": "odd_job",
+  "status": "settled",
+  "source": "Odd Jobs deck v3 and Contraband pile"
+ },
+ {
+  "title": "Toilet Cleaning",
+  "caption": "Nobody is proud of this one. You are paid in full, in cash, and in silence.",
+  "rule": "Collect $50. Roll: 1-2 lose your next turn; 3-4 a random contraband card; 5-6 the Shiv.",
+  "deck": "Odd Jobs",
+  "kind": "odd_job",
+  "status": "settled",
+  "source": "Odd Jobs deck v3 and Contraband pile"
+ },
+ {
+  "title": "Meal Prep",
+  "caption": "Today's mystery is soup. Last week's mystery was also soup. Deliver it to the cells while it is hot.",
+  "rule": "Collect $100. Roll: 1-2 it arrives cold, pay $50 to the Pool; 3-4 a random contraband card; 5-6 Nutraloaf.",
+  "deck": "Odd Jobs",
+  "kind": "odd_job",
+  "status": "settled",
+  "source": "Odd Jobs deck v3 and Contraband pile"
+ },
+ {
+  "title": "Paint the Walls",
+  "caption": "Beige. The warden wants beige. He has been very clear about beige.",
+  "rule": "Collect $200. Roll: 1-2 painted into a corner, move back 2 and lose $100; 3-4 a random contraband card; 5-6 the Tattoo Gun.",
+  "deck": "Odd Jobs",
+  "kind": "odd_job",
+  "status": "proposal",
+  "source": "Odd Jobs deck v3 and Contraband pile"
+ },
+ {
+  "title": "Wash the Dishes",
+  "caption": "Four hundred spoons. Not one of them dug anything. Count them again.",
+  "rule": "Collect $100. Roll: 1-2 move back one; 3-4 a random contraband card; 5-6 the Spoon.",
+  "deck": "Odd Jobs",
+  "kind": "odd_job",
+  "status": "settled",
+  "source": "Odd Jobs deck v3 and Contraband pile"
+ },
+ {
+  "title": "The Goldfish Incident",
+  "caption": "",
+  "rule": "Renamed Court Fees card; the mod's debt amount stays, only the name is ours.",
+  "deck": "Shady Business",
+  "kind": "other",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Your Cousin's Wedding Tab",
+  "caption": "",
+  "rule": "Renamed Court Fees card; the mod's debt amount stays, only the name is ours.",
+  "deck": "Shady Business",
+  "kind": "other",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "A Parking Ticket Written in Crayon",
+  "caption": "",
+  "rule": "Renamed Court Fees card; the mod's debt amount stays, only the name is ours.",
+  "deck": "Shady Business",
+  "kind": "other",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "The Loud Cow Complaint",
+  "caption": "",
+  "rule": "Renamed Court Fees card; the mod's debt amount stays, only the name is ours.",
+  "deck": "Shady Business",
+  "kind": "other",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "The Unauthorized Pyramid",
+  "caption": "",
+  "rule": "Renamed Court Fees card; the mod's debt amount stays, only the name is ours.",
+  "deck": "Shady Business",
+  "kind": "other",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Emotional Damages (Unspecified)",
+  "caption": "",
+  "rule": "Renamed Court Fees card; the mod's debt amount stays, only the name is ours.",
+  "deck": "Shady Business",
+  "kind": "other",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Costume Party",
+  "caption": "Everyone came as someone else. Rent is awkward.",
+  "rule": "For one round, each rent is paid to the player on the payer's left, not to the owner.",
+  "deck": "Shenanigans",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Gravity Fails",
+  "caption": "The floor has stopped agreeing with the ceiling.",
+  "rule": "Every player's next move goes backward.",
+  "deck": "Shenanigans",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "The Black Cat",
+  "caption": "It does what it wants. It has opinions, and it does not care much for yours.",
+  "rule": "A cat appears on your square and you pay $50. For one round it wanders. Each other player it crosses rolls a die for a misfortune: 1 mortgage your highest-value property and the mortgage money goes to the Pool; 2 one of your buildings drops a level (no buildings: pay $100 to the Pool); 3 lose one Employee, Public Works or Stock card, picked at random from what you hold (none held: pay $100 to the Pool); 4 go to Jail; 5 draw a Shady Business card; 6 halve your investment (none: nothing happens). You, who played it, only pay the $50.",
+  "deck": "Shenanigans",
+  "kind": "play_now",
+  "status": "revised 2026-12-03",
+  "source": "card ideas bank",
+  "aether": "Dad's lists of 1:50 PM, in his order. The drawer is the least affected, per his 11-28 balance note. Open: what counts as crossing paths; who rolls the cat; 'damage' and 'enhance' are read here as one building level down or up, which needs the buildings system; where the Get Out of Jail Free card comes from; the $50 for the Fortune Cat's drawer is Aria's reading of 'least rewarded'."
+ },
+ {
+  "title": "Bad Influence",
+  "caption": "Whose idea was it? Everyone remembers it differently.",
+  "rule": "You go to Jail and a player of your choice comes with you.",
+  "deck": "Shenanigans",
+  "kind": "play_now",
+  "status": "settled",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Street Dice",
+  "caption": "The rules were explained once, quickly, by a guy who was already leaving.",
+  "rule": "Every player must put $100 in the middle. If you are short, you sell or mortgage property to pay; if you still cannot pay, you are bankrupt. Everyone rolls and the highest roll takes the pot. A tie rerolls among the tied players only.",
+  "deck": "Shenanigans",
+  "kind": "play_now",
+  "status": "revised 2026-12-03",
+  "source": "Shenanigans deck sorted",
+  "aether": "Bankruptcy is not built in the referee yet. Who inherits a bankrupt player's property when the cause is a pot?"
+ },
+ {
+  "title": "Court Jester",
+  "caption": "Heads he's funny, tails you fall over. The crown is on backwards.",
+  "rule": "Choose a player. On their next roll, an even total moves them forward and an odd total moves them backward.",
+  "deck": "Shenanigans",
+  "kind": "play_now",
+  "status": "revised 2026-12-03",
+  "source": "Shenanigans deck sorted",
+  "aether": "Which dice count? Suggestion: the two main dice, not the speed die."
+ },
+ {
+  "title": "Double or Nothing",
+  "caption": "The coin has been wrong before. So have you.",
+  "rule": "The player who plays it flips a coin on the next rent they pay: heads, they pay double; tails, they pay nothing.",
+  "deck": "Shenanigans",
+  "kind": "play_now",
+  "status": "revised 2026-12-03",
+  "source": "Shenanigans deck sorted",
+  "aether": ""
+ },
+ {
+  "title": "Mutiny",
+  "caption": "Someone raised a flag. It is a tea towel.",
+  "rule": "Every player passes their cheapest property to the player on their left. A player with no property pays $100 to the player on their left instead.",
+  "deck": "Shenanigans",
+  "kind": "play_now",
+  "status": "revised 2026-12-03",
+  "source": "Shenanigans deck sorted",
+  "aether": "Dad said 'pay $100 or something'; to the player on the left is my reading."
+ },
+ {
+  "title": "Mystery Box",
+  "caption": "It rattles. It is warm. A note says DO NOT SHAKE. Everyone shakes it.",
+  "rule": "Open it where you stand and roll a die: 1-2 take a Public Works card; 3-4 take an Employee card; 5-6 take a Stock of your choice.",
+  "deck": "Shenanigans",
+  "kind": "play_now",
+  "status": "revised 2026-12-03",
+  "source": "Shenanigans deck sorted",
+  "aether": "If a pile is empty, take the next one up? Aether confirms."
+ },
+ {
+  "title": "Chaos Table",
+  "caption": "Somebody flipped the table. Everyone's cards are still in the air.",
+  "rule": "Every held card in the game is shuffled and dealt back out at random.",
+  "deck": "Shenanigans",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "Shenanigans deck sorted"
+ },
+ {
+  "title": "The Great Swap",
+  "caption": "Everyone is in someone else's shoes. The shoes do not fit.",
+  "rule": "Everyone swaps their token's position with a random other player's, then the Billionaire rolls twice.",
+  "deck": "Shenanigans",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "Shenanigans deck sorted"
+ },
+ {
+  "title": "The Chain Letter",
+  "caption": "Send this to ten friends or something terrible happens. Or doesn't. Somebody always does it.",
+  "rule": "Starts at $50, passes left. Holder rolls: 1-2 sticks, pays what it holds to the Pool; 3-4 matches the price and passes; 5-6 keeps the money. Back to the drawer: they keep it all.",
+  "deck": "Shenanigans",
+  "kind": "play_now",
+  "status": "settled",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Block Party",
+  "caption": "Free hot dogs for all. Somebody brought a trombone. Nobody invited the trombone.",
+  "rule": "Every other player advances to the nearest Community Chest square and draws a card. You, the host, stay where you are and draw nothing; you just clean up.",
+  "deck": "Community Chest",
+  "kind": "play_now",
+  "status": "revised 2026-12-03",
+  "source": "card ideas bank",
+  "aether": "Moved from Shenanigans to Community Chest (Dad 3:00 PM; Shenanigans was 2 over). The host does not draw: a small, funny cost for whoever draws it."
+ },
+ {
+  "title": "March Madness",
+  "caption": "Everybody's staff, one big pile, one big draft.",
+  "rule": "Every player puts all their Employee cards in one pool. Everyone rolls to set the draft order, then each player takes one card from the pool in turn until the pool is empty. A player who put in none still drafts.",
+  "deck": "Shenanigans",
+  "kind": "play_now",
+  "status": "revised 2026-12-03",
+  "source": "card ideas bank",
+  "aether": "If there are fewer Employee cards than players, the last pickers get none. Special Employees (Intern, Bridge Troll) keep their own rules when dealt out again."
+ },
+ {
+  "title": "Prison Break Talent Show",
+  "caption": "The wardens loved the juggling. Everyone is released. The juggler is not.",
+  "rule": "Every player in Jail is released and you go to Jail in their place. If nobody is in Jail, you collect $100 for ticket sales.",
+  "deck": "Chance",
+  "kind": "play_now",
+  "status": "revised 2026-12-03",
+  "source": "card ideas bank",
+  "aether": "Now a Chance card."
+ },
+ {
+  "title": "Billionaire Buyout",
+  "caption": "He saw a nice square. He bought it. He is not telling you why.",
+  "rule": "The Billionaire moves to the next unowned property and buys it. Its rent goes to the Pool. Any player may take it from him by paying the rent owed and then the property's price.",
+  "deck": "Shenanigans",
+  "kind": "play_now",
+  "status": "revised 2026-12-03",
+  "source": "card ideas bank",
+  "aether": "Reading of Dad's note: you pay the rent first, then the price, to own it."
+ },
+ {
+  "title": "Truth Serum",
+  "caption": "It tasted like pineapple. Now everyone is being very honest about their hand.",
+  "rule": "Every held card in anyone's hand is turned face up until it is played. Any hidden cards picked up after this stay hidden.",
+  "deck": "Shenanigans",
+  "kind": "play_now",
+  "status": "revised 2026-12-03",
+  "source": "card ideas bank",
+  "aether": ""
+ },
+ {
+  "title": "The Great Reshuffle",
+  "caption": "A man with a mop came through. He reshuffled everything and left.",
+  "rule": "Shuffle every discard pile back into its deck. Then every player draws one free card from any of these four decks: Shenanigans, Chance, Community Chest or Shady Business.",
+  "deck": "Shenanigans",
+  "kind": "play_now",
+  "status": "revised 2026-12-03",
+  "source": "card ideas bank",
+  "aether": "Dad: the other decks are too powerful to hand out free."
+ },
+ {
+  "title": "Time Out",
+  "caption": "Everybody to your rooms. No dessert.",
+  "rule": "Every player rolls a die; the highest roller goes again at once and everyone else loses their next turn (ties reroll).",
+  "deck": "Shenanigans",
+  "kind": "play_now",
+  "status": "settled",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "The Merger",
+  "caption": "The company-wide email said nothing would change for you. Everything changed.",
+  "rule": "Every player puts all their cash together. It is split evenly among everyone, and any leftover dollars go to the Pool.",
+  "deck": "Community Chest",
+  "kind": "play_now",
+  "status": "revised 2026-12-03",
+  "source": "card ideas bank",
+  "aether": "Now affects the whole table. Moved from Shenanigans to Community Chest (Dad 3:14 PM)."
+ },
+ {
+  "title": "The Understudy",
+  "caption": "The star has food poisoning. You have the lead, and the union has rules about who gets paid.",
+  "rule": "Choose the player with the least cash. You and that player merge: add your cash together and split it evenly, with any leftover dollar going to the Pool.",
+  "deck": "Chance",
+  "kind": "play_now",
+  "status": "revised 2026-12-03",
+  "source": "card ideas bank",
+  "aether": "Now a Chance card."
+ },
+ {
+  "title": "Space Tourist",
+  "caption": "Your friend offered you a ride in his rocket. It was only after he shouted \"TO AGARTHA!\" that you knew you had messed up.",
+  "rule": "Move directly to any square you choose. You lose your next turn while you come down.",
+  "deck": "Shenanigans",
+  "kind": "play_now",
+  "status": "revised 2026-12-03",
+  "source": "card ideas bank",
+  "aether": "The lost turn is the whole price (the $200 fee is gone)."
+ },
+ {
+  "title": "Bait and Switch",
+  "caption": "It looked so much better in the picture.",
+  "rule": "Swap a property with a rival; THEY choose which of yours.",
+  "deck": "Shady Business",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Smear Campaign",
+  "caption": "Paid for by Concerned Citizens. There is one concerned citizen, and he has a printer.",
+  "rule": "A rival cannot collect rent on one property of your choice for three of your own turns; you pay $100 to the Pool for the printing.",
+  "deck": "Shady Business",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "card ideas bank",
+  "aether": "Dad 5:23 PM: lasts three turns because it is a campaign. Counted in the drawer's own turns (Aria's reading); Aether confirms how a turn is counted with five or six players."
+ },
+ {
+  "title": "Double Agent",
+  "caption": "They were not expecting the double-cross any more than you were.",
+  "rule": "Cursed. Take a random card from a rival's hand; a different random rival takes one from yours.",
+  "deck": "Shady Business",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Peek",
+  "caption": "You were only looking.",
+  "rule": "Look at one rival's hidden hand; they get to look at yours.",
+  "deck": "Shady Business",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "The Frame-Up",
+  "caption": "An airtight alibi, and it is yours, and it takes a whole turn.",
+  "rule": "Cursed. A rival goes to Jail; you lose your next turn.",
+  "deck": "Shady Business",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Joyride",
+  "caption": "You only borrowed it. For five rounds. Aggressively.",
+  "rule": "Steal a rival's car (the extra die moves to you); after five rounds you wreck it. If the thief goes to Jail within the five rounds the car returns to its owner.",
+  "deck": "Shady Business",
+  "kind": "play_now",
+  "status": "settled",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "The Snitch",
+  "caption": "Somebody in this house has been talking. Look around.",
+  "rule": "Played the moment it is drawn, never held: the drawer sends any one player to Jail.",
+  "deck": "Shady Business",
+  "kind": "play_now",
+  "status": "settled",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Poison Pen Letter",
+  "caption": "A heartfelt letter, mostly glitter, partly poison.",
+  "rule": "A rival's next rent is doubled, the one after that is only 25%.",
+  "deck": "Shady Business",
+  "kind": "play_now",
+  "status": "settled",
+  "source": "Shenanigans deck sorted"
+ },
+ {
+  "title": "Hot Potato",
+  "caption": "It is warm. It is definitely a potato. Pass it along before it ruins your evening.",
+  "rule": "Five rounds; each round the holder chooses who gets it; whoever holds it when the fifth ends pays (amount to be set).",
+  "deck": "Shady Business",
+  "kind": "play_now",
+  "status": "settled",
+  "source": "Shenanigans deck sorted"
+ },
+ {
+  "title": "Sabotage the Hotel",
+  "caption": "Midnight, a hammer, a very confused night watchman.",
+  "rule": "A rival's building drops TWO rungs; one of yours drops ONE.",
+  "deck": "Shady Business",
+  "kind": "play_now",
+  "status": "settled",
+  "source": "Shenanigans deck sorted"
+ },
+ {
+  "title": "Tipped Off the Cops",
+  "caption": "An anonymous tip, from a payphone, in a trench coat.",
+  "rule": "Up to two players go to Jail; you pay their court fees.",
+  "deck": "Shady Business",
+  "kind": "play_now",
+  "status": "settled",
+  "source": "Shenanigans deck sorted"
+ },
+ {
+  "title": "Termites",
+  "caption": "They have been at it for years. They turn out to be YOUR termites.",
+  "rule": "A rival's building drops a rung; you pay $100.",
+  "deck": "Shady Business",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "Shenanigans deck sorted"
+ },
+ {
+  "title": "Landlord Special",
+  "caption": "A fresh coat of paint, a rooftop pool, and a contractor who is somebody's cousin.",
+  "rule": "Up to two different buildings of yours each rise TWO rungs; a rival still gets a free house.",
+  "deck": "Shady Business",
+  "kind": "play_now",
+  "status": "settled",
+  "source": "Shenanigans deck sorted"
+ },
+ {
+  "title": "Wrecking Ball",
+  "caption": "Swing it. Nobody, least of all you, knows where it lands.",
+  "rule": "The table picks ONE building completely at random among all players' buildings (yours included); it drops a rung.",
+  "deck": "Shady Business",
+  "kind": "play_now",
+  "status": "settled",
+  "source": "Shenanigans deck sorted"
+ },
+ {
+  "title": "Eviction Notice",
+  "caption": "It was taped to the door. It was in a very unprofessional font.",
+  "rule": "A rival chooses one of their unmortgaged properties, which is mortgaged, and YOU collect the mortgage money; if they have none, they pay you $100.",
+  "deck": "Shady Business",
+  "kind": "play_now",
+  "status": "settled",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Sticky Fingers",
+  "caption": "You only borrowed twenty dollars from everyone. All at once.",
+  "rule": "Take $20 from each other player, then roll a die: on a 1 you are caught and go to Jail.",
+  "deck": "Shady Business",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "The Trojan Horse",
+  "caption": "It looked like a gift. It was not a gift. It was also full of cousins.",
+  "rule": "Give a rival a free house on any of their properties; the next rent they pay you is tripled.",
+  "deck": "Shady Business",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Dinner Party Disaster",
+  "caption": "You put the wrong two people at the same table.",
+  "rule": "Choose two rivals; each rolls a die and the higher takes $100 from the lower; you collect $25 from each for the catering.",
+  "deck": "Shady Business",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Margin Call",
+  "caption": "The bank would like a word. It brought a chair.",
+  "rule": "Cursed. A rival with more than $300 invested withdraws half at a 10% loss, and you collect the 10%.",
+  "deck": "Shady Business",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Guess Who",
+  "caption": "You said a card out loud. Somebody flinched.",
+  "rule": "Name one kind of held card; if any rival holds one they give it to you, and if none does you pay $50.",
+  "deck": "Shady Business",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Rug Pull",
+  "caption": "The founder moved to an island. The island has no extradition treaty.",
+  "rule": "Choose a rival: their Pyramid Scheme goes to $0 and you collect half of it.",
+  "deck": "Shady Business",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "deck plan and untouched systems"
+ },
+ {
+  "title": "Poaching Season",
+  "caption": "The headhunter wore a very nice coat.",
+  "rule": "Take one Employee from a rival and pay them $200 as a finder's fee.",
+  "deck": "Shady Business",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "deck plan and untouched systems"
+ },
+ {
+  "title": "Demolition Derby",
+  "caption": "The permit said demolition. The permit also said derby.",
+  "rule": "Remove a rival's Public Works building; you collect half its cost.",
+  "deck": "Shady Business",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "deck plan and untouched systems"
+ },
+ {
+  "title": "Surge Pricing",
+  "caption": "It is raining. Everything costs four times as much. Nobody is surprised.",
+  "rule": "For one round every Cab, Airport and Harbor ride costs four times as much, and the owners keep it.",
+  "deck": "Shady Business",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "deck plan and untouched systems"
+ },
+ {
+  "title": "Lost Dog Found",
+  "caption": "He was at the neighbour's the whole time, eating their lasagna.",
+  "rule": "Collect $100 from a player chosen by a die.",
+  "deck": "Community Chest",
+  "kind": "play_now",
+  "status": "cut_candidate",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Neighbourhood Bake Sale",
+  "caption": "Everyone bought one. Nobody ate one.",
+  "rule": "Pay $20 to the Pool and draw an extra card.",
+  "deck": "Community Chest",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Free Hugs",
+  "caption": "A stranger offers one. Take it.",
+  "rule": "Collect $10 from every player; each says one nice thing (not checked by the game).",
+  "deck": "Community Chest",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Flattery Will Get You Everywhere",
+  "caption": "Say something nice about the player on your left. Whether you meant it is between you and your conscience.",
+  "rule": "Collect $20 from the Bank; the player flattered rolls: 1-2 you pay them $20; 3-4 nothing; 5-6 they give you a Travel Voucher.",
+  "deck": "Community Chest",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "The Toast",
+  "caption": "You toast a player; both of you roll.",
+  "rule": "You toast a player; both of you roll and the lower roller loses a turn from the champagne. (Replaces the earlier $20/$50 money version.)",
+  "deck": "Community Chest",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "held-and-hidden sort"
+ },
+ {
+  "title": "Thank-You Note",
+  "caption": "Whoever paid you rent last has been so generous. Say so, warmly, and with a slight edge.",
+  "rule": "That player collects $10 back from the Bank.",
+  "deck": "Community Chest",
+  "kind": "play_now",
+  "status": "cut_candidate",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Kiss and Make Up",
+  "caption": "Pick the player you have been meanest to. Say sorry like you mean it, or like you do not.",
+  "rule": "You pay them $50, and you both collect a Travel Voucher.",
+  "deck": "Community Chest",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Gossip Column",
+  "caption": "Whisper something scandalous about a rival. It does not have to be true.",
+  "rule": "A rival pays you $30; they roll: 1-3 it sticks and they lose a turn; 4-6 it backfires and you pay them $50.",
+  "deck": "Community Chest",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Rent Strike",
+  "caption": "The tenants formed a committee. The committee has a banner.",
+  "rule": "For one round nobody pays rent to the player who owns the most properties.",
+  "deck": "Community Chest",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Bake-Off",
+  "caption": "Everyone brought a cake. One of them was a cake-shaped regret.",
+  "rule": "Every player rolls; the highest collects $100 from the Bank and the lowest pays $50 to the Pool.",
+  "deck": "Community Chest",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Surprise Party",
+  "caption": "Everybody jumped out. You were in the bath.",
+  "rule": "Every other player moves to the square you stand on (nothing resolves for them); you lose your next turn in embarrassment.",
+  "deck": "Community Chest",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "held-and-hidden sort"
+ },
+ {
+  "title": "Group Photo",
+  "caption": "Everybody squeeze in. Somebody has their eyes closed. It is always you.",
+  "rule": "The lowest roller's token and the highest roller's token swap positions.",
+  "deck": "Community Chest",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "held-and-hidden sort"
+ },
+ {
+  "title": "Underdog Day",
+  "caption": "Today the little guy gets a megaphone.",
+  "rule": "The player with the least cash draws two extra cards and keeps the one they like.",
+  "deck": "unassigned",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Pity Party",
+  "caption": "Nobody invited you. Everybody came.",
+  "rule": "The player in last place (least cash) collects $50 from every other player.",
+  "deck": "unassigned",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "The Crown Is Heavy",
+  "caption": "Wear it with pride, and a cashier's cheque.",
+  "rule": "The player with the most cash pays $200 to the player with the least.",
+  "deck": "unassigned",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Sibling Rivalry",
+  "caption": "They have been at it since the car ride.",
+  "rule": "Choose two players; each rolls a die; the lower roller pays the higher $200.",
+  "deck": "unassigned",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Weather Report",
+  "caption": "Today's forecast: your problem.",
+  "rule": "Roll for one round: rain (no building), sun (rent 25% lower), fog (held cards cannot be played), storm (everyone moves backward on an even roll).",
+  "deck": "unassigned",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Speed Trap",
+  "caption": "Radar. Donuts. A man named Gary.",
+  "rule": "A player who owns a car or sports car pays $200; with no car in play you collect $100 for driving carefully.",
+  "deck": "unassigned",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Fender Bender",
+  "caption": "Nobody's hurt. Everybody's furious.",
+  "rule": "Every player who owns a car pays the Pool $100 and loses their extra die for one round.",
+  "deck": "unassigned",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Carpool",
+  "caption": "It saves gas. It costs you in friendship.",
+  "rule": "Lend your car's extra die to another player for one round; it is forced on them and they pay you $50 for it.",
+  "deck": "unassigned",
+  "kind": "play_now",
+  "status": "settled",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Housing Market Crash",
+  "caption": "Free cookies. Aggressive realtor. A sign that says SOLD, crossed out.",
+  "rule": "For one round, any player may buy any unowned property at 50%.",
+  "deck": "unassigned",
+  "kind": "play_now",
+  "status": "settled",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Gentrification",
+  "caption": "A coffee shop appeared. Now everything is a coffee shop.",
+  "rule": "For one round, property purchase prices are doubled.",
+  "deck": "unassigned",
+  "kind": "play_now",
+  "status": "settled",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Neighbour Dispute",
+  "caption": "It is about the hedge. It was always about the hedge.",
+  "rule": "Choose one of your properties and a left or right neighbour. Unowned: you acquire it. Owned: play Rock Paper Scissors with its owner; the winner takes the other's property.",
+  "deck": "unassigned",
+  "kind": "play_now",
+  "status": "settled",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Trading Spaces",
+  "caption": "You redecorated theirs. They redecorated yours. Your couch is in their pool. Their pool is your kitchen.",
+  "rule": "Choose one of your properties and a left or right neighbour; if owned, the two swap board positions with owners and buildings; if unowned, you acquire it.",
+  "deck": "unassigned",
+  "kind": "play_now",
+  "status": "settled",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "An Offer You Cannot Refuse",
+  "caption": "He said it very politely. He had a very big cat.",
+  "rule": "Choose a rival; they trade you one property for one of yours of YOUR choosing, unless they pay you $500 to refuse.",
+  "deck": "unassigned",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Charity Gala",
+  "caption": "Black tie, red faces.",
+  "rule": "Everyone puts $50 into the Pool, the highest roll takes it, and also moves the Billionaire to any square they choose.",
+  "deck": "unassigned",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "held-and-hidden sort"
+ },
+ {
+  "title": "Snake Eyes Day",
+  "caption": "Today the ones are special, and everyone else is jealous.",
+  "rule": "For one round, any player who rolls a 1 on any die collects $50, and a double 1 collects $200.",
+  "deck": "Chance",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Visiting Hours",
+  "caption": "Your cousin brought a cake. There was a file in the cake. It was also a very good cake.",
+  "rule": "If you are in Jail, roll: 4, 5 or 6 you are released. If not in Jail, collect $50 for the cake.",
+  "deck": "Chance",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Leap Day",
+  "caption": "An extra day, once every four years. You will spend it exactly like the others. You are not special.",
+  "rule": "Take an extra turn right now.",
+  "deck": "Chance",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "The Shortcut",
+  "caption": "A guy said he knew a shortcut. The guy has never been right.",
+  "rule": "Roll a die: 1-3 move that many extra spaces forward; 4-6 move that many back; resolve where you land.",
+  "deck": "Chance",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Daylight Savings",
+  "caption": "Spring forward, fall back. The microwave still says 12:00.",
+  "rule": "Roll a die: odd, everyone's next move is one space further; even, one space shorter.",
+  "deck": "Chance",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Honest Mistake",
+  "caption": "You accidentally paid someone else's bill. Then you accidentally paid yours.",
+  "rule": "Cursed. You pay the next rent a rival owes, and they pay the next rent you owe.",
+  "deck": "Chance",
+  "kind": "play_now",
+  "status": "settled",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Raccoon in the Bank",
+  "caption": "It got in through the vent. It has already made an offer.",
+  "rule": "A die picks a player by turn order; the raccoon steals $100 from them and gives it to the player on their left.",
+  "deck": "Chance",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "The Pool Party",
+  "caption": "A man did a cannonball. The Pool overflowed. The party was over.",
+  "rule": "Split the Pool evenly among all players, rounded down; any remainder stays in.",
+  "deck": "Chance",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Pool Shark",
+  "caption": "You said you had never played. You said it very, very smoothly.",
+  "rule": "Choose a rival; each rolls; the winner takes half the Pool and the loser pays $100 into it.",
+  "deck": "Chance",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Found a Wallet",
+  "caption": "It had $200 and a photo of a very disappointed man.",
+  "rule": "Collect $200, then roll: on a 1 you return it and are rewarded $200 more (the owner still looks disappointed).",
+  "deck": "Chance",
+  "kind": "play_now",
+  "status": "settled",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "The Magic Eight Ball",
+  "caption": "Ask again later. Ask again now.",
+  "rule": "Roll a die for one of six answers, three bad and three good, each with its own story and effect (e.g. 1 pay $100 and lose a turn; 6 collect $200, a rival loses a turn).",
+  "deck": "Chance",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "The Nap",
+  "caption": "You closed your eyes for one second. Everyone else kept going.",
+  "rule": "Skip your next turn, then roll one extra die on each of your next three turns for being so well rested.",
+  "deck": "Chance",
+  "kind": "play_now",
+  "status": "settled",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Lemonade Stand",
+  "caption": "Day one: $2. Day two: $20. Day three: a lawsuit.",
+  "rule": "Collect $20 now; next time you pass Go collect $40, then $80, then a lawyer appears and you pay $200.",
+  "deck": "Chance",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Pothole",
+  "caption": "There has been a pothole on this road since 1987. Today it noticed you.",
+  "rule": "Lose a Travel Voucher of your choice; if you hold none, pay $50 for the tire.",
+  "deck": "Chance",
+  "kind": "play_now",
+  "status": "settled",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Lottery Ticket in the Laundry",
+  "caption": "It was in the jeans. The jeans had been through the wash.",
+  "rule": "Roll two dice: doubles collect $500; otherwise you get a Roll Three lottery card.",
+  "deck": "Chance",
+  "kind": "play_now",
+  "status": "settled",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Pet Rock Empire",
+  "caption": "You sold ten thousand of them. Each one was a rock.",
+  "rule": "Collect $5 for every owned property on the whole board.",
+  "deck": "Chance",
+  "kind": "play_now",
+  "status": "cut_candidate",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Multi-Level Marketing",
+  "caption": "You are not a boss. You are a 'brand ambassador'. Your upline has a boat.",
+  "rule": "Add $100 to your Pyramid Scheme, and collect $25 dues from each of the two players next to you.",
+  "deck": "Chance",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "deck plan and untouched systems"
+ },
+ {
+  "title": "Casual Friday",
+  "caption": "Everyone wore jeans. Somebody wore a costume.",
+  "rule": "No Employee salaries are due for one round.",
+  "deck": "Chance",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "deck plan and untouched systems"
+ },
+ {
+  "title": "Ribbon Cutting",
+  "caption": "A very large pair of scissors. A very small crowd.",
+  "rule": "Draw a Public Works card and build it free on a property you own; collect $50 from the Pool as the mayor.",
+  "deck": "Chance",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "deck plan and untouched systems"
+ },
+ {
+  "title": "Cake Day",
+  "caption": "The cake says HAPPY BIRTHDAY KEVIN. You are not Kevin. You take the cake anyway.",
+  "rule": "Advance to Birthday Gift and resolve it.",
+  "deck": "Chance",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "deck plan and untouched systems"
+ },
+ {
+  "title": "The Pawn Shop",
+  "caption": "A man with a magnifying glass looked at your house and sighed.",
+  "rule": "Mortgage one of your properties and collect DOUBLE the normal mortgage value (you still owe the normal amount to unmortgage).",
+  "deck": "Chance",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "deck plan and untouched systems"
+ },
+ {
+  "title": "Wrong Platform",
+  "caption": "The announcement said platform 9. The platform was in another country.",
+  "rule": "At the next Transit Station you pass, you switch lanes whatever you roll.",
+  "deck": "Chance",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "deck plan and untouched systems"
+ },
+ {
+  "title": "Tunnel of Love",
+  "caption": "Two players entered. One came out the other side. It is fine. It is fine.",
+  "rule": "You and a rival you choose both move directly to the Holland Tunnel exit and each collect $50.",
+  "deck": "Chance",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "deck plan and untouched systems"
+ },
+ {
+  "title": "Wild Card Wednesday",
+  "caption": "It is not Wednesday. The card insists.",
+  "rule": "Advance to the Wild Card square and draw from two decks instead of one.",
+  "deck": "Chance",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "deck plan and untouched systems"
+ },
+ {
+  "title": "The Whistleblower",
+  "caption": "You sent it anonymously. From your work email. With your name in the signature.",
+  "rule": "The player with the biggest Pyramid Scheme loses half of it: a quarter goes to the Pool and a quarter goes to you, the whistleblower. If nobody has one, every player adds $100 to their investment.",
+  "deck": "Shenanigans",
+  "kind": "play_now",
+  "status": "revised 2026-12-03",
+  "source": "deck plan and untouched systems",
+  "aether": "Dad said 'investment'; I read it as the Pyramid Scheme. The $100 fallback starts an investment for those who have none."
+ },
+ {
+  "title": "The Intern",
+  "caption": "His title is Associate. His salary is exposure. He is extremely enthusiastic.",
+  "rule": "Draw an Employee card. As long as you hold that Employee he draws no salary. This lasts until he is lost, taken, or returned to the pile.",
+  "deck": "Shenanigans",
+  "kind": "play_now",
+  "status": "revised 2026-12-03",
+  "source": "deck plan and untouched systems",
+  "aether": ""
+ },
+ {
+  "title": "The Bull and the Bear",
+  "caption": "A bull and a bear walked into the Stock Exchange. The bear is now a manager.",
+  "rule": "Roll a die: odd, the next dividends paid are doubled; even, halved.",
+  "deck": "Shenanigans",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "deck plan and untouched systems"
+ },
+ {
+  "title": "Passport Control",
+  "caption": "The officer looked at your passport photo for a long time. It was not a compliment.",
+  "rule": "Move to the nearest Airport and collect any bonuses you pass along the way.",
+  "deck": "Shenanigans",
+  "kind": "play_now",
+  "status": "revised 2026-12-03",
+  "source": "deck plan and untouched systems",
+  "aether": ""
+ },
+ {
+  "title": "Cellblock Karaoke",
+  "caption": "The acoustics were incredible. The singing was not.",
+  "rule": "Every player in Jail moves three squares along the Jail board. Now an Inmate deck card (drawn by a jailed player).",
+  "deck": "unassigned",
+  "kind": "play_now",
+  "status": "settled",
+  "source": "deck plan and untouched systems"
+ },
+ {
+  "title": "The Goldfish Audit",
+  "caption": "The taxman found your offshore account. It was a goldfish bowl. The goldfish had a lawyer.",
+  "rule": "Roll a die. On the winning numbers, every other player pays $100 to the Pool.",
+  "deck": "Shenanigans",
+  "kind": "play_now",
+  "status": "revised 2026-12-03",
+  "source": "Shenanigans pass one replacements",
+  "aether": "OPEN: Dad wrote 1-2 and 4-6; which numbers win, and what happens on a 3?"
+ },
+ {
+  "title": "The Backflip",
+  "caption": "You tried a backflip off the Monopoly box. The cast is very impressive. The bill is more so.",
+  "rule": "Choose one: pay the Bank $500, or pay $200 and lose your next turn.",
+  "deck": "Chance",
+  "kind": "play_now",
+  "status": "revised 2026-12-03",
+  "source": "Shenanigans pass one replacements",
+  "aether": "Now a Chance card."
+ },
+ {
+  "title": "The Great Blackout",
+  "caption": "Someone tripped the one breaker marked DO NOT TRIP. Everything went dark.",
+  "rule": "Pay the Pool $100 for each Utility you own. Every player who owns no Utility collects $50 from the Bank for candles.",
+  "deck": "Chance",
+  "kind": "play_now",
+  "status": "revised 2026-12-03",
+  "source": "Shenanigans pass one replacements",
+  "aether": "Now a Chance card."
+ },
+ {
+  "title": "Bailout Piñata",
+  "caption": "They said it was too big to fail. It failed. They gave you money to fail with.",
+  "rule": "Roll a die. On 1-2 you collect the whole piñata. On 4-6 it is split among all the players, you included.",
+  "deck": "Community Chest",
+  "kind": "play_now",
+  "status": "revised 2026-12-03",
+  "source": "Shenanigans pass one replacements",
+  "aether": "OPEN: what happens on a 3, and how big is the piñata? Moved from Shenanigans to Community Chest (Dad 3:14 PM)."
+ },
+ {
+  "title": "The Stock Tip",
+  "caption": "A man at a barbecue said, \"Trust me.\" This time it was true. He is insufferable about it.",
+  "rule": "Collect $300 and take a Travel Voucher.",
+  "deck": "Chance",
+  "kind": "play_now",
+  "status": "revised 2026-12-03",
+  "source": "Shenanigans pass one replacements",
+  "aether": "Now a Chance card."
+ },
+ {
+  "title": "The Settlement Check",
+  "caption": "You were part of a lawsuit you do not remember joining. The lawyer remembers you fondly.",
+  "rule": "Every other player collects $100 from the Bank, then gives $75 of it to you, the lawyer. Each of them keeps $25 and takes a Travel Voucher.",
+  "deck": "Community Chest",
+  "kind": "play_now",
+  "status": "revised 2026-12-03",
+  "source": "Shenanigans pass one replacements",
+  "aether": "Reading: the lawyer collects only the $75s, no $100 of their own. Moved from Shenanigans to Community Chest (Dad 3:14 PM)."
+ },
+ {
+  "title": "The Red-Eye",
+  "caption": "The only seat left was in the cargo hold, between a goat and a piano.",
+  "rule": "Advance directly to Cass Avenue and resolve it; collect $50 from the Bank for the goat. Jet lag: on your next turn, subtract 3 from your roll (a 12 becomes 9, and never below zero).",
+  "deck": "Shenanigans",
+  "kind": "play_now",
+  "status": "revised 2026-12-03",
+  "source": "Shenanigans pass one replacements",
+  "aether": ""
+ },
+ {
+  "title": "The Rubber Ducks",
+  "caption": "A crate of four thousand rubber ducks arrived in your name. Customs would like a word.",
+  "rule": "Advance directly to Import Tariff and pay it; you keep one duck, a Travel Voucher.",
+  "deck": "Shenanigans",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "Shenanigans pass one replacements"
+ },
+ {
+  "title": "The Shoelace Assessor",
+  "caption": "The assessor measured your house with a shoelace. It was a short shoelace.",
+  "rule": "Advance directly to Property Tax and pay it; then roll: 5 or 6 he refunds you half.",
+  "deck": "Shenanigans",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "Shenanigans pass one replacements"
+ },
+ {
+  "title": "The Investment Police",
+  "caption": "Two officers with a clipboard and, inexplicably, a ukulele.",
+  "rule": "Advance to Investment Tax, collecting any bonuses on the way. When you arrive, choose: pay double the Investment Tax, or go to Jail.",
+  "deck": "Shenanigans",
+  "kind": "play_now",
+  "status": "revised 2026-12-03",
+  "source": "Shenanigans pass one replacements",
+  "aether": ""
+ },
+ {
+  "title": "Between Eight and Five",
+  "caption": "The cable installer promised to come between eight and five. He did not say which day.",
+  "rule": "Advance to the Cable Company. Roll a die: on 1-3 the installer arrives on time and you collect $200 for the free upgrade; on 4-6 he never comes and you lose your next turn waiting by the window.",
+  "deck": "Shenanigans",
+  "kind": "play_now",
+  "status": "revised 2026-12-03",
+  "source": "Shenanigans pass one replacements",
+  "aether": "Aria's proposal for the story; Dad changes it. Aether balances the $200."
+ },
+ {
+  "title": "Treasure in the Trash",
+  "caption": "One man's trash. Also a very nice watch.",
+  "rule": "Advance to the Trash Collector; roll: 1-2 a Get Out of Jail Free card, 3-4 a Mystery Die, 5-6 a Travel Voucher.",
+  "deck": "Shenanigans",
+  "kind": "play_now",
+  "status": "settled",
+  "source": "Shenanigans pass one replacements"
+ },
+ {
+  "title": "The Squeeze",
+  "caption": "You hit the lottery. You now have 42 new voice messages from people you have not heard from in years, and the IRS.",
+  "rule": "Advance, collecting any bonuses on the way. Then roll once for your winnings: on 1-4 you keep them; on 5 they are split among all the players; on 6 they go to the Pool.",
+  "deck": "Shenanigans",
+  "kind": "play_now",
+  "status": "revised 2026-12-03",
+  "source": "Shenanigans pass one replacements",
+  "aether": "Dad 4:15 PM: keeps the title The Squeeze; the title question is closed. Does 'all the players' on a 5 include you?"
+ },
+ {
+  "title": "A Very Bad Chip Shot",
+  "caption": "You said you were a golf pro. You are not a golf pro.",
+  "rule": "Pay the normal cost for the square. Then roll a die: on a 1, pick a random player who holds a car; they roll a die and on 1-3 their car is wrecked. If nobody holds a car, one building drops a level, like a broken window.",
+  "deck": "Shenanigans",
+  "kind": "play_now",
+  "status": "revised 2026-12-03",
+  "source": "Shenanigans pass one replacements",
+  "aether": "The 1-3 hit chance is Aria's placeholder."
+ },
+ {
+  "title": "Estate Sale",
+  "caption": "You wandered into an auction and sneezed. Somebody bought a lamp.",
+  "rule": "Auction 3 or 5 unowned properties one after another; everyone may bid on each. You collect 10% of the winning bids.",
+  "deck": "Community Chest",
+  "kind": "play_now",
+  "status": "revised 2026-12-03",
+  "source": "Shenanigans pass one replacements",
+  "aether": "If fewer properties are unowned, auction what exists. Which of 3 or 5? Moved from Shenanigans to Community Chest (Dad 3:14 PM)."
+ },
+ {
+  "title": "The Boss Smiled",
+  "caption": "Your boss, who has never smiled, smiled. It was worse.",
+  "rule": "Collect a double payday, then take one Employee card or one Public Works card.",
+  "deck": "Shenanigans",
+  "kind": "play_now",
+  "status": "revised 2026-12-03",
+  "source": "Shenanigans pass one replacements",
+  "aether": "Amounts for Aether to balance."
+ },
+ {
+  "title": "Hazard Pay",
+  "caption": "The bridge is falling down. You were on it.",
+  "rule": "Held, one use. When you land on a hazard square (a tax or any square that hurts you and cannot be owned), play this to cancel it and collect $300.",
+  "deck": "Shenanigans",
+  "kind": "held",
+  "status": "revised 2026-12-03",
+  "source": "Shenanigans pass one replacements",
+  "aether": "Amount for Aether to balance."
+ },
+ {
+  "title": "Rung Too Hard",
+  "caption": "Someone asked you to ring it. You rang it very, very hard.",
+  "rule": "Advance to Opening Bell and roll the two Investment dice twice; keep the better result.",
+  "deck": "Shenanigans",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "Shenanigans pass one replacements"
+ },
+ {
+  "title": "The Elevator Rumour",
+  "caption": "A man in an elevator whispered a company name and then got off on the 4th floor. He seemed sure.",
+  "rule": "Advance to the Stock Exchange, collecting the pay corners you pass as printed (Cruise $200, Bonus $250, Pay Day $300, Go $200, Stimulus $400), then land there.",
+  "deck": "Stock Tip",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "Shenanigans pass one replacements"
+ },
+ {
+  "title": "Uncle Gary Knows a Guy",
+  "caption": "Uncle Gary knows a guy. Uncle Gary always knows a guy.",
+  "rule": "Advance to the Stock Exchange, collecting the pay corners you pass as printed (Cruise $200, Bonus $250, Pay Day $300, Go $200, Stimulus $400), then land there.",
+  "deck": "Stock Tip",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "Shenanigans pass one replacements"
+ },
+ {
+  "title": "The Hot Tip",
+  "caption": "It was written on a napkin. It was also, apparently, a recipe.",
+  "rule": "Advance to the Stock Exchange, collecting the pay corners you pass as printed (Cruise $200, Bonus $250, Pay Day $300, Go $200, Stimulus $400), then land there.",
+  "deck": "Stock Tip",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "Shenanigans pass one replacements"
+ },
+ {
+  "title": "Reading the Tea Leaves",
+  "caption": "The tea leaves said 'buy'. The tea leaves were also a banana peel.",
+  "rule": "Advance to the Stock Exchange, collecting the pay corners you pass as printed (Cruise $200, Bonus $250, Pay Day $300, Go $200, Stimulus $400), then land there.",
+  "deck": "Stock Tip",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "Shenanigans pass one replacements"
+ },
+ {
+  "title": "The Broker Called Back",
+  "caption": "He called. He said 'don't tell anyone.' You told one person. It was your dog.",
+  "rule": "Advance to the Stock Exchange, collecting the pay corners you pass as printed (Cruise $200, Bonus $250, Pay Day $300, Go $200, Stimulus $400), then land there.",
+  "deck": "Stock Tip",
+  "kind": "play_now",
+  "status": "proposal",
+  "source": "Shenanigans pass one replacements"
+ },
+ {
+  "title": "Boardwalk, The Long Walk Home",
+  "caption": "You woke up face down on the Boardwalk. One shoe. $50 missing from your wallet. A seagull is wearing your hat.",
+  "rule": "Advance to Boardwalk as normal; pay $50, then roll: on a 6 you find your wallet in the seagull's nest and collect $150.",
+  "deck": "Chance",
+  "kind": "place_card",
+  "status": "settled",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Bourbon Street, The Hurricane",
+  "caption": "You had one drink. It was the size of a bucket.",
+  "rule": "Advance as normal; roll: odd you wake up on Canal Street instead; even you win the parade beads and collect $50.",
+  "deck": "Chance",
+  "kind": "place_card",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Wall Street, The Protest",
+  "caption": "You brought a sign. The sign had a typo.",
+  "rule": "Advance as normal; collect $10 from every other player for signing; on a roll of 1 you are arrested and go to Jail.",
+  "deck": "Chance",
+  "kind": "place_card",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Rodeo Drive, Window Shopping",
+  "caption": "You only went in to look. The clerk looked at your shoes. You bought the shoes.",
+  "rule": "Advance as normal; pay $100 and draw a Chance card as your gift bag.",
+  "deck": "Chance",
+  "kind": "place_card",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Fisherman's Wharf, The Sea Lions",
+  "caption": "They took the dock. They have always taken the dock.",
+  "rule": "Advance as normal; every player who owns a Harbor pays you $50.",
+  "deck": "Chance",
+  "kind": "place_card",
+  "status": "settled",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Lombard Street, The Crooked Street",
+  "caption": "You drove down it in a straight line. Everyone on the hill was upset.",
+  "rule": "Advance as normal; after landing, move back 2 spaces because the street is crooked.",
+  "deck": "Chance",
+  "kind": "place_card",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Eight Mile Road, One Shot",
+  "caption": "One opportunity. You forgot the second line.",
+  "rule": "Advance as normal; roll: 4-6 collect $200 for the freestyle; 1-3 pay $50 for the boos.",
+  "deck": "Chance",
+  "kind": "place_card",
+  "status": "settled",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Peachtree Street, The Wrong Peachtree",
+  "caption": "Every street in the city is called Peachtree. You are on a different one.",
+  "rule": "Advance as normal; roll: 1-3 it is the wrong one, go back to where you started and pay $20 for the ride.",
+  "deck": "Chance",
+  "kind": "place_card",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Fenway Park, Foul Ball",
+  "caption": "You caught it. You also caught it with your face.",
+  "rule": "Advance as normal; roll: even you win free tickets and collect $100; odd you pay $50 for the ambulance.",
+  "deck": "Chance",
+  "kind": "place_card",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Ocean Drive, Sunburn",
+  "caption": "The sun was out. The sunscreen was not.",
+  "rule": "Advance as normal; lose your next turn to a sunburn, and collect $50 from the Pool for aloe.",
+  "deck": "Chance",
+  "kind": "place_card",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Marvin Gardens, The Gardener",
+  "caption": "His name is Marvin. He brought a hose and a very detailed plan for your tulips.",
+  "rule": "Advance as normal; collect $30, and a rival of your choice pays you $20 for the tulips.",
+  "deck": "Chance",
+  "kind": "place_card",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Canal Street, The Missing Canal",
+  "caption": "There is a canal. There is no canal. There was a canal.",
+  "rule": "Advance as normal; pay $20 for the ferry, and take a Travel Voucher.",
+  "deck": "Chance",
+  "kind": "place_card",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Gran Vía (Madrid), The Late Dinner",
+  "caption": "Dinner was at ten. You were told eight. You ate three baskets of bread alone, and the owner brought you a very large bill.",
+  "rule": "Advance as normal; pay $100 for the meal INSTEAD of rent, and take the doggy bag, a Travel Voucher.",
+  "deck": "unassigned",
+  "kind": "place_card",
+  "status": "settled",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Rue Lafayette (Paris), The Rude Waiter",
+  "caption": "He insulted your shoes, your accent and your order. You have never been so happy.",
+  "rule": "Advance as normal; pay $30 and draw a Chance card; rent is as normal.",
+  "deck": "unassigned",
+  "kind": "place_card",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Rua Garrett (Lisbon), The Tram",
+  "caption": "It is not a tram. It is a roller coaster that learned where the stops are.",
+  "rule": "Advance as normal; roll a die and ride that many extra spaces forward; rent is as normal where you first land.",
+  "deck": "unassigned",
+  "kind": "place_card",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Avenue Princesse Grace (Monaco), The Yacht",
+  "caption": "A very large yacht. A very small parking space.",
+  "rule": "Advance as normal; pay $100 parking INSTEAD of rent, take a Travel Voucher, and every other player owning a Harbor pays you $50.",
+  "deck": "unassigned",
+  "kind": "place_card",
+  "status": "settled",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Trafalgar Square (London), The Pigeons",
+  "caption": "One pigeon. Then forty. Then a man selling seed who knows you.",
+  "rule": "Advance as normal; rent as normal; roll: odd a pigeon takes your hat, pay $30; even a tourist tips you $50.",
+  "deck": "unassigned",
+  "kind": "place_card",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Abbey Road (London), The Crossing",
+  "caption": "Four men crossed it in a line. Now everybody wants a photo and nobody will move.",
+  "rule": "Advance as normal; every other player pays you $10 for the photo.",
+  "deck": "unassigned",
+  "kind": "place_card",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Piazza di Trevi (Rome), Make a Wish",
+  "caption": "You threw in a coin. It was the wrong pocket.",
+  "rule": "Advance as normal; pay $10 into the Pool; on a 6 your wish comes true and you collect $300.",
+  "deck": "unassigned",
+  "kind": "place_card",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Shibuya Crossing (Tokyo), The Scramble",
+  "caption": "Three thousand people. Everyone is going the other way.",
+  "rule": "Advance as normal; the crowd carries you 3 extra spaces in whichever direction you choose.",
+  "deck": "unassigned",
+  "kind": "place_card",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Herengracht (Amsterdam), The Bicycle",
+  "caption": "Nine thousand bicycles. All of them are at the bottom of the canal.",
+  "rule": "Advance as normal; on a 1 you fall in and pay $50; any other roll finds you a bike, a Travel Voucher.",
+  "deck": "unassigned",
+  "kind": "place_card",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Eixo Monumental (Brasília), The Road That Never Turns",
+  "caption": "The road never turns. It was designed that way. It is a lot.",
+  "rule": "Advance as normal; after you arrive, your next move cannot switch lanes, whatever you roll.",
+  "deck": "unassigned",
+  "kind": "place_card",
+  "status": "settled",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Kohlmarkt (Vienna), The Coffee House",
+  "caption": "They brought a glass of water, a newspaper and a very small cake. You have been there four hours. Nobody minds.",
+  "rule": "Advance as normal; lose your next turn lingering, and collect $50 from the Bank for the newspaper you did not read.",
+  "deck": "unassigned",
+  "kind": "place_card",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Ringstrasse (Vienna), The Ring Road",
+  "caption": "You took the Ring. You took it again. It is a ring.",
+  "rule": "After arriving, carry on all the way around your lane back to the Ringstrasse, collecting pay corners passed, and pay $100 for tram tickets.",
+  "deck": "unassigned",
+  "kind": "place_card",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Ginza (Tokyo), The $400 Melon",
+  "caption": "One melon. In a box. With a ribbon. It is delicious.",
+  "rule": "Advance as normal; pay $400 for the melon INSTEAD of rent, and every other player collects $10 from the Bank for a slice.",
+  "deck": "unassigned",
+  "kind": "place_card",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Via Sacra (Rome), The Triumph",
+  "caption": "You marched in with a procession, a very large eagle and two captives who were mostly cousins.",
+  "rule": "Advance as normal; every other player pays you $20 in tribute, and you pay $50 for the eagle's feed.",
+  "deck": "unassigned",
+  "kind": "place_card",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Via del Corso (Rome), The Race",
+  "caption": "Horses, no riders, straight down the street. And you bet it all on a horse named \"Old Unreliable\".",
+  "rule": "Advance as normal; rent as normal; roll: 5-6 you win $200; 1-2 you are trampled and lose your next turn.",
+  "deck": "unassigned",
+  "kind": "place_card",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Sheikh Zayed Road (Dubai), Taller Than Last Week",
+  "caption": "There is a building here that is the tallest building. Then there is another one. Then there is a taller one.",
+  "rule": "Advance as normal; pay $500 and raise one of your buildings by one rung.",
+  "deck": "unassigned",
+  "kind": "place_card",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Avenida Madero (Mexico City), The Pedestrian Street",
+  "caption": "No cars. No rules. A man playing an accordion in a costume.",
+  "rule": "Advance as normal; no rent is due here because cars cannot come in; pay $20 for the song instead.",
+  "deck": "unassigned",
+  "kind": "place_card",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Rue Neuve (Brussels), The Waffle",
+  "caption": "You were promised a waffle. The waffle was larger than your head.",
+  "rule": "Advance as normal; pay $20 for the waffle INSTEAD of rent, and take a Travel Voucher for the leftovers.",
+  "deck": "unassigned",
+  "kind": "place_card",
+  "status": "proposal",
+  "source": "card ideas bank"
+ },
+ {
+  "title": "Katy Freeway (Houston), Twenty-Six Lanes",
+  "caption": "",
+  "rule": "At the next Transit Station you pass you may switch lanes whatever you rolled, to either neighbour.",
+  "deck": "unassigned",
+  "kind": "place_card",
+  "status": "proposal",
+  "source": "deck plan and untouched systems"
+ },
+ {
+  "title": "Pennsylvania Avenue (Washington), The Motorcade",
+  "caption": "",
+  "rule": "For FIVE rounds no player may land on your square; they must stop one short (a security perimeter).",
+  "deck": "unassigned",
+  "kind": "place_card",
+  "status": "settled",
+  "source": "deck plan and untouched systems"
+ },
+ {
+  "title": "Kentucky Avenue, The Derby",
+  "caption": "",
+  "rule": "Every player rolls; the highest roller collects $300 and runs that many spaces extra, the lowest loses a turn.",
+  "deck": "unassigned",
+  "kind": "place_card",
+  "status": "proposal",
+  "source": "deck plan and untouched systems"
+ },
+ {
+  "title": "Bahnhofstrasse (Zurich), The Vault",
+  "caption": "",
+  "rule": "For FIVE rounds no card may look at, target or change your cash, investment or held cards.",
+  "deck": "unassigned",
+  "kind": "place_card",
+  "status": "settled",
+  "source": "deck plan and untouched systems"
+ },
+ {
+  "title": "Kings Avenue (Canberra), The Lake Crossing",
+  "caption": "",
+  "rule": "Puts a mark on a player: the next time they reach London Bridge (either end) they cross it whatever they rolled; then the mark goes away. No timer.",
+  "deck": "unassigned",
+  "kind": "place_card",
+  "status": "settled",
+  "source": "deck plan and untouched systems"
+ },
+ {
+  "title": "Champs-Élysées, The Arc de Triomphe Roundabout",
+  "caption": "",
+  "rule": "After arriving, roll a die twice and choose which result to use as your next move.",
+  "deck": "unassigned",
+  "kind": "place_card",
+  "status": "proposal",
+  "source": "deck plan and untouched systems"
+ },
+ {
+  "title": "Red Square (Moscow), The Parade",
+  "caption": "",
+  "rule": "Every other player skips their next move to watch and pays you $50 for a seat.",
+  "deck": "unassigned",
+  "kind": "place_card",
+  "status": "proposal",
+  "source": "deck plan and untouched systems"
+ },
+ {
+  "title": "Delancey Street (New York)",
+  "caption": "",
+  "rule": "Cross the Williamsburg Bridge, or let the next player cross in your place and collect $50 from them.",
+  "deck": "unassigned",
+  "kind": "place_card",
+  "status": "proposal",
+  "source": "deck plan and untouched systems"
+ },
+ {
+  "title": "St. Charles Place (New Orleans)",
+  "caption": "",
+  "rule": "Streetcar: move forward to the nearest OWNED property of any owner and pay half its rent.",
+  "deck": "unassigned",
+  "kind": "place_card",
+  "status": "proposal",
+  "source": "deck plan and untouched systems"
+ },
+ {
+  "title": "Unter den Linden (Berlin), The Wall Goes Up and The Wall Comes Down",
+  "caption": "",
+  "rule": "For five rounds a crossing you choose is closed to everyone; when the five rounds end every player standing on that crossing's squares collects $100.",
+  "deck": "unassigned",
+  "kind": "place_card",
+  "status": "proposal",
+  "source": "deck plan and untouched systems"
+ },
+ {
+  "title": "Sherbrooke Street (Montréal)",
+  "caption": "",
+  "rule": "Move to the square directly opposite on your lane, collecting pay corners on the way (card says one of the longest streets).",
+  "deck": "unassigned",
+  "kind": "place_card",
+  "status": "proposal",
+  "source": "deck plan and untouched systems"
+ },
+ {
+  "title": "Karl Johans Gate (Oslo)",
+  "caption": "",
+  "rule": "Central Station to the Royal Palace; first rule was an Eixo no-lane-switch twin, which clashes with Eixo Monumental, so the shape is open.",
+  "deck": "unassigned",
+  "kind": "place_card",
+  "status": "proposal",
+  "source": "deck plan and untouched systems"
+ },
+ {
+  "title": "Nowy Świat (Warsaw), Rebuilt",
+  "caption": "",
+  "rule": "Unmortgage one of your properties free, or raise one building one rung.",
+  "deck": "unassigned",
+  "kind": "place_card",
+  "status": "proposal",
+  "source": "deck plan and untouched systems"
+ },
+ {
+  "title": "Gator Bowl Boulevard (Jacksonville), Game Day",
+  "caption": "",
+  "rule": "Rock-paper-scissors duel with a rival; the winner collects $200.",
+  "deck": "unassigned",
+  "kind": "place_card",
+  "status": "proposal",
+  "source": "deck plan and untouched systems"
+ },
+ {
+  "title": "Mediterranean Avenue (Atlantic City), Bargain Basement",
+  "caption": "",
+  "rule": "Buy the cheapest unowned property in any colour group for half its price.",
+  "deck": "unassigned",
+  "kind": "place_card",
+  "status": "proposal",
+  "source": "deck plan and untouched systems"
+ },
+ {
+  "title": "Michigan Avenue (Chicago), The Magnificent Mile",
+  "caption": "",
+  "rule": "Collect for each property you own in the next 13 squares ahead on your lane.",
+  "deck": "unassigned",
+  "kind": "place_card",
+  "status": "proposal",
+  "source": "deck plan and untouched systems"
+ },
+ {
+  "title": "Independence Avenue (Washington), Free Admission",
+  "caption": "",
+  "rule": "For a round no rent is due on any property on this lane.",
+  "deck": "unassigned",
+  "kind": "place_card",
+  "status": "proposal",
+  "source": "deck plan and untouched systems"
+ },
+ {
+  "title": "Electric Company",
+  "caption": "",
+  "rule": "The power comes back on: ends the blackout and pays whoever sat in it.",
+  "deck": "unassigned",
+  "kind": "place_card",
+  "status": "proposal",
+  "source": "deck plan and untouched systems"
+ },
+ {
+  "title": "Cell Block",
+  "caption": "",
+  "rule": "An inmate's cell block collects $50 for each inmate while they sit.",
+  "deck": "unassigned",
+  "kind": "place_card",
+  "status": "proposal",
+  "source": "deck plan and untouched systems"
+ },
+ {
+  "title": "Airport",
+  "caption": "",
+  "rule": "Layover: skip your next move and take a Travel Voucher.",
+  "deck": "unassigned",
+  "kind": "place_card",
+  "status": "proposal",
+  "source": "deck plan and untouched systems"
+ },
+ {
+  "title": "Harbor",
+  "caption": "",
+  "rule": "Fog: no Harbor ride this round.",
+  "deck": "unassigned",
+  "kind": "place_card",
+  "status": "proposal",
+  "source": "deck plan and untouched systems"
+ },
+ {
+  "title": "Car",
+  "caption": "",
+  "rule": "Car Lot item, $3000: a permanent extra die; repossessed if you go to Jail.",
+  "deck": "unassigned",
+  "kind": "other",
+  "status": "settled",
+  "source": "shop and items later idea"
+ },
+ {
+  "title": "Sports Car",
+  "caption": "",
+  "rule": "Car Lot item, $8000: two permanent extra dice.",
+  "deck": "unassigned",
+  "kind": "other",
+  "status": "settled",
+  "source": "shop and items later idea"
+ },
+ {
+  "title": "Taxi",
+  "caption": "",
+  "rule": "Car Lot item, $100, sold only at the lot: a one-time ride to any square (direct move, no salary).",
+  "deck": "unassigned",
+  "kind": "other",
+  "status": "settled",
+  "source": "shop and items later idea"
+ },
+ {
+  "title": "Gun",
+  "caption": "",
+  "rule": "One-use item: shoot a player in your lane; they lose a turn and respawn at a hospital square.",
+  "deck": "unassigned",
+  "kind": "other",
+  "status": "settled",
+  "source": "shop and items later idea"
+ },
+ {
+  "title": "Pickpocket",
+  "caption": "",
+  "rule": "One-use item: steal 20% of the money of a player in your lane.",
+  "deck": "unassigned",
+  "kind": "other",
+  "status": "settled",
+  "source": "shop and items later idea"
+ },
+ {
+  "title": "Hammer",
+  "caption": "",
+  "rule": "One-use item: breaks a barrier.",
+  "deck": "unassigned",
+  "kind": "other",
+  "status": "settled",
+  "source": "shop and items later idea"
+ },
+ {
+  "title": "Teleporter",
+  "caption": "",
+  "rule": "One-use item: swaps your position with another player's; nothing else changes.",
+  "deck": "unassigned",
+  "kind": "other",
+  "status": "settled",
+  "source": "shop and items later idea"
+ },
+ {
+  "title": "Banking Crash",
+  "caption": "The vault is stuck, and the line is out the door.",
+  "deck": "Global Events",
+  "kind": "other",
+  "rule": "Global event. While it is active, no player may cash out more than 25% of an investment at a time, rounded to the nearest dollar.",
+  "status": "revised 2026-12-03",
+  "source": "Dad 2026-12-03 noon",
+  "aether": "OPEN: how long does it stay active?"
+ },
+ {
+  "title": "The Fortune Cat",
+  "caption": "It is gold, it waves one paw, and it is weirdly smug about it.",
+  "deck": "Shenanigans",
+  "kind": "play_now",
+  "rule": "A lucky cat appears on your square and you collect $50. For one round it wanders. Each other player it crosses rolls a die for a fortune: 1 collect everything in the Pool; 2 one of your properties gets a free building level (cannot build: collect $100); 3 draw an Employee, Public Works or Stock card, your choice; 4 take a Get Out of Jail Free card; 5 draw a Community Chest card; 6 double your investment (none: collect $100). You, who played it, only collect the $50.",
+  "aether": "Dad's lists of 1:50 PM, in his order. The drawer is the least affected, per his 11-28 balance note. Open: what counts as crossing paths; who rolls the cat; 'damage' and 'enhance' are read here as one building level down or up, which needs the buildings system; where the Get Out of Jail Free card comes from; the $50 for the Fortune Cat's drawer is Aria's reading of 'least rewarded'.",
+  "status": "revised 2026-12-03",
+  "source": "Dad 2026-12-03 1:35 PM"
+ },
+ {
+  "title": "Wrong Door, Right Pigeon",
+  "caption": "You followed a pigeon through a door marked STAFF ONLY. It was the Stock Exchange. The pigeon has a portfolio.",
+  "rule": "Advance to the Stock Exchange; if you pass a Pay Corner, collect your income. A die picks the company from the share list (a 6 means your choice); you may buy one share of it at half the par price.",
+  "deck": "Shenanigans",
+  "kind": "play_now",
+  "aether": "Aria's proposal, Dad's 2:28 PM ruling. Aether: does arriving by a card count as 'landing' for dividends and the share purchase? All amounts are placeholders.",
+  "status": "revised 2026-12-03",
+  "source": "Dad 2026-12-03 2:28 PM"
+ },
+ {
+  "title": "The Trading Floor Tango",
+  "caption": "Everyone on the floor started dancing. Shares changed hands. The music sucked.",
+  "rule": "Advance to the Stock Exchange; if you pass a Pay Corner, collect your income. Swap one share with the player on your left, each handing over one share picked blind by the other. If either of you has no share, you swap token positions instead.",
+  "deck": "Shenanigans",
+  "kind": "play_now",
+  "aether": "Dad 2:44 PM: same no-stock hole as Fat Finger. Aria's answer: swap positions instead (wonky, and never free money). Aether: arriving by a card counts as landing? All amounts placeholders.",
+  "status": "revised 2026-12-03",
+  "source": "Dad 2026-12-03 2:28 PM"
+ },
+ {
+  "title": "The Landing Party",
+  "caption": "You told the pigeon. The pigeon told everyone.",
+  "rule": "Advance to the Stock Exchange; if you pass a Pay Corner, collect your income. Every other player rolls a die; the lowest roller also advances to the Stock Exchange. Dividends pay out for each landing.",
+  "deck": "Shenanigans",
+  "kind": "play_now",
+  "aether": "Aria's proposal, Dad's 2:28 PM ruling. Aether: does arriving by a card count as 'landing' for dividends and the share purchase? All amounts are placeholders.",
+  "status": "revised 2026-12-03",
+  "source": "Dad 2026-12-03 2:28 PM"
+ },
+ {
+  "title": "Upside-Down Ticker",
+  "caption": "The ticker tape ran backwards. A man sold everything he owned and bought it all back.",
+  "rule": "Advance to the Stock Exchange; if you pass a Pay Corner, collect your income. This time, instead of buying a share you may sell one of yours to the Bank for double its par price.",
+  "deck": "Shenanigans",
+  "kind": "play_now",
+  "aether": "Aria's proposal, Dad's 2:28 PM ruling. Aether: does arriving by a card count as 'landing' for dividends and the share purchase? All amounts are placeholders.",
+  "status": "revised 2026-12-03",
+  "source": "Dad 2026-12-03 2:28 PM"
+ },
+ {
+  "title": "A Very Public Broker's Fee",
+  "caption": "The broker has a boat. You are paying for the boat.",
+  "rule": "Advance to the Stock Exchange; if you pass a Pay Corner, collect your income. Then pay the Pool 10% of your cash, rounded to the nearest dollar.",
+  "deck": "Shady Business",
+  "kind": "play_now",
+  "aether": "Aria's proposal, Dad's 2:28 PM ruling. Aether: does arriving by a card count as 'landing' for dividends and the share purchase? All amounts are placeholders.",
+  "status": "revised 2026-12-03",
+  "source": "Dad 2026-12-03 2:28 PM"
+ },
+ {
+  "title": "A Hot Tip from a Man Named Dave",
+  "caption": "Dave said it was a sure thing. Dave has not been seen since.",
+  "rule": "Advance to the Stock Exchange; if you pass a Pay Corner, collect your income. You must buy one share of a company a die picks (a 6 means the table picks), paying par plus $50. If you are short, sell or mortgage to pay.",
+  "deck": "Shady Business",
+  "kind": "play_now",
+  "aether": "Aria's proposal, Dad's 2:28 PM ruling. Aether: does arriving by a card count as 'landing' for dividends and the share purchase? All amounts are placeholders.",
+  "status": "revised 2026-12-03",
+  "source": "Dad 2026-12-03 2:28 PM"
+ },
+ {
+  "title": "Dividends, Redirected",
+  "caption": "The cheque went to a different address. The address is a bakery.",
+  "rule": "Advance to the Stock Exchange; if you pass a Pay Corner, collect your income. The dividends this landing sets off are paid to the Pool instead of to the shareholders.",
+  "deck": "Shady Business",
+  "kind": "play_now",
+  "aether": "Aria's proposal, Dad's 2:28 PM ruling. Aether: does arriving by a card count as 'landing' for dividends and the share purchase? All amounts are placeholders.",
+  "status": "revised 2026-12-03",
+  "source": "Dad 2026-12-03 2:28 PM"
+ },
+ {
+  "title": "Compliance Hold",
+  "caption": "Your paperwork is in order. Your paperwork is in a very long line.",
+  "rule": "Advance to the Stock Exchange; if you pass a Pay Corner, collect your income. You lose your next turn while the paperwork clears.",
+  "deck": "Shady Business",
+  "kind": "play_now",
+  "aether": "Aria's proposal, Dad's 2:28 PM ruling. Aether: does arriving by a card count as 'landing' for dividends and the share purchase? All amounts are placeholders.",
+  "status": "revised 2026-12-03",
+  "source": "Dad 2026-12-03 2:28 PM"
+ },
+ {
+  "title": "Free Round of Shares",
+  "caption": "The bell rang. The bartender at the Exchange said the first one is on the house.",
+  "rule": "Advance to the Stock Exchange; if you pass a Pay Corner, collect your income. You may buy one share on arrival. Every other player may also buy one share of any company right now, wherever they are, at half price.",
+  "deck": "Community Chest",
+  "kind": "play_now",
+  "aether": "Aria's proposal, Dad's 2:28 PM ruling. Aether: does arriving by a card count as 'landing' for dividends and the share purchase? All amounts are placeholders.",
+  "status": "revised 2026-12-03",
+  "source": "Dad 2026-12-03 2:28 PM"
+ },
+ {
+  "title": "The Whip-Round",
+  "caption": "They passed the hat round for you. It was not optional. Somebody wrote your name on the hat.",
+  "rule": "Advance to the Stock Exchange; if you pass a Pay Corner, collect your income. Choose one share of any company. Every other player splits its par price between them, evenly, and you take the share. A player who cannot pay their part sells or mortgages to do it.",
+  "deck": "Community Chest",
+  "kind": "play_now",
+  "aether": "Dad 2:40 PM: a gift of shares was too powerful, so it became a whip-round the other players pay for. Title is Aria's. Aether: rounding of the split, and what happens when someone truly cannot pay.",
+  "status": "revised 2026-12-03",
+  "source": "Dad 2026-12-03 2:28 PM"
+ },
+ {
+  "title": "A Friend at the Exchange",
+  "caption": "You waved. They waved back. Both of you were holding a share.",
+  "rule": "Advance to the Stock Exchange; if you pass a Pay Corner, collect your income. Choose another player; they also advance to the Stock Exchange and may buy one share there. Dividends pay out for each landing.",
+  "deck": "Community Chest",
+  "kind": "play_now",
+  "aether": "Aria's proposal, Dad's 2:28 PM ruling. Aether: does arriving by a card count as 'landing' for dividends and the share purchase? All amounts are placeholders.",
+  "status": "revised 2026-12-03",
+  "source": "Dad 2026-12-03 2:28 PM"
+ },
+ {
+  "title": "Dividend Day Picnic",
+  "caption": "Everyone brought a dish. Nobody brought a calculator.",
+  "rule": "Advance to the Stock Exchange; if you pass a Pay Corner, collect your income. Name one company: every shareholder in it, you included, collects that company's dividend now, on top of the normal payout.",
+  "deck": "Community Chest",
+  "kind": "play_now",
+  "aether": "Aria's proposal, Dad's 2:28 PM ruling. Aether: does arriving by a card count as 'landing' for dividends and the share purchase? All amounts are placeholders.",
+  "status": "revised 2026-12-03",
+  "source": "Dad 2026-12-03 2:28 PM"
+ },
+ {
+  "title": "Opening Bell Luck",
+  "caption": "You rang the bell. The bell rang back.",
+  "rule": "Advance to the Stock Exchange; if you pass a Pay Corner, collect your income. Collect $200 from the Bank, and you may buy one share. (Good.)",
+  "deck": "Chance",
+  "kind": "play_now",
+  "aether": "Aria's proposal, Dad's 2:28 PM ruling. Aether: does arriving by a card count as 'landing' for dividends and the share purchase? All amounts are placeholders.",
+  "status": "revised 2026-12-03",
+  "source": "Dad 2026-12-03 2:28 PM"
+ },
+ {
+  "title": "The Early Bird Gets the Share",
+  "caption": "You got there at six in the morning. The only other person there was the janitor, who is also a shareholder. He set the price.",
+  "rule": "Advance to the Stock Exchange; if you pass a Pay Corner, collect your income. Roll a die before you buy. On 1-3 you may buy one share at half its par price; on 4-6 it costs double. Buying is your choice either way.",
+  "deck": "Chance",
+  "kind": "play_now",
+  "aether": "Dad 2:40 PM: a 50/50 roll between half price and double. Now a mixed card rather than a good one: Aria re-labelled it. Chance now has one good (Opening Bell Luck), one mixed, two bad.",
+  "status": "revised 2026-12-03",
+  "source": "Dad 2026-12-03 2:28 PM"
+ },
+ {
+  "title": "Fat Finger",
+  "caption": "You meant to buy one. Your thumb had other plans.",
+  "rule": "Advance to the Stock Exchange; if you pass a Pay Corner, collect your income. Roll a die: on an odd number you must buy two shares of the same company at par; on an even number you must sell one share to the Bank at half par. If you own no share to sell, you pay $100 to the Pool instead.",
+  "deck": "Chance",
+  "kind": "play_now",
+  "aether": "Dad 2:40 PM asked what happens with no stock. Aria's answer: pay $100 to the Pool, so the roll can never do nothing.",
+  "status": "revised 2026-12-03",
+  "source": "Dad 2026-12-03 2:28 PM"
+ },
+ {
+  "title": "Wrong Window",
+  "caption": "You queued for forty minutes. It was the window for parking permits.",
+  "rule": "Advance to the Stock Exchange; if you pass a Pay Corner, collect your income. You lose your next turn, and the dividends from this landing go unpaid. (Bad.)",
+  "deck": "Chance",
+  "kind": "play_now",
+  "aether": "Aria's proposal, Dad's 2:28 PM ruling. Aether: does arriving by a card count as 'landing' for dividends and the share purchase? All amounts are placeholders.",
+  "status": "revised 2026-12-03",
+  "source": "Dad 2026-12-03 2:28 PM"
+ },
+ {
+  "title": "Schrödinger's Box",
+  "caption": "There is a cat in the box. Until somebody looks, it is both the luckiest cat in the world and the unluckiest. Somebody is about to look.",
+  "rule": "Open the box where you stand and roll a die: on 1-3 the Fortune Cat appears on your square; on 4-6 the Black Cat appears on your square. Then play that cat exactly as its own card says, with you as the player who played it.",
+  "aether": "Dad 3:14 PM: a Chance card, 50/50 between the two cats, so the cats have a third card. Uses the rules on The Fortune Cat and The Black Cat. Open: if a cat is already wandering, does a second one join?",
+  "deck": "Chance",
+  "kind": "play_now",
+  "status": "revised 2026-12-03",
+  "source": "Dad 2026-12-03 3:14 PM"
+ },
+ {
+  "title": "Free Bus Day",
+  "caption": "The mayor made all the buses free. Free for who? Well, for you. Obviously.",
+  "rule": "For one round, every player who rolls a Bus icon on the Speed die gets BOTH choices: they take a Travel Voucher AND go to the nearest Chance, Community Chest, Shenanigans or Shady Business square.",
+  "aether": "Dad 3:49 PM, Community Chest: reaches every player. Uses the Speed die, which no card touched before. Aether: how a round is counted when five or six players are seated.",
+  "deck": "Community Chest",
+  "kind": "play_now",
+  "status": "revised 2026-12-03",
+  "source": "Dad 2026-12-03 3:49 PM"
+ },
+ {
+  "title": "Drunken Binge",
+  "caption": "Last night involved a karaoke machine and a decision you do not remember making. The dice look different today.",
+  "rule": "On your next roll, every die counts as its opposite face: a 1 is a 6, a 2 is a 5, a 3 is a 4.",
+  "aether": "Dad's title. Solo card. Open: does the Speed die follow it too? Aria's reading: the two normal dice only.",
+  "deck": "Shenanigans",
+  "kind": "play_now",
+  "status": "revised 2026-12-03",
+  "source": "Dad 2026-12-03 3:49 PM"
+ },
+ {
+  "title": "You Called It",
+  "caption": "You said it out loud. Now you have to live with it.",
+  "rule": "Before your next roll, the game asks you to pick a total from 2 to 12, in secret. If your roll matches it exactly, collect $200; if it does not, pay $50 to the Pool.",
+  "aether": "Dad 3:35 PM: approved because it reuses the secret-pick input The Rumour Mill and Election Day already need. Solo card.",
+  "deck": "Shenanigans",
+  "kind": "play_now",
+  "status": "revised 2026-12-03",
+  "source": "Dad 2026-12-03 3:49 PM"
+ },
+ {
+  "title": "You Won a New Car!!",
+  "deck": "Chance",
+  "kind": "play_now",
+  "caption": "A man with very white teeth pointed at you. There was a curtain. Behind the curtain was a car, and behind the car was the maintenance bill.",
+  "rule": "Take a Car for free. (A Car is an extra die on every roll of yours; the Car rules are not final.)",
+  "aether": "Dad 3:57 PM: a free-car chance next to the expensive way to buy one. The rulebooks never mention cars, so a Car is our own item: where it is bought and for how much is undecided, and its odds are in the draft (third die: doubles 44% of rolls, three doubles in a row 8.8% of turns, triples 2.8%).",
+  "status": "revised 2026-12-03",
+  "source": "Dad 2026-12-03 3:57 PM"
+ },
+ {
+  "title": "Pull the Lever",
+  "deck": "Shenanigans",
+  "kind": "held",
+  "caption": "Somebody left the track switch unguarded. Somebody is you.",
+  "rule": "Held, one use. When you would pass a Transit Station, you choose your track instead of the usual even-or-odd rule: stay straight on, go to the inner track, or go to the outer track. Then the lever is spent.",
+  "aether": "Dad 3:57 PM. The usual rule (rulebook_main.txt, Railroads/Transit Stations): an even roll rides the Transit Station to the other track, an odd roll stays. Open: how 'inner' and 'outer' read on the boards with four rings.",
+  "status": "revised 2026-12-03",
+  "source": "Dad 2026-12-03 3:57 PM"
+ },
+ {
+  "title": "The Signalman",
+  "deck": "Employee",
+  "kind": "employee",
+  "caption": "He moves trains for a living. His salary moves faster.",
+  "rule": "Employee card. As long as you hold him, every time you would pass a Transit Station you choose your track: straight on, inner or outer. He draws a high salary.",
+  "aether": "Dad 3:57 PM: the permanent twin of Pull the Lever, with a high salary because it is powerful. Salary amount for Aether: higher than the other Employees.",
+  "status": "revised 2026-12-03",
+  "source": "Dad 2026-12-03 3:57 PM"
+ }
+]

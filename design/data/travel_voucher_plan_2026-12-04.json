@@ -1,0 +1,45 @@
+{
+ "edition": "Pyramid Scheme (60 vouchers plus 6 Rideshares, 66 in all); per-kind counts from assets_original/Duplicate Cards Pyramid Scheme.txt",
+ "decided_by": "Dad, 2026-12-04, 2:01 PM to 2:18 PM (the arithmetic is Aria's; Dad first counted 64)",
+ "cabs": {
+  "total": 16,
+  "held": 4,
+  "forced": 12,
+  "was": 18,
+  "note": "held: two Ahead 3 and two Back 3; forced: Ahead 3 x1, Back 3 x1, Ahead 2 x3, Back 2 x3, Ahead 1 x2, Back 1 x2"
+ },
+ "buses": {
+  "total": 12,
+  "held": 3,
+  "forced": 9,
+  "was": "13 Bus Tickets plus 3 that made every other voucher expire"
+ },
+ "rideshares": {
+  "total": 6,
+  "back": 3,
+  "ahead": 3,
+  "note": "the expiring Rideshare becomes a third Ahead; whether some are forced and some held is still open"
+ },
+ "transit_tokens": {
+  "total": 6,
+  "held": 3,
+  "forced_at_next_crossing": 3,
+  "note": "forced ones go off at the next crossing; you still choose which way to go or to go straight, but not when it happens"
+ },
+ "bridge_crossing": 5,
+ "plane_ticket": 3,
+ "ferry_ticket": 3,
+ "greyhound": {
+  "total": 2,
+  "was": 3
+ },
+ "private_jet": {
+  "total": 2,
+  "was": 3
+ },
+ "monorail_pass": 3,
+ "total_vouchers": 58,
+ "deck_ceiling": 100,
+ "room_for_place_cards": 42,
+ "expiring_vouchers": "removed: the Bus Tickets and the Rideshare that made every other voucher expire become forced rides"
+}

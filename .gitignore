@@ -1,7 +1,7 @@
-# Someone else's work, downloaded for Dad's private table: never versioned, never pushed.
-assets_original/
-rulebook_main.txt
-rulebook_pyramid.txt
+# The original art and the two rulebooks are someone else's work, downloaded for Dad's private table.
+# They were kept out of version control until 2026-12-14, when Dad said they may go to Serein's repo as they
+# are (public, free to use, not being broadcast or published; permissions and credit would be needed if it ever
+# were). Do not publish this game anywhere wider without asking him first.
 
 # Working files
 __pycache__/

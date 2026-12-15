@@ -1,0 +1,27 @@
+# The family table: the Chance deck, 100 slots, in full (draft, 2026-11-28)
+
+Draft, Aria. The first full deck list, for Dad to veto freely. Source: the three Chance sheets in `C:\monopoly-play\assets_original\`, read card by card (a grid of 7 rows by 10 on sheet one, and two strips of 10 and 20); the deck is exactly 100 cards (box-count control passed). Two partly cut cards at chunk edges are marked. Nothing is built. Dad's rule for Chance (2026-11-28): *"the simple ones that are direct like pool shark or others like it should probably be chance cards as they are either good or bad or wonky"*.
+
+**The arithmetic.** 100 slots = the mod's 100 minus 6 sent to the Stock Tip pile minus 23 cut = **71 mod cards kept**, plus **29 of ours** = 100.
+
+**A. The 6 mod cards that move to the Stock Tip pile** (Advance to the Stock Exchange, the salary lines as printed): the six copies in Chance.
+
+**B. The 23 mod cards proposed to be CUT, and why.**
+- *Fourteen plain named streets* (each just "advance to X, buy it or pay rent"): Boylston, Lombard, Via Sacra, High Street, Randolph, Katy Freeway, West Temple, Dekalb, Broad Street, Bourbon Street, Boardwalk, Illinois, Saint Charles Place, Ponte Vedra Boulevard. Eleven more plain streets are KEPT and rewritten as funny travel cards (Dad: *"we need a few more travel to X space cards"*), so the board's streets are still visited.
+- *Second copies:* the second Advance to the Pay Corner, the second Advance to the Nearest Railroad, the second Advance to the Nearest Monorail.
+- *Same-shape money duplicates:* Social Media Fail and New Fitness Craze (both "pay each other player $100", kept as one: You Are Elected as the Chairperson); Holiday Bonus (a second "collect $300", kept as Loan Matures); School Fees (a plain pay-the-Pool); Investor Pu…alls Out (a plain pay-the-Bank, text cut at the chunk edge); Get Taken for a Ride (a plain "go to the nearest Cab Company", which Taxi Wars and HEY! TAXI already cover). (Count: 14 streets + 3 second copies + 6 duplicates = 23.)
+
+**C. The 71 mod cards KEPT (each gets a funny voice; held cards keep their effect).**
+- *Held cards, 15:* Just Say NO (2), Get Out of Jail Free, Short the Market!, Excellent Accounting, See You In Court!, Buyer's Market, Zero Dollars, Foreclosed Property Sale, A Property? I'll Steal It!, Loaded Die, Deflect Rent!, Cunning Disguise (text cut), Fatal Heart Attack!, Always Bank on Family.
+- *Travel-to cards, to be rewritten with a funny reason (28):* Pay Corner, Nearest Railroad, Nearest Utility, Nearest Monorail, Tax Refund, Ride the Subway, Squeeze Play, Get Rollin' (Roll Three), HEY! TAXI (Black & White Cab), Garbage Day (Trash Collector), Tunnel Vision (Holland Tunnel), 09:30 A.M. (Opening Bell), Ride on the Reading, Ride on the Central, Ride on the Yellow Monorail, Purchase Opportunity, Same Day Delivery, and the eleven kept streets (Occupy Wall Street, Gran Vía, Majura Road, Rue Lafayette, Lago Sul, Kalku Street, Rua Garrett, Avenue Princesse Grace, Vermont Avenue, Marvin Gardens, Go Touch Grass).
+- *Money and wonky cards (28; 15 + 28 + 28 = 71):* Forward Thinker, Property Taxes, Capital Gains Tax, We've Got Diversity!, Chairperson, Stock Market CRASH!, Caught Insider Trading!, Foreign Cars Flood the Market!, Travel is all the Rage!, Entertainment Rocks!, Electric Car Shocking Success!, Loan Matures!, Make General Repairs, FIFTEEN DOLLARS!, Win the Marathon!, MARDI GRAS!, Hurricane makes landfall!, Taxi Wars are not Fare!, Changing Lanes, Go Back Three Spaces, Mega-Jackpot!, Shouldn't the Train be here already?, Take a Risk, Utility Problems, Hiring Fair, Layoffs, New Investor!, Go To Jail! (a few of these are stock, employee or investment cards that wait for those systems).
+
+**D. The 29 of OURS that live in Chance.** *Dad's simple-and-direct group (21):* Leap Day, The Shortcut, Speed Bump, Tailwind, Daylight Savings, Raccoon in the Bank, The Pool Party, Pool Shark, Snake Eyes Day, Visiting Hours, The Insider, Honest Mistake, Found a Wallet, Lucky Socks, The Magic Eight Ball, The Nap, Lemonade Stand, Pothole, Lottery Ticket in the Laundry, Piggy Bank, Pet Rock Empire. *Aimed at the untouched systems (8):* Multi-Level Marketing, Casual Friday, Ribbon Cutting, Cake Day, The Pawn Shop, Wrong Platform, Tunnel of Love, Wild Card Wednesday.
+
+**E. What this deck now covers, and what it still misses.** Touched: pay corners, jail, Travel Vouchers, dice, the Pyramid Scheme, Employees, Public Works, Birthday Gift, mortgages, transit, the tunnel, Wild Card, Lotto. Still thin in Chance: investment (only the mod's three), the second board, and stocks beyond the Stock Tip pile. Those suit Shenanigans and Shady Business better.
+
+**E2. Dad's change, same night: streets with a funny story stay.** Of the 14 plain streets proposed for cutting, Boardwalk, Bourbon Street and Lombard Street are SAVED with funny stories and an extra action (and nine more streets already in the deck get stories too: Wall Street, Rodeo Drive, Fisherman's Wharf, Eight Mile Road, Peachtree, Fenway Park, Ocean Drive, Marvin Gardens, Canal Street; all twelve are in the ideas bank, ninth batch). That puts 74 mod cards in Chance, so three of ours move to other decks to keep the total at 100.
+
+**F. For Dad to veto.** The 23 cuts above, and the idea of keeping 11 streets as funny travel cards instead of cutting them all. Everything is reversible; the deck is a list until it is built.
+
+Author: aria

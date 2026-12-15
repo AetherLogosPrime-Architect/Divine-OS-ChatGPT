@@ -1,0 +1,1112 @@
+ Insane Monopoly: Pyramid Scheme
+
+                                         Introduction
+
+This Rulebook will cover any changes and new mechanics required to understand and
+play the Pyramid Scheme Expansion to Insane Monopoly. The rules of Insane
+Monopoly itself will not be discussed in significant detail within these pages.
+An average four player game will last roughly twelve to sixteen hours before the first
+player goes bankrupt. For a shorter game, consider a game of Diplomacy :)
+
+                                          Equipment
+
+The Insane Monopoly Pyramid Scheme Expansion Set contains the following items,
+some of which were present in Insane Monopoly:
+
+    - Expanded Main Board
+    - Expanded Second Board
+    - Jail Board
+    - Card Draw Board
+    - Card Discard Board
+    - Pyramid Card Draw / Discard Board
+    - Global Event Board
+    - 5 Regular Dice (2 White, 1 Green, 1 Blue, 1 Teal)
+    - 1 Speed Die (Red)
+    - 1 Speedier Die (Orange)
+    - 1 Scheme Die (Yellow)
+    - 2 Investment Dice (Grey)
+    - 1 Mystery Card Die
+    - 2 Jail Dice
+    - Infinite Money (1$, 5$, 10$, 20$, 50$, 100$, 500$, 1,000$)
+    - 69 Tokens
+    - 100 Chance Cards
+    - 100 Community Chest Cards
+    - 100 Shenanigans Cards
+    - 100 Shady Business Cards
+    - 50 Revised Public Works Cards
+    - 50 Public Works Buildings
+    - 6 Pyramid Scheme Cards
+    - 6 Risky Pyramid Scheme Cards
+    - 6 Additional "Pyramid Scheme Grows" Cards (3 Regular, 3 Risky)
+    - 6 Additional "Pyramid Scheme Collapses!" Cards (3 Regular, 3 Risky)
+    - 50 Revised Employee Cards
+    - 50 Global Event Cards
+    - 60 Travel Vouchers
+    - 6 Rideshare Vouchers
+    - 30 Stock Certificates
+
+                                                                     1 of 24
+    - 11 Train Depots
+    - 4 Cab Stands
+    - 4 Harbor Ports
+    - 4 Airport Terminals
+    - 4 Monorail Stations
+    - 215 Title Deeds (22 Original, 12 Super Add-Ons, 30 Ultimate,
+
+         55 Insane, 96 Pyramid Scheme)
+    - 14 Utility Deeds
+    - 11 Railroad Deeds
+    - 4 Cab Company Deeds
+    - 4 Harbor Deeds
+    - 4 Airport Deeds
+    - 4 Monorail Deeds
+    - 4 Cell Block Deeds
+    - 40 Roll Three Cards
+    - 150 Houses
+    - 50 Hotels
+    - 30 Skyscrapers
+    - 10 Auction Decks
+    - 10 Calculators
+    - 10 Money Counters (Set to $7000)
+    - 10 Investment Tracker Counters
+    - 10 Pyramid Scheme Value Counters
+    - 10 Jail Counters
+    - 10 Court Fees Counters
+    - 1 Jackpot Tracker Counter
+    - 1 Pool Tracker Counter
+
+                           Changes from Insane Monopoly
+
+Both boards have been modified to have four distinct tracks of properties on them.
+
+The new property groups are:
+    - Main board, innermost ring:
+             - Johnson City, USA
+             - Jacksonville, USA
+    - Main board, outermost ring:
+             - Detroit, USA (replacing Minneapolis, USA)
+    - Sub board, second ring:
+             - Inverness, Scotland (replacing Detroit, USA)
+    - Sub board, third ring:
+             - Mexico City, Mexico
+             - Warsaw, Poland
+             - Oslo, Norway
+             - Madrid, Spain
+
+                                                                    2 of 24
+             - Canberra, Australia
+             - Paris, France
+             - Zurich, Switzerland
+    - Sub board, outermost ring:
+             - Brasilia, Brazil
+             - Minsk, Belarus
+             - Riga, Latvia
+             - Vienna, Austria
+             - Wellington, New Zealand
+             - Lisbon, Portugal
+             - Amsterdam, Netherlands
+             - Brussels, Belgium
+             - Dubai, United Arab Emirates
+             - Monaco
+
+Five new Railroads and four new Utilities were added as well.
+
+The new Railroads are:
+    - Seashore Lines
+    - Williamstown Railroad
+    - Central Railroad
+    - West Jersey Railroad
+    - Jersey Central
+
+The new Utilities are:
+    - Satellite Television Provider
+    - Cell Phone Company
+    - Postal Service
+    - Alarm Company
+
+Rents for Railroads and Utilities were adjusted for the increased numbers present
+(owning fewer had their rent values lowered as it was easier to own many railroads or
+utilities).
+The property values of the innermost track of the sub board have also been
+modified. Each color group now has only two face values instead of three.
+
+    - The first group is now valued at $220 and $290 (from $200, $250, and $300).
+    - The second group is now valued at $400 and $470 (from $350, $400, and
+
+         $450).
+    - The third group is now valued at $580 and $650 (from $500, $550, and $600).
+
+Some color groups have also had the cost to build a house modified by up to $50 for
+balance purposes and to have a stronger correlation to their face values. Those
+changes are:
+
+    - Miami: Up $50 from $50 to $100 per House, Hotel and Skyscraper.
+    - Atlanta & San Francisco: Up $50 from $100 to $150 per House, Hotel and
+
+         Skyscraper.
+
+                                                                    3 of 24
+    - Los Angeles & New York: Down $50 from $300 to $250 per House, Hotel and
+         Skyscraper.
+
+    - Philadelphia: Down $50 from $250 to $200 per House, Hotel and Skyscraper.
+         [This change has been reversed in version 3.12]
+
+All Skyscraper rent values were adjusted accordingly.
+
+Employees and Public Works: Some Employees and Public Works Buildings were
+modified or removed for balancing purposes.
+
+                                       Starting Money
+
+All players start with $2,000 more than they would in a standard game of Insane
+Monopoly, for an initial starting total of $7,000.
+If playing with 4 players or fewer, starting with the following additional funds is
+recommended, but not required:
+
+         4 Players: $1,000 more, for a total of $8,000
+         3 Players $2,000 more, for a total of $9,000
+         2 Players: $4,000 more, for a total of $11,000
+
+                                      Pyramid Scheme
+
+Whenever a player lands on or passes the Pyramid Scheme space, their turn is
+immediately interrupted and they must perform one of the following actions before
+resuming their movement:
+
+    - Draw a Pyramid Scheme Card
+    - Draw a Risky Pyramid Scheme Card
+    - Cash Out their Pyramid Scheme
+
+If a player chooses to draw a card from the a Pyramid Scheme Deck:
+    - First, the player chooses which deck they wish to draw from.
+             - The Standard Pyramid Scheme Deck has a white card back.
+             - The Risky Pyramid Scheme Deck has a red card back.
+    - The player takes the top card from the corresponding deck and follows the
+         instructions written on the card.
+    - The instructions will either be:
+             - Add money to the Pyramid Scheme.
+             - Add money to the Pyramid Scheme or multiply it by a set value.
+             - Send the player to Jail ("Pyramid Scheme Collapses!")
+                      - If the player is sent to Jail, the player must remove ALL money
+                           from their Pyramid Scheme and return it to the Bank, and then
+                           move directly to Jail.
+
+                                                                    4 of 24
+                      - If drawn from the Risky Pyramid Scheme deck, the player must
+                           additionally pay the Pool a fine equal to the value of their
+                           Pyramid Scheme before being sent to Jail, and any rent
+                           collected while in Jail is forfeit to the Bank until they post bail,
+                           roll doubles or use a "Get out of Jail Free" card.
+
+                      - If a player is sent to Jail from a Pyramid Scheme card, the
+                           remainder of their movement is canceled (including bonus moves,
+                           if any) and the movement phase of their turn is immediately over
+                           (even if they rolled doubles), as if they had landed on a "Go To
+                           Jail" space.
+
+                      - However, if a player has no money in their Pyramid Scheme and
+                           they draw a "Pyramid Scheme Collapses!" card, the card is
+                           discarded with no effect and the player resumes their turn as
+                           normal.
+
+If a player chooses to cash out their Pyramid Scheme:
+    - They collect the value of their Pyramid Scheme from the Bank and then restart
+         a new Pyramid Scheme with an initial value of $100 from the Bank - unless the
+         value of their Pyramid Scheme was under $100, in which case it remains at $0.
+
+Whenever a player cashes out OR draws a "Pyramid Scheme Collapses!" card, both
+the Pyramid Scheme deck and the Risky Pyramid Scheme deck are reshuffled - even if
+the "Pyramid Scheme Collapses!" card does not take effect for any reason.
+Every player is provided with a counter to track their Pyramid Scheme value.
+
+A "Just Say `NO'!" card may be used to cancel a "Pyramid Scheme Collapses!" card. In
+such a case, the card is ignored and the player resumes their turn as usual. Reshuffle
+both Pyramid Scheme decks.
+
+                                          Scheme Die
+
+In addition to rolling two normal dice and the Speed Die, players must also now roll
+the Scheme Die on their turn. The Scheme Die has six unique faces, each with different
+effects, which are as follows:
+
+    - Pyramid: Add the highest face value multiplied by five (×5) to your Pyramid
+         Scheme.
+             - If the highest face value is a double, multiply it by ten (×10).
+             - If the highest face value is shared by three dice, add $100 to your
+                  Pyramid Scheme.
+
+                                                                    5 of 24
+             - If the highest face value is shared by four dice, add $500 to your
+                  Pyramid Scheme. Note that this is only possible with certain Employees
+                  or Global Events in play.
+
+             - If the highest face value is shared by five dice, add $5000 to your
+                  Pyramid Scheme. Note that this is only possible by using the Mechanic
+                  while the Ludicrous Speed Global Event is in play.
+
+             - Any Mr. Monopoly Icon or Bus Icon on the Speed Die are considered a
+                  zero.
+
+    - Consider the examples below for more clarification:
+             - If you rolled 6-4-Bus-Pyramid, you would add 6x$5=$30 to your Pyramid
+                  Scheme.
+             - If you rolled 3-3-5-Pyramid, you would add 5x$5=$25 to your Pyramid
+                  Scheme.
+                      - Note that even though the double threes would add more to your
+                           Pyramid Scheme, you must use the die or dice with the greatest
+                           number of pips showing, which in this case is five.
+             - If you rolled 3-3-2-Pyramid, you would add 3x$10=$30 to your Pyramid
+                  Scheme, even if one of the dice showing 3 pips is the Speed Dice.
+             - If you rolled 1-1-1-Pyramid, you would add a flat $100 to your Pyramid
+                  Scheme.
+
+Dividends (Mr. Monopoly receiving money): The roller (and ONLY the roller)
+collects 50% dividends on all stocks they own, rounded up. Add up the total
+amount for all stocks before dividing by two.
+
+Investment Down (Red Arrow): Lower your Investment by 5%. If you have no
+Investment, do nothing.
+
+Investment Up (Green Arrow): Raise your Investment by 10%. If you have no
+Investment, do nothing.
+
+Single Die: After resolving your standard movement, you must perform an additional
+bonus move using one normal die.
+
+    - If you rolled a Mr. Monopoly Icon or a Bus Icon with the Speed Die, you choose
+         in what order you wish to resolve your Bonus Moves.
+             - Treat this extra die move as you would an ordinary move. If you land on:
+                      - An unowned property, you may purchase it or put it up for
+                           auction.
+                      - An owned property, pay rent if unmortgaged.
+                      - Subway with a Single Die Bonus Move to resolve, you may use
+                           your Single Die Bonus Move to go to any space on either board
+                           (except for the other Subway). Do not roll an additional die in this
+                           case.
+                      - Any other space, follow the instructions as written on the space.
+
+                                                                    6 of 24
+Mystery Card: When this is rolled, you do all bonus movement and actions first before
+you use the Mystery Card die to determine which deck to draw from. Resolve the
+result of the die.
+If you roll "Wild" on the Mystery Die, you may draw the top card from any one of the
+following decks: Chance, Community Chest, Shenanigans, Shady Business, Roll 3,
+Employee, Public Works, Travel Voucher, Global Event.
+
+                                           Monorails
+
+When landing on an owned Monorail, the player may pay $50 to the player who owns
+the Monorail, or $20 to the pool if they are the owner to travel to any other Monorail,
+regardless of whether or not it is owned.
+Rent is not paid on the space traveled to.
+You may not purchase the space traveled to if it is unowned.
+
+A player may build a Monorail Station on an owned Monorail for $300. A Monorail
+Station doubles the rent charged on that space. This does not affect the price to
+travel to another Monorail. A Monorail Station can be sold back to the Bank for $150.
+
+                                         Global Event
+
+When landing on or passing the Global Event space, draw the top card from the
+Global Event deck. The effects of the Global Event happen immediately and remain in
+play until removed from play, unless otherwise indicated on the card.
+
+There can be a maximum of 3 Global Events in play at any given time. If there are
+less than 3 in play, place the newly drawn card face up next to the Global Event deck.
+
+If there are already 3 in play, discard any active Global Event and replace it with
+the newly drawn card. The discarded card's effect no longer applies.
+
+A Global Event card which reads "Play this card immediately" is placed in the discard
+pile after the action on the card is performed.
+
+If there are no cards remaining in the Global Event deck, shuffle the discard pile into
+a new draw pile.
+
+Edge Case: The Clairvoyant Employee may be used to look at the top two cards of
+the Global Event deck, unless there is only one card remaining, in which case it may
+not be used.
+
+Edge Case: The last card in the Global Event deck is "Effective Lobbying". The discard
+pile is reshuffled as the card indicates that a new card must be drawn.
+
+                                                                    7 of 24
+Edge Case: The first card is "Same Old News". In this case, the card is discarded
+without effect.
+
+                                           Wild Card
+
+A player who lands on the "Wild Card" space may draw a card from any of the
+eight decks of cards on the draw board. They may not draw a Travel Voucher if
+there are none remaining in the deck. They may not draw a Global Event card.
+
+                                         Opening Bell
+
+When passing or landing on Opening Bell, a player must roll the two gray
+Investment dice, even if they have no Investment.
+
+    - One die dictates if their Investment goes up or down.
+    - One die dictates how much the Investment changes.
+After rolling the dice, the player modifies their Investment accordingly.
+
+                                          Shinkansen
+
+If a player lands on Shinkansen, they must advance directly to any railroad and
+take another turn.
+
+    - Any doubles rolled to land on Shinkansen are voided.
+    - For the purposes of three consecutive doubles, landing on Shinkansen resets the
+
+         count, and a player is only sent to Jail if they roll three consecutive doubles
+         after moving to a railroad.
+    - A player rolling triples to move to Shinkansen is required to take another turn.
+    - If a player moves to a railroad that is unowned, they may purchase it or put it
+         up for auction before taking their additional turn.
+    - If a player moves to a railroad owned by another player, they do not pay rent.
+    - If a player lands on, or advances to Shinkansen with bonus moves remaining on
+         the dice (Mr. Monopoly bonus move, Bus Icon, Single Die), the player performs
+         the bonus move after advancing directly to the Railroad of their choosing, and
+         then takes another turn.
+    - When advancing to a Railroad from Shinkansen, the player chooses which track
+         they wish to move to. However, if they roll an even number* on their next roll,
+         they switch tracks as per usual Transit Station rules. If the player's next
+         movement was from a Mr. Monopoly bonus move or a Bus Icon bonus move, the
+         player chooses which track they wish to advance along.
+
+*Unless the "Railroad Switch Error" Global Event is in play, in which case a player
+would switch tracks on an odd roll and remain on their chosen track on an even roll.
+
+                                                                    8 of 24
+                                              Lotto
+
+A player passing or landing on the Lotto space rolls four regular dice. The Jackpot
+starts at $2000.
+
+Results range from:
+    - They pay into the Jackpot.
+    - Add money to the Jackpot from the Bank.
+    - Collect money from the Bank as listed on the space.
+    - Collect a portion of the Jackpot.
+    - Collect the entire Jackpot.
+
+A straight is a consecutive run of four numbers (1-2-3-4, 2-3-4-5 or 3-4-5-6). 4-5-6-1,
+5-6-1-2 and 6-1-2-3 are not considered valid straights.
+
+If a player wins the Jackpot, the Jackpot is reset to $2000. Players playing with the
+same groups for multiple games may keep a running Jackpot between games, however
+this is not required.
+
+                                        Speeding Fine
+
+A player who lands on the "Speeding Fine" space adds up pips showing on all dice
+rolled, including the Speed Die, if applicable. They then must pay the Pool a fine of
+$30 times the total number of pips.
+If Speeding Fine is landed on from a Single Die Bonus Move, only the pips showing on
+that die are considered.
+
+Edge Case: The "Tax Fruader" Employee may not be used to avoid paying a Speeding
+Fine, as this is not a tax space.
+
+                                          Commission
+
+A player who lands on or passes the "Commission" space adds up pips showing on all
+dice rolled, including the Speed Die, if applicable. They then collect $20 times the
+total number of pips.
+If Commission is landed on or passed from a Single Die Bonus Move, only the pips
+showing on that die are considered.
+
+                   Stock Tax, Investment Tax and Property Tax
+
+A player who lands on the "Stock Tax" space pays the Pool $50 per share of Stock
+they own.
+
+                                                                    9 of 24
+For example, a player who owns 3 shares of National Utilities and 1 share of General
+Radio would pay (3+1)x$50 = $200 to the Pool.
+
+A player who lands on the "Investment Tax" space pays the Pool a tax equal to 50% of
+their current Investment value, rounded up.
+If a player has no Investment, they pay nothing.
+
+A player who lands on the "Property Tax" space pays the Pool a tax of $15 per
+property they own, regardless of whether or not it is mortgaged.
+Transit properties such as Railroads, Cab Companies and Airports as well as Utilities
+and Cell Blocks all count as properties.
+
+                                       Stimulus Check
+
+When passing or landing on Stimulus Check:
+     Collect $300 if you rolled a 5 or less.
+     Collect $400 if you rolled a 6, 7, 8, or 9.
+     Collect $500 if you rolled a 10 or more, or if you passed with a Mr. Monopoly
+         Bonus Move.
+
+                               Advance to the Pay Corner
+
+A player who draws an "Advance to the Pay Corner" card advances to the Pay Corner
+on their current track and collects income as described below, unless otherwise
+specified by the card drawn.
+Pay Corners are listed from the innermost track outward.
+Main Board:
+
+    - Commission: Collect $20 times the number of pips showing on the dice.
+    - Bonus: Collect $300.
+    - Go: Collect $200 and a Public Works Card.
+    - Pay Day: Collect $400.
+Second Board:
+    - Cruise: Collect $200 and a Public Works Card, regardless of your roll.
+    - Investment: Collect triple your Investment and you may reinvest up to $300
+
+         (unless your maximum is higher).
+    - Pyramid Scheme: Perform a Pyramid Scheme action (see "Pyramid Scheme"
+
+         section).
+    - Stimulus Check: Collect $500, regardless of your roll. Note that if you are
+
+         advancing to Stimulus Check, you advance to the first Stimulus Check space
+         you reach.
+
+                                                                   10 of 24
+                                           Jail Board
+
+When sent to Jail for any reason, place your token on the Jail board starting square.
+
+If this is your first or second time being sent to Jail, place your token on the inner
+track starting square.
+If this is your third (or greater) time being sent to Jail, congratulations! You are a
+repeat offender. Place your token on the outer track starting square.
+
+Until you are released from Jail, roll the two Jail dice. Move as many spaces as you
+rolled pips, then follow the instructions on the space you land on.
+
+If you rolled an Odd Jobs or Inmate Card face, draw the appropriate card after
+resolving your normal movement. If you exited Jail before the end of your movement,
+or landed on a space which resulted in you leaving Jail, do not draw any cards.
+
+The Odd Jobs and Inmate Card faces are considered a matching pair for doubles -
+meaning that if you roll Odd Jobs on one die and Inmate Card on the other, you take
+another turn.
+
+If you draw an Odd Jobs card, put it back in the deck and reshuffle it immediately
+after resolving the effects of the drawn card.
+
+If you draw an Inmate card, resolve the effects and then place the card in the
+corresponding discard pile. If the deck is exhausted, shuffle the discard pile into a
+new draw pile.
+Do not keep the card unless instructed to do so.
+
+If you roll doubles while in Jail, you take another turn in Jail.
+There is no limit on how many consecutive doubles you can roll while in Jail.
+
+If you land on "Lose One Turn", your next turn is skipped.
+If you land on "Lose One Turn" after rolling doubles, your turn ends. Losing your
+additional roll from doubles is counted as the lost turn, so roll normally on your next
+turn.
+
+If you land on "Lose Two Turns" after rolling doubles, your turn ends, and your next
+turn is skipped.
+
+You may NOT build, trade, or perform any action on a skipped turn.
+
+If you land on "Reverse Direction", your entire next turn consists of backwards
+movement - even if you roll doubles! If you roll doubles, you continue to move
+backwards until the end of your turn. Follow Cell Block rules as normal.
+
+                                                                    11 of 24
+If you land on or pass the final space of the Jail board, post bail of $50 and pay all
+your pending Court Fees (if any), then move your token to Just Visiting.
+
+If your final roll in Jail was a roll of doubles, take another turn! If you roll three more
+consecutive doubles after leaving Jail however, you are sent directly back to Jail.
+
+While in Jail, you may not use Travel Vouchers or Employees (and any employees you
+own with no salary are ignored while you are in Jail), with the exception of the Bribed
+Guard Employee.
+
+Cell Block spaces are properties which may be purchased, auctioned, sold and traded
+like any other properties. Unlike most other properties however, there are no buildings
+that can be built on Cell Blocks.
+
+If you have a Get out of Jail Free card, you may use it at any time while in Jail to
+move directly to Just Visiting without posting bail or paying any Court Fees.
+
+If you land on a space which reads "Get out of Jail Free", immediately move your token
+to Just Visiting. Do not post bail or pay Court Fees.
+
+Unlike all other properties, Cell Blocks are NOT considered for all properties being
+purchased with regards to the Mr. Monopoly Bonus Move advancing a player to the
+nearest property where they would pay rent when all properties are owned.
+
+When passing a Cell Block on an even roll, switch tracks.
+When passing a Cell Block on an odd roll, remain on the same track.
+If you land exactly on a Cell Block, it is your next roll that determines if you switch
+tracks or remain on your previous track.
+
+While in Jail, you are allowed to perform any standard actions (build or sell buildings,
+participate in auctions, trade with other players, and so on) unless otherwise specified.
+
+All Court Fees are calculated at the time you are sent to Jail. Any effects that
+happen in Jail do not alter the value of your Court Fees - except for drawing or
+receiving cards which give you new Court Fees.
+
+If you land on a space that gives you Court Fees, note it down. You must pay these
+Court Fees the next time you are prompted to pay Court Fees - even if you get out
+of Jail without paying them!
+These Court Fees are not considered as Court Fees cards and can only be removed by
+landing on "Inmate of the Year" or by drawing a card prompting you to remove all of
+your pending Court Fees, such as "Presidential Pardon".
+
+Edge Case: If you build the Lawyer's Office while in Jail, your court fees are NOT
+reduced by 50%, as the value of the Court Fees was calculated when you were sent to
+Jail. However, if you build the Lawyer's Office while in Jail, and you receive more Court
+Fees while you are still in Jail, the new Court Fees received are reduced by 50%.
+
+                                                                   12 of 24
+                                Suggested "House Rules"
+
+The following are all "House Rules" which have been found to make the game more
+enjoyable to play. Players are encouraged to experiment with them and use as many
+as they like.
+
+                        Suggested "House Rule" 1 - Employee Draft
+
+    1. At the start of every game, draw Employees from the Employee Deck equal to
+         twice the number of players plus one additional Employee.
+
+    2. Reveal the identities of all Employees drawn.
+    3. Determine an order in which players will select Employees in a draft consisting
+
+         of two rounds.
+
+A "Draft Lottery" bag, with tokens numbering from 1 to 90 is present to allow a
+randomized order. Each player may be assigned one or more numbers which are then
+placed in the bag before the bag is shuffled and numbers drawn from it at random to
+determine the Draft Order.
+
+We recommend that the second round of the Employee Draft is done in reverse order
+to the first round, meaning the player who selected last in the first round selects first
+in the second round.
+
+Draft selections of future games may be traded and sold during normal gameplay.
+Players may use this method, or any other method to determine in what order
+Employees are chosen, such as by auction or by reverse finishing order of the previous
+game (player bankrupted first would get first selection while the player who won
+would pick last).
+Any Employee not selected in the Employee Draft is returned to the Employee Deck,
+which is then shuffled.
+
+This Employee Draft is not required, but in play-testing, we found that starting each
+player with two Employees made the game more enjoyable and spiced up the game a
+bit.
+
+The number of draft rounds, or employees drawn may be altered from game to game
+however players so desire.
+
+                                                                   13 of 24
+                        Suggested "House Rule" 2 - Set Your Spawn
+
+After determining turn order, at the start of every player's turn, they may choose to
+begin the game on Go or on Cruise.
+Players may wait until it is their turn before deciding.
+
+            Suggested "House Rule" 3 - You Just Activated My Trap Card
+
+Whenever a player draws a Chance, Community Chest, Shenanigans, Shady Business
+or Inmate Card, they look at it privately before revealing it to the other players.
+If it is a card which does not take effect immediately, the player keeps the card face
+down in front of them until the effects take place, or the effects are activated by the
+player.
+However, Court Fees cards are to remain face up and revealed to other players, even
+though the effect is not immediate.
+Players may also reveal select face down cards privately to other players or publicly to
+all players at any time.
+Transactions may still take place with face down cards, however it is generally advised
+to reveal the cards to trading partners before trading it. Note that this is not a rule
+and there is no penalty for lying about your face down cards.
+
+                      Suggested "House Rule" 4 - Variable Vouchers
+
+Before the game begins, add one of each type of Travel Voucher to the Travel
+Voucher deck. Shuffle the deck, and remove the same number of cards that were
+added.
+This adds uncertainty to how many of each type of Travel Voucher is in play during
+the game - especially regarding the number of vouchers which expire all other
+vouchers in play.
+A set of 15 Travel Vouchers, one of each type, can be found in the Goodie Bag.
+
+                                                                   14 of 24
+                                 Edge Cases / Rules FAQ
+
+These sections primarily focus on the many questions players have asked and we've
+compiled a list of these questions, ranging from fundamentals to advanced play. The
+bold and underlined text in each answer are your straight-to-the-point answers for
+each question, but we still added some further explanations for those who need
+additional information.
+
+                                        Turn Order/Phases
+
+         Q1. There are no Travel Vouchers or Employees remaining in their respective
+decks and I rolled Travel Voucher or Employee for a Mystery Die roll. What happens?
+
+         A1. Nothing. The Mystery Die roll has no effect in such a case. If Wild is rolled,
+a deck with cards remaining in it must be selected. Regarding Employees, an
+Employee may only be stolen from another player if a player is prompted to draw an
+Employee Card from the "Draw an Employee Card" space.
+
+         Q2. The Roll 3 deck was exhausted and I landed on Roll 3. Do I get a new card?
+         A2. If there are any cards in the Roll 3 discard pile, shuffle those into a new
+draw deck, and draw a Roll 3 card before you roll the dice for Roll 3. If there are no
+Roll 3 cards in the discard pile, you do not draw a new Roll 3 card, but you do roll
+the dice for Roll 3.
+
+         Q3. I rolled a Mr. Monopoly Bonus Move and a Bonus Die Bonus Move. I rolled
+an even number with my normal roll and then an odd number for my Bonus Die Bonus
+Move, which I chose to resolve before the Mr. Monopoly Bonus Move. I come to a
+Transit Station with the Mr. Monopoly Bonus Move. Do I cross it?
+
+         A3. No. You use your most recent roll to determine if you cross on the Transit
+Station or not. By resolving the Bonus Die Bonus Move first, you change your roll from
+an even roll to an odd roll, so you do not cross the Transit Station when crossing it in
+the above case.
+
+         Q4. I passed a Pay Corner from a Bus Icon Bonus Move. Do I collect the
+maximum amount, like for a Mr. Monopoly Bonus Move?
+
+         A4. No. Collect the amount from the Pay Corner based on the pips showing on
+the dice.
+
+         Q5. The only remaining unowned properties are Cell Blocks, and I rolled a Mr.
+Monopoly Bonus Move. What happens?
+
+         A5. Advance to the nearest property where you owe rent and pay the rent.
+Cell Blocks do not count for the Mr. Monopoly Bonus Move as the Speed Die is not
+rolled while in Jail.
+
+                                                                   15 of 24
+             Chance, Community Chest, Shenanigans, Shady Business Cards
+
+         Q1. I drew a card that lets me downgrade another player's Skyscrapers to
+Hotels, but there are no Hotels remaining in the bag. What happens?
+
+         A1. The target player downgrades to Hotels and then is forced to sell the
+Hotels to have four Houses on each property in that color group they own. If
+there are not enough Houses in the bag for this, they must keep selling until there are
+enough Houses in the bag that they can build. They may not sell Houses from other
+properties to keep Houses in the target color group - however they may sell Houses
+from other properties they own to rebuild Houses in the target color group on their
+next turn. Any Houses or Hotels sold beyond the initial downgrade cause the player to
+receive 50% of the house value from the Bank.
+
+         Q2. I drew a "Lane Change" card which moves me to an inner track, but there
+is no corresponding property as I am near a corner space. Where do I go, and do I
+resolve the effects of my new space?
+
+         A2. Move directly to the nearest space on that track. In the above case, you
+go to the corner space. Resolve the effects of your new space as if you landed there.
+
+         Q3. How does the "Interruption" card work?
+         A3. You may play this card during another player's turn. Once they resolve
+their current movement (normal dice movement, Mr. Monopoly Bonus Move, Bus Icon
+Bonus Move, Extra Die), their turn ends immediately. They are not permitted to build,
+sell buildings, trade, mortgage or unmortgage property, or play any Chance,
+Community Chest, Shenanigans, Shady Business or Inmate Cards, other than a "Just
+Say `NO'!" to counter your "Interruption" card. They resolve the space they advance to
+as a result of their current movement. If used after all movements have been resolved,
+the turn simply ends immediately. This can be used to halt trade negotiations, or
+prevent buildings from being built. It cannot be used before a player has rolled the
+dice, so it cannot be used to, for example, prevent a player from building Houses
+before they roll the dice.
+
+         Q4. How does the "Hit the Brakes" card work?
+         A4. You may stop your movement at any point along the way to where your
+normal pips movement would have ended. It cannot be used during a Mr. Monopoly
+Bonus Move, Bus Icon Bonus Move, or Bonus Die Bonus Move. Consider the following
+examples:
+         Example 1: A player begins their turn on "Go", and rolls a 12. This roll would see
+them cross the Transit Station at Reading Railroad and land on Magazine Street. The
+player in this example can use "Hit the Brakes" to instead land on any space they
+passed along the way - any space from Mediterranean Avenue to Cable Company.
+Even though if they were to stop on Cable Company, they would have only moved 11
+spaces, they still cross the Transit Station at Reading Railroad because they rolled a
+12.
+
+                                                                   16 of 24
+         Example 2: From Cruise, a player rolls 3 - 3 - Mr. Monopoly Bonus Move -
+Bonus Die. Using "Hit the Brakes", they can land on Belvedere Place, Summit Circle,
+Philadelphia Railway, Abbey Road or Sewage System. They resolve the effects of the
+space landed on (taking a voucher if they stop on Philadelphia Railway), and then
+their movement ends. Their bonus moves are all canceled, as is the extra turn they
+would have received for rolling doubles. They may still buy or sell buildings, trade,
+mortgage or unmortgage properties, and so on before ending their turn, as their turn
+is not over, only their movement is halted.
+
+         Q5. A player used a "Rent Dodge" card after landing on my property. Can I
+use a "Just Say `NO'!" to force them to pay the rent?
+
+         A5. Yes. The same applies for other, similar cards such as "The Rent is Too Darn
+High!", "Special Online Pricing", "Comped Room", etc.
+
+                                            "Just Say YES!/NO!"
+
+         Q1. Can I use a "Just Say `NO'!" to cancel a Global Event card I just drew?
+         A1. Yes. The effects are ignored and the Global Event is moved straight to the
+discard pile. Do not draw another Global Event card.
+
+         Q2. Can I use a "Just Say `NO'!" to cancel a "Pyramid Scheme Collapses!" card
+I just drew?
+
+         A2. Yes. The effects are ignored and both Pyramid Scheme Decks are
+reshuffled. Do not draw another Pyramid Card, and resume your turn as usual.
+
+         Q3. Can I use a "Just Say `YES'!" to cancel ANY "Just Say `NO'!" card played,
+even if the "Just Say `NO'!" is not played to cancel an action I performed against
+another player?
+
+         A3. Yes. A "Just Say `YES!'" can be used to cancel ANY "Just Say `NO'!" card
+played, regardless of who played it and what was negated.
+
+         Q4. Can I use a "Just Say `NO'!" to cancel a "Just Say `NO'!" card played by
+another player to cancel a card which they drew that affects me, such as "Stock
+Market CRASH!", "Black Thursday!", "Mardi Gras!", or any Global Event card?
+
+         A4. No. They have canceled the entire card, which is not an action against you.
+
+         Q5. Someone landed on my property and played "Off The Grid" to get out of
+paying me rent. Can I use a "Just Say `NO'!" to negate it?
+
+         A5. No. "Off The Grid" is a card which affects the player who played the card,
+not the player receiving rent. It is not a card played specifically against you, and thus,
+you cannot cancel it. The same applies for "Deflect Rent" and "Split The Bill!" -
+though the player being forced to pay rent from those cards can use a "Just Say
+`NO'!" to cancel the card effects..
+
+                                                                   17 of 24
+         Q6. Someone landed on my property and played "The Rent is Too Darn High!"
+to lower the rent they owe me to only $50. Can I use a "Just Say `NO'!" to negate it?
+
+         A6. Yes. "The Rent is Too Darn High!" is a card which affects the player who is
+collecting rent by specifically reducing the rent they are about to collect, and thus,
+can be canceled by using a "Just Say `NO'!". The same applies for cards such as "Rent
+Dodge" and "Reverse Rent".
+
+         Q7. Someone landed on my property and another played "Cunning Disguise"
+to collect the rent which normally would have been owed to me. Can I use a "Just Say
+`NO'!" to negate it?
+
+         A7. Yes.
+
+         Q8. The "One For All" Global Event is in play. Can I use a "Just Say `NO'!" to
+negate the effects of a card someone else drew on me?
+
+         A8. No. If the player who drew the card uses a "Just Say `NO'!" to negate the
+card however, it is negated for everyone.
+
+                                    Public Works & Buildings
+
+         Q1. I have a Monopoly with no houses but I've built a School in the color group.
+Is the $300 extra rent from the School tripled?
+
+         A1. No. The only rent that is doubled or tripled for majorities or monopolies is
+the base land rent for an unimproved lot. Any additional rent bonuses from Public
+Works buildings are calculated afterwards - but before the Monopoly Tower is
+considered, if applicable.
+
+         Q2. I have a majority in a color group with 3 houses on each property, and I
+acquire another property in that group. Am I forced to immediately build more houses
+or sell existing houses to keep builds even?
+
+         A2. No. However, you cannot build on any other, already built properties until
+the new, unimproved property is built up to at least the minimum number of houses on
+another property in the color group (in this case, 3 houses. If you owned 3 in a color
+group and had 2 with 3 houses and 1 with 2 houses, you would only need to build up
+to 2 houses). This can be done in one build or multiple builds (for example, you can
+build 1 house on each of your next 3 turns). If you sell houses, you do not need to sell
+all of the houses, but you must sell evenly among built properties. If you acquire two
+new properties in a group you have a majority in (for example, you have 3 of 5
+properties in a group and get two more in a trade, or buy the remaining unowned
+ones over time), you must build evenly among the unimproved / less improved ones
+until they are at the same level as the others. You cannot, for example, after acquiring
+two new properties in a group you have a majority in with hotels, build a hotel on one
+of the new properties without building at least 4 houses on the other (unless you have
+the Receptionist, in which case you must build at least 3 houses on the other).
+
+                                                                   18 of 24
+         Q3. I have 2 properties in a 4-property color group. Do I own a majority in this
+color group?
+
+         A3. No. You need to own 2 out of 3, 3 out of 4 or 3 out of 5 properties in a
+color group to be considered to own a majority in that color group.
+
+         Q4. I have built the Stock Exchange Public Works building and another player
+has landed on that space while also having the Stockbroker Employee. I also have
+the Wall Street Trader Employee. Am I allowed to purchase a stock? Are they
+allowed to purchase two stocks?
+
+         A4. No to both. The Wall Street Trader and Stockbroker employees may only
+be used when one of the Stock Exchange spaces are landed on.
+
+         Q5. I have a recruitment office built and the "Restructuring" Global Event
+card gets drawn. Do I collect $100 per Employee drawn from this effect?
+
+         A5. No. You only collect money when Employees are drawn which increase the
+total number of Employees in play - that is to say, whenever an Employee is drawn
+from the deck as a result of landing on a space which prompts a drawing of an
+Employee card (even if the player drawing the Employee card is in Jail!) or as a result
+of a Chance, Community Chest, Shenanigans or Shady Business card. Note that
+stealing an Employee also does not give you any money.
+
+                                           Travel Vouchers
+
+         Q1. Can a Bus Ticket be used to move around the board to a space behind me
+on the same side of the board?
+
+         A1. No. You can only move forward on the same side of the board. To end up
+behind where you were would result in traveling along other sides of the board.
+
+         Q2. I rolled a Mr. Monopoly Bonus Move and a Bonus Die. Can I use a Travel
+Voucher before the Mr. Monopoly Bonus Move and then a second Travel Voucher
+before resolving the Bonus Die?
+
+         A2. No. You can only use one Travel Voucher per turn. However, if you rolled
+doubles, it is considered as an additional turn and you can use one more voucher. The
+only exception to this rule are for vouchers which state "This voucher may be combined
+with other Travel Vouchers". (See Q5 of this section below for more on combining
+Travel Vouchers.)
+
+         Q3. If I use a Travel Voucher to advance to a property, can I purchase the
+property I move to?
+
+         A3. It depends on the type of voucher used:
+         If it is a Free Cab Fare, Rideshare, Bus Ticket or Greyhound, then yes.
+         If it is a Private Jet, Ferry Ticket, Transit Token, Monorail Pass or Plane Ticket,
+then no.
+         If the Travel Voucher specifies that rent is not owed for advancing to a space,
+then the space is not interacted with - meaning you cannot purchase it either.
+
+                                                                   19 of 24
+         Q4. There are no more Travel Vouchers in the draw pile. Do we reshuffle the
+discarded Travel Vouchers into a new draw pile?
+
+         A4. No.
+
+         Q5. What does it mean when a Travel Voucher contains the text "Can be
+combined with other vouchers."?
+
+         A5. It means that multiple Travel Vouchers can be played simultaneously,
+provided that they all have that text on them. For example, I can combine a "Move
+forward 3 spaces" with a "Move backwards 1 space" to move forward 2 spaces. Under
+normal Travel Voucher rules, this would require two turns, and cannot be done all at
+once. However, both those vouchers contain the text "Can be combined with other
+vouchers.", so I am able to use them both simultaneously. It is important to note that
+only the net result is considered. In the above example, I did not move forward 3
+and then backwards 1 (meaning if I started 3 spaces away from a Pay Corner, I did
+not collect money for landing on it). I only move forward two spaces and resolve the
+effect of my final space.
+
+         Q6. I used a Private Jet and combined it with a "Move forwards 3 spaces"
+Travel Voucher to move forward 3 spaces after moving to an Airport or Harbor of my
+choosing. Do I take another turn?
+
+         A6. Yes.
+
+         Q7. I used a Private Jet. Am I permitted to use a Travel Voucher during my
+additional turn, even if I combined the Private Jet with other Travel Vouchers?
+
+         A7. Yes.
+
+         Q8. I used a Travel Voucher to land on the "Shinkansen" space. Am I permitted
+to use a Travel Voucher during my additional turn?
+
+         A8. Yes.
+
+                                              Employees
+
+         Q1. The Employee deck is empty, and I landed on "Make a Friend" while in Jail.
+Do I get to steal an Employee from another player?
+
+         A1. No. You can only steal an Employee from another player as a result of an
+exhausted Employee deck if you are prompted to draw an Employee Card from the
+"Draw an Employee Card" space.
+
+         Q2. I have a Foreman and build Houses at 10% off. Does this affect the resale
+price or the Realtor's payments?
+
+                                                                  20 of 24
+         A2. No and yes. Money received for selling Houses back to the Bank remains
+at 50% of the value as listed on the Title Deed. The Realtor receives 20% of the
+money paid to build the Houses - which means 20% of the Houses at 20% off.
+
+         Q3. I have the Realtor and another player uses a Receptionist to go from 3
+Houses directly to a Hotel. Do I get paid for one built house or two?
+
+         A3. You receive 20% of the money on all Houses, Hotels and Skyscrapers built -
+which in this case is one Hotel. You do not receive 20% of the salary paid to the
+Receptionist as that is not part of the payment for building a House, Hotel or
+Skyscraper.
+
+         Q4. I have the Recruiter and Human Resources Employees. How many
+Employees do I draw for passing "Draw an Employee Card"?
+
+         A4. One. You draw two cards only if you land on or advance to the "Draw an
+Employee Card" space.
+
+         Q5. Does the extra die rolled from Ludicrous Speed or the Mechanic count
+towards Utility rent due?
+
+         A5. No.
+
+         Q6. Ludicrous Speed is in play and/or I used the Mechanic employee this turn,
+but I also rolled triples. What do I do with the extra die?
+
+         A6. Ignore it.
+
+         Q7. I used "Split the Bill'' and the Shrewd Shopper Employee. Which happens
+first?
+
+         A7. Whichever you use first. If you decrease the rent due by 10% first, the rent
+you split is lessened. If you split the bill first, you can cut 10% off of 50% of the rent
+due. This does not mean you pay 40% of the rent, but 90% of 50% of the rent. For
+example, if you landed on Boardwalk with a Hotel, you owe $2000. If you split the bill,
+you owe $1000. If you then use the Shrewd Shopper, you owe $900. Note that you still
+owe $900 if you use the Shrewd Shopper first ($2000 minus 10% is $1800, half of
+which is $900). The only difference is the total rent the debtor receives ($1800 or
+$1900), and how much the person you split with is forced to pay ($900 or $1000).
+
+         Q8. I have the Appraiser Employee and landed on Holiday Sale. Do I receive
+an extra 10% discount on the property?
+
+         A8. No. You only receive a 10% discount for properties you purchase by landing
+on (or advancing to). You do not receive a 10% discount for properties purchased in
+any other manner (trading, auctions, Holiday Sale, etc). If a card told you to advance
+to a property, and you purchase it, you do receive 10% off as you are considered to
+have advanced to that property (the same applies for the Mr. Monopoly Bonus Move).
+
+         Q9. I have the Bookkeeper Employee and drew "Advance to Tax Refund". The
+card specifies that I collect 50% of the Pool, but my Employee allows me to collect
+75%. How much do I get from the Pool?
+
+         A9. 75%.
+
+                                                                   21 of 24
+         Q10. I have the Recruiter Employee and pass "Draw an Employee Card". There
+are no cards left in the deck. Do I steal an Employee from another player?
+
+         A10. Yes.
+
+         Q11. I have the Caddie Employee and the "PGA Tour" Global Event is in play.
+Which gets resolved first?
+
+         A11. PGA Tour is resolved first.
+
+                                                Global Events
+
+         Q1. When do the effects of a drawn Global Event card come into effect?
+         A1. As soon as the card is drawn. If a player passes Global Event and has 4
+spaces remaining on their movement, and draws "Slide to the Left!", the instructions
+on the card are followed, and then the player finishes their movement by advancing 4
+more spaces. If "Panama Papers" is drawn however, any remaining movement is
+nullified. If a player draws "Railroad Switch Error", it is possible that a player switches
+tracks on one Transit Station and remains on the same track on another Transit
+Station on the same roll.
+
+         Q2. How does the "Ludicrous Speed" Global Event work?
+         A2. All players now roll an additional standard die for movement. This die
+only counts for movement and is ignored when checking for doubles, triples, or
+calculating rent due for landing on a Utility, similar to the Speed Die with the
+exception of triples. However, it is considered when calculating how much money
+should be added to a player's Pyramid Scheme should they roll a Pyramid on the
+Scheme Die. If the highest pip value on any die is shared among three dice (even if
+one of them is the Ludicrous Die), add $100 to that player's Pyramid Scheme. If all
+four dice share the same value, add $500 to that player's Pyramid Scheme.
+
+         Q3. I rolled Mystery Card on the Scheme Die and drew a Global Event as a
+result. The card I drew is "So Nice, We Schemed It Twice!". Do I resolve a second
+Mystery Die?
+
+         A3. No. The effects of the Scheme Die have already been resolved.
+
+         Q4. "So Nice, We Schemed It Twice!" is in play. I rolled a Bonus Die on the
+Scheme Die. Can I use a Travel Voucher in between the two instances of my Bonus
+Die Bonus Move?
+
+         A4. No. The effects of the Scheme Die must be done consecutively,
+immediately after the other (unless the results of the first effect send you to Jail, in
+which case your turn ends immediately).
+
+         Q5. "So Nice, We Schemed It Twice!" is in play. I rolled a Mystery Card on the
+Scheme Die. Do I draw from the same deck twice, or do I roll the Mystery Die twice?
+
+                                                                  22 of 24
+         A5. Roll the Mystery Dice twice, drawing from the prompted deck each
+time. If "Joker's Wild" is also in play, draw a card from any deck, and then draw a
+card from any deck again. They can be from the same deck, or from different decks,
+but the first card must be completely resolved before the second card may be drawn.
+
+         Q6. "Ludicrous Speed" and "Heavy Traffic" are both in play. I rolled doubles.
+Do I take an additional turn?
+
+         A6. No. The Ludicrous Speed die is ignored for doubles. It is also ignored for
+other global events, such as "The Least Common Number" and "The Most Common
+Number".
+
+         Q7. I ended my previous turn on Subway. However, as a result of "Cards For
+All" and/or "One For All" being in play, I did not start my next turn on Subway. Do I
+still get to resolve the effects of Subway?
+
+         A7. No. Unlike other spaces, you may only activate the effects of Subway if you
+begin a movement while on the Subway space. However, this applies to any
+movement - normal dice roll and any bonus moves as a result of the Speed or
+Scheme dice included.
+
+                                                      In Jail
+
+         Q1. I am in Jail and I have Court Fees which are calculated based on the
+number of Employees I have. While in Jail, I gain or lose Employees. How much do I
+pay in Court Fees?
+
+         A1. You pay Court Fees based on how many Employees you had at the time
+you entered Jail. The same applies for other Court Fees with variable costs, such as
+Court Fees for buildings built, Investment value, et cetera.
+
+         Q2. Can I build buildings while I am in Jail?
+         A2. Yes. While in Jail you can perform any actions you would normally be able
+to while outside of Jail (build, sell, mortgage, trade, collect dividends, etc). However,
+when initially sent to Jail, your turn ends immediately, and you may not perform any
+additional actions (build, sell, trade, etc) until the start of your next turn.
+
+         Q3. The "Life Sentences" Global Event is in play and I am in Jail. Which die
+do I roll?
+
+         A3. You choose which die to roll.
+
+         Q4. While in Jail, I passed the starting space, but did not land on it exactly.
+What should I do?
+
+         A4. If you land on or pass the final space of the Jail board, post bail of $50
+and pay all your pending Court Fees (if any), then move your token to Just Visiting.
+
+         Q5. Everyone else is in Jail. Can I use the "Courtroom Turnabout" card?
+         A5. No.
+
+                                                                  23 of 24
+         Q6. While in Jail, I was prompted to draw a card from the dice but landed on a
+"Lose a Turn" space. Do I still draw a card?
+
+         A6. No. When losing a turn your current turn ends immediately.
+         Q7. While in Jail, a card was drawn which required me to advance somewhere.
+Do I leave Jail?
+         A7. No. When in Jail, your position cannot be modified by a card drawn by a
+player outside of Jail. Examples include, but are not limited to, "Mardi Gras!", "Group
+Trip to Rome!", "Black Friday!" and "Panama Papers". None of these affect your
+position.
+         Q8. While in Jail, I drew an Inmate Card which instructed me to advance to a
+Cell Block. However, I have already passed all Cell Blocks. What should I do?
+         A8. Do nothing. Your token remains where it is.
+         Q9. I landed on Model Inmate, and all of my Court Fees are the result of me
+landing on "Court Fees" spaces in Jail. Can I discard any Court Fees?
+         A9. No. You can only discard Court Fees cards when landing on Model Inmate.
+You may, however, remove these Court Fees if you land on Inmate of the Year.
+
+                                                                  24 of 24
+

@@ -5,27 +5,34 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Insane Monopoly table</title>
 <style>
-  :root { --bg:#14171c; --panel:#1d222a; --ink:#e8ecf1; --muted:#98a2b0; --line:#323a46; --accent:#ffd33d; }
+  :root { --bg:#14171c; --panel:#1d222a; --ink:#e8ecf1; --muted:#98a2b0; --line:#323a46; --accent:#ffd33d; --felt:#12392f; }
   * { box-sizing: border-box; }
   html, body { margin:0; height:100%; background:var(--bg); color:var(--ink);
     font:15px/1.4 system-ui, "Segoe UI", sans-serif; }
   #app { display:flex; height:100%; }
   #stage { position:relative; flex:1; overflow:hidden; cursor:grab; touch-action:none; }
   #stage.drag { cursor:grabbing; }
-  #world { position:absolute; left:0; top:0; transform-origin:0 0; }
-  #board { display:block; user-select:none; -webkit-user-drag:none; }
+  #world { position:absolute; left:0; top:0; transform-origin:0 0; background:var(--felt); border-radius:60px;
+    box-shadow:0 0 0 14px #2a1d12, 0 0 0 18px #0008; }
+  .boardimg { position:absolute; display:block; user-select:none; -webkit-user-drag:none; box-shadow:0 6px 24px #000a; }
+  .boardlabel { position:absolute; color:#cfe8dc; font:600 44px/1 system-ui, "Segoe UI", sans-serif; letter-spacing:.04em; opacity:.85; pointer-events:none; }
   .token { position:absolute; transform:translate(-50%,-50%); pointer-events:none; filter:drop-shadow(0 2px 2px #000b); }
   .token svg { width:100%; height:100%; display:block; }
   .mini { width:22px; height:22px; flex:none; } .mini svg { width:100%; height:100%; display:block; }
+  .eventmat { background:#0d2c24; border:3px dashed #2f6a58; border-radius:18px; box-shadow:none; }
+  .eventname { position:absolute; text-align:center; color:#cfe8dc; font:600 34px/1 system-ui, "Segoe UI", sans-serif; pointer-events:none; }
+  .evcard { position:absolute; border-radius:10px; box-shadow:0 4px 14px #000a; }
+  .evpile { box-shadow:0 4px 0 #3a1560, 0 8px 0 #2e114d, 0 12px 18px #000a; }
+  .evslot { background:#f6f6f2; border:3px solid #2a2f38; }
+  .evslot.empty { background:#14392f; border:3px dashed #3b7a65; color:#5a9a85; font:600 32px system-ui, sans-serif; display:flex; align-items:center; justify-content:center; box-shadow:none; }
+  label { margin-right:10px; }
   #hover { position:absolute; border:3px solid var(--accent); background:#ffd33d33; pointer-events:none; display:none; }
   #side { width:290px; background:var(--panel); border-left:1px solid var(--line); padding:14px 16px; overflow:auto; }
   #side h1 { font-size:16px; margin:0 0 4px; }
   #side p { color:var(--muted); margin:0 0 12px; }
   #info { padding:10px; background:var(--bg); border:1px solid var(--line); border-radius:6px; min-height:56px; }
   .who { display:flex; align-items:center; gap:8px; margin:6px 0; }
-  .dot { width:14px; height:14px; border-radius:50%; border:2px solid #fff; flex:none; }
-  .away { color:var(--accent); font-style:normal; }
-  .tabs { display:flex; gap:6px; margin-bottom:12px; }
+  .tabs { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:12px; }
   button { background:#2b3340; color:var(--ink); border:1px solid var(--line); border-radius:6px; padding:6px 10px; cursor:pointer; }
   button:hover { background:#36404f; }
   .tabs button[aria-pressed="true"] { border-color:var(--accent); color:var(--accent); }
@@ -34,87 +41,199 @@
 </head>
 <body>
 <div id="app">
-  <div id="stage"><div id="world"><img id="board" alt="Insane Monopoly board"><div id="hover"></div></div></div>
+  <div id="stage"><div id="world"><div id="hover"></div></div></div>
   <aside id="side">
     <h1>Insane Monopoly</h1>
     <div class="tabs" id="tabs">
-      <button data-board="main" aria-pressed="true">Main board</button>
-      <button data-board="second" aria-pressed="false">Second board</button>
-      <button data-board="jail" aria-pressed="false">Jail board</button>
+      <button data-look="all" aria-pressed="true">Whole table</button>
+      <button data-look="main" aria-pressed="false">Main</button>
+      <button data-look="second" aria-pressed="false">Second</button>
+      <button data-look="jail" aria-pressed="false">Jail</button>
+      <button data-look="draw" aria-pressed="false">Cards</button>
+      <button data-look="events" aria-pressed="false">Events</button>
     </div>
-    <p>Wheel to zoom, drag to move. Hover any square to see which lane and number the referee calls it.</p>
+    <p>Everything is on one table: the two big boards, the jail board, the card board and the global event pile. Wheel to zoom, drag to move, or press a button to look closely at one board. Hover any square to see which ring and number the referee calls it.</p>
     <div id="info">Hover a square.</div>
     <h1 style="margin-top:16px">Demo tokens</h1>
-    <p>Not a real game. They only show that a token can sit on any square by its board, lane and number.</p>
+    <p>Not a real game. They only show that a piece can sit on any square of any board by its board, ring and number.</p>
     <div id="who"></div>
-    <button id="step">Move everyone 5 squares</button> <button id="fit">Fit to window</button>
+    <button id="step">Move everyone 5 squares</button>
+    <h1 style="margin-top:16px">Global events (demo)</h1>
+    <p>Up to three events are in play. Drawing fills an empty slot; when all three are full, you choose which to replace.</p>
+    <button id="evdraw">Draw a global event</button>
+    <div id="evpending" style="display:none; margin-top:10px">
+      <p style="color:var(--ink)">Three are in play. Replace which? (The new card goes in the first you tick; any other you tick is emptied.)</p>
+      <label><input type="checkbox" id="evpick0"> Event 1</label>
+      <label><input type="checkbox" id="evpick1"> Event 2</label>
+      <label><input type="checkbox" id="evpick2"> Event 3</label><br>
+      <button id="evplace" style="margin-top:6px">Place the new card</button>
+    </div>
   </aside>
 </div>
 <script src="tokens.js"></script>
 <script>
 const RING_NOTE = "Rings count from the outside in. Square 0 of every ring is its bottom-right corner, then clockwise.";
-const PICTURES = {main: "../assets_original/MainBoard.png", second: "../assets_original/SecondBoard.png",
-                  jail: "../assets_original/JailBoard.png"};
+// Dad, 2026-12-03: one card board is enough (its piles hold their own discards), and the global event pile stands on its
+// own. The game deals out properties itself, so there is no sheet of deeds on the table. "events" is not a board: it is
+// one slot cut from the strip of global event slots in the assets.
+const FILES = {main: "MainBoard.png", second: "SecondBoard.png", jail: "JailBoard.png", draw: "DrawBoard.png"};
+const NAMES = {main: "Main board", second: "Second board", jail: "Jail board", draw: "Card board (draws and discards)", events: "Global event pile"};
+// The global event area (Dad, 2026-12-03): a face-down draw pile and three open slots, up to three events in play at once,
+// with cards a normal size (a little larger than other cards). The face-up cards are cut from the sheet of fifty.
+const SHEET = {file: "Global Event Cards.png", w: 6900, h: 2120, cols: 10, pitchX: 690, pitchY: 424, offX: 40, offY: 32, cw: 603, ch: 351};
+const CARD_GAP = 36;
 const PLAYERS = [
   {name: "Dad", colour: PLAYER_COLOURS[0].hex, piece: "hat", board: "main", lane: "outer", index: 0},
   {name: "Aria", colour: PLAYER_COLOURS[1].hex, piece: "car", board: "second", lane: "outer", index: 0},
   {name: "Aether", colour: PLAYER_COLOURS[2].hex, piece: "thimble", board: "main", lane: "outer", index: 0},
   {name: "Black cat (walks backwards)", piece: "blackcat", special: true, pose: "sit", board: "main", lane: "outer", index: 20},
 ];
-let squares = {}, lens = {}, board = "main", scale = 1, panX = 0, panY = 0, size = 0;
+
+// One table, laid out the way Dad's table looked when he watched it played: the two big boards side by side in the
+// middle, and a row of three smaller boards beneath them (the jail board and the two card-pile boards). The two big
+// boards are drawn S pixels square (the size the square map was measured at); the small ones are drawn at SMALL pixels.
+// Square maps are fractions of a board, so a board can be any size and its squares still land in the right place.
+const S = 1932, GAP = 160, MARGIN = 70, LABEL = 90;
+// Two small boards fit side by side exactly under the main board; the global event area sits under the second board.
+const TOP_W = 2 * S + GAP, SMALL = Math.floor((S - GAP) / 2);
+const ROW2_Y = MARGIN + LABEL + S + GAP + LABEL;
+// A deck spot on the card board is about 27% of the board's width; event cards are made 15% wider than a deck spot
+// (Dad, 2026-12-03: slightly bigger than the other cards, not smaller and not massive).
+const DECK_SPOT_W = 0.2726 * SMALL, CARD_W = Math.round(DECK_SPOT_W * 1.15), CARD_H = Math.round(CARD_W * SHEET.ch / SHEET.cw);
+const EVENT_H = CARD_H + 170;   // room for the card row, its names above and the draw pile's count below
+const SIZE = {main: S, second: S, jail: SMALL, draw: SMALL, events: S};   // the event area is as wide as the board above it
+const ORIGIN = {
+  main: [MARGIN, MARGIN + LABEL],
+  second: [MARGIN + S + GAP, MARGIN + LABEL],
+  jail: [MARGIN, ROW2_Y],
+  draw: [MARGIN + SMALL + GAP, ROW2_Y],
+  events: [MARGIN + S + GAP, MARGIN + LABEL + S + 100],   // directly under the second board, close to it
+};
+const WORLD_W = 2 * MARGIN + TOP_W, WORLD_H = ROW2_Y + SMALL + MARGIN;
+
+let squares = {}, lens = {}, scale = 1, panX = 0, panY = 0;
 const stage = document.getElementById("stage"), world = document.getElementById("world");
-const img = document.getElementById("board"), hover = document.getElementById("hover"), info = document.getElementById("info");
+const hover = document.getElementById("hover"), info = document.getElementById("info");
 
 function apply() { world.style.transform = `translate(${panX}px,${panY}px) scale(${scale})`; }
-function fit() {
-  const s = Math.min(stage.clientWidth, stage.clientHeight) - 20;
-  scale = s / size; panX = (stage.clientWidth - size * scale) / 2; panY = (stage.clientHeight - size * scale) / 2; apply();
+function lookAt(x, y, w, h) {   // fit this rectangle of the table into the window
+  const s = Math.min(stage.clientWidth / w, stage.clientHeight / h) * 0.96;
+  scale = s; panX = (stage.clientWidth - w * s) / 2 - x * s; panY = (stage.clientHeight - h * s) / 2 - y * s; apply();
+}
+function look(what) {
+  document.querySelectorAll("#tabs button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.look === what)));
+  if (what === "all") return lookAt(0, 0, WORLD_W, WORLD_H);
+  const [x, y] = ORIGIN[what], size = SIZE[what], h = what === "events" ? EVENT_H : size;
+  lookAt(x - 30, y - LABEL, size + 60, h + LABEL + 30);
 }
 function key(b, lane, i) { return `${b}:${lane}:${i}`; }
 function place(p, slot) {
-  const sq = squares[key(p.board, p.lane, p.index)];
+  const sq = squares[key(p.board, p.lane, p.index)], [ox, oy] = ORIGIN[p.board], size = SIZE[p.board];
   const spread = [[-0.22, -0.18], [0.22, -0.18], [0, 0.2]][slot % 3];
   const w = sq.box[2] - sq.box[0], h = sq.box[3] - sq.box[1];
-  return [(sq.centre[0] + spread[0] * w) * size, (sq.centre[1] + spread[1] * h) * size];
+  return [ox + (sq.centre[0] + spread[0] * w) * size, oy + (sq.centre[1] + spread[1] * h) * size];
 }
 function drawTokens() {
   document.querySelectorAll(".token").forEach(t => t.remove());
   const who = document.getElementById("who"); who.innerHTML = "";
   PLAYERS.forEach((p, i) => {
-    if (p.board === board) {
-      const [x, y] = place(p, i), d = size * 0.034, t = document.createElement("div");
-      t.className = "token";
-      Object.assign(t.style, {left: x + "px", top: y + "px", width: d + "px", height: d + "px"});
-      t.innerHTML = tokenSvg(p.piece, p.colour, p.pose);
-      world.appendChild(t);
-    }
+    const [x, y] = place(p, i), d = SIZE[p.board] * 0.034, t = document.createElement("div");
+    t.className = "token";
+    Object.assign(t.style, {left: x + "px", top: y + "px", width: d + "px", height: d + "px"});
+    t.innerHTML = tokenSvg(p.piece, p.colour, p.pose);
+    world.appendChild(t);
     const r = document.createElement("div"); r.className = "who";
-    const elsewhere = p.board === board ? "" : ` <em class="away">(on the ${p.board} board, not this one)</em>`;
-    r.innerHTML = `<span class="mini">${tokenSvg(p.piece, p.colour, p.pose)}</span><span>${p.name}: ${p.board} board, ${p.lane} ring, square ${p.index}${elsewhere}</span>`;
+    r.innerHTML = `<span class="mini">${tokenSvg(p.piece, p.colour, p.pose)}</span><span>${p.name}: ${p.board} board, ${p.lane} ring, square ${p.index}</span>`;
     who.appendChild(r);
   });
 }
-function squareAt(fx, fy) {
-  for (const lane of Object.keys(lens[board]).reverse()) {   // inner rings first, so they are reachable
-    for (let i = 0; i < lens[board][lane]; i++) {
-      const b = squares[key(board, lane, i)].box;
-      if (fx >= b[0] && fx < b[2] && fy >= b[1] && fy < b[3]) return [lane, i];
+function squareAt(wx, wy) {   // the board under this point of the table, then the square on it
+  for (const b of Object.keys(lens)) {   // only boards that have a square map (the card boards have none)
+    const fx = (wx - ORIGIN[b][0]) / SIZE[b], fy = (wy - ORIGIN[b][1]) / SIZE[b];
+    if (fx < 0 || fx >= 1 || fy < 0 || fy >= 1) continue;
+    for (const lane of Object.keys(lens[b]).reverse()) {   // inner rings first, so they are reachable
+      for (let i = 0; i < lens[b][lane]; i++) {
+        const q = squares[key(b, lane, i)].box;
+        if (fx >= q[0] && fx < q[2] && fy >= q[1] && fy < q[3]) return [b, lane, i];
+      }
     }
   }
   return null;
 }
-function showBoard(b) {
-  board = b;
-  document.querySelectorAll("#tabs button").forEach(x => x.setAttribute("aria-pressed", String(x.dataset.board === b)));
-  hover.style.display = "none"; info.textContent = "Hover a square.";
-  img.onload = () => { size = 1932; img.style.width = size + "px"; world.style.width = world.style.height = size + "px";
-    drawTokens(); fit(); requestAnimationFrame(() => requestAnimationFrame(fit)); };
-  img.src = PICTURES[b];
+// ---- the global event area: a draw pile and three slots ---------------------------------------------------------------
+const EVENTS = {deck: [], slots: [null, null, null], pending: null};
+function shuffledDeck() {
+  const d = Array.from({length: 50}, (_, i) => i);
+  for (let i = d.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [d[i], d[j]] = [d[j], d[i]]; }
+  return d;
+}
+function faceStyle(n, w) {   // a face-up card cut from the sheet of fifty, shown w pixels wide
+  const col = n % SHEET.cols, row = Math.floor(n / SHEET.cols), k = w / SHEET.cw;
+  return {backgroundImage: `url("../assets_original/${SHEET.file}")`, backgroundSize: `${SHEET.w * k}px ${SHEET.h * k}px`,
+    backgroundPosition: `${-(col * SHEET.pitchX + SHEET.offX) * k}px ${-(row * SHEET.pitchY + SHEET.offY) * k}px`, backgroundRepeat: "no-repeat"};
+}
+function eventLayout() {   // the four card places in a row: the pile, then slots 1 to 3, centred in the area
+  const pad = (S - (4 * CARD_W + 3 * CARD_GAP)) / 2;
+  return [0, 1, 2, 3].map(i => [ORIGIN.events[0] + pad + i * (CARD_W + CARD_GAP), ORIGIN.events[1] + 80]);
+}
+function buildEventMat() {
+  const mat = document.createElement("div"); mat.id = "eventmat"; mat.className = "boardimg eventmat";
+  Object.assign(mat.style, {left: ORIGIN.events[0] + "px", top: ORIGIN.events[1] + "px", width: S + "px", height: EVENT_H + "px"});
+  world.insertBefore(mat, hover);
+  const spots = eventLayout(), names = ["Draw pile", "Event 1", "Event 2", "Event 3"];
+  spots.forEach(([x, y], i) => {
+    const name = document.createElement("div"); name.className = "eventname";
+    Object.assign(name.style, {left: x + "px", top: (y - 56) + "px", width: CARD_W + "px"}); name.textContent = names[i];
+    const card = document.createElement("div"); card.className = i === 0 ? "evcard evpile" : "evcard evslot"; card.id = "ev" + i;
+    Object.assign(card.style, {left: x + "px", top: y + "px", width: CARD_W + "px", height: CARD_H + "px"});
+    if (i === 0) { card.style.backgroundImage = 'url("../assets_original/GlobalEventBack.png")'; card.style.backgroundSize = "cover"; card.style.backgroundPosition = "center"; }
+    world.insertBefore(name, hover); world.insertBefore(card, hover);
+  });
+  const count = document.createElement("div"); count.id = "evcount"; count.className = "eventname";
+  Object.assign(count.style, {left: spots[0][0] + "px", top: (spots[0][1] + CARD_H + 14) + "px", width: CARD_W + "px"}); world.insertBefore(count, hover);
+  EVENTS.deck = shuffledDeck(); drawEvents();
+}
+function drawEvents() {
+  for (let i = 0; i < 3; i++) {
+    const el = document.getElementById("ev" + (i + 1)), n = EVENTS.slots[i];
+    el.style.backgroundImage = el.style.backgroundSize = el.style.backgroundPosition = "";
+    if (n === null) { el.classList.add("empty"); el.textContent = "empty"; }
+    else { el.classList.remove("empty"); el.textContent = ""; Object.assign(el.style, faceStyle(n, CARD_W)); }
+  }
+  document.getElementById("evcount").textContent = EVENTS.deck.length + " cards left";
+  document.getElementById("evpending").style.display = EVENTS.pending === null ? "none" : "block";
+  document.getElementById("evdraw").disabled = EVENTS.pending !== null || EVENTS.deck.length === 0;
+}
+function drawEvent() {
+  const n = EVENTS.deck.pop(), empty = EVENTS.slots.indexOf(null);
+  if (empty >= 0) EVENTS.slots[empty] = n; else EVENTS.pending = n;   // all three full: the drawer chooses what to replace
+  drawEvents();
+}
+function placeEvent() {   // the new card goes in the first slot picked; any other slot picked is emptied
+  const picked = [0, 1, 2].filter(i => document.getElementById("evpick" + i).checked);
+  if (!picked.length) return;
+  EVENTS.slots[picked[0]] = EVENTS.pending; picked.slice(1).forEach(i => { EVENTS.slots[i] = null; });
+  EVENTS.pending = null; [0, 1, 2].forEach(i => { document.getElementById("evpick" + i).checked = false; }); drawEvents();
+}
+function buildTable() {
+  world.style.width = WORLD_W + "px"; world.style.height = WORLD_H + "px";
+  for (const b of Object.keys(ORIGIN)) {
+    if (b === "events") {
+      buildEventMat();
+    } else {
+      const img = document.createElement("img"); img.className = "boardimg"; img.alt = NAMES[b];
+      Object.assign(img.style, {left: ORIGIN[b][0] + "px", top: ORIGIN[b][1] + "px", width: SIZE[b] + "px", height: SIZE[b] + "px"});
+      img.src = "../assets_original/" + FILES[b]; world.insertBefore(img, hover);
+    }
+    const lab = document.createElement("div"); lab.className = "boardlabel"; lab.textContent = NAMES[b];
+    Object.assign(lab.style, {left: ORIGIN[b][0] + "px", top: (ORIGIN[b][1] - LABEL + 20) + "px"}); world.insertBefore(lab, hover);
+  }
+  drawTokens(); look("all");
 }
 stage.addEventListener("wheel", e => {
   e.preventDefault();
   const r = stage.getBoundingClientRect(), mx = e.clientX - r.left, my = e.clientY - r.top;
-  const f = e.deltaY < 0 ? 1.15 : 1 / 1.15, ns = Math.min(Math.max(scale * f, 0.15), 3);
+  const f = e.deltaY < 0 ? 1.15 : 1 / 1.15, ns = Math.min(Math.max(scale * f, 0.06), 3);
   panX = mx - (mx - panX) * (ns / scale); panY = my - (my - panY) * (ns / scale); scale = ns; apply();
 }, {passive: false});
 let drag = null;
@@ -123,13 +242,12 @@ stage.addEventListener("pointerup", () => { drag = null; stage.classList.remove(
 stage.addEventListener("pointermove", e => {
   if (drag) { panX = drag.px + e.clientX - drag.x; panY = drag.py + e.clientY - drag.y; apply(); return; }
   const r = world.getBoundingClientRect();
-  const fx = (e.clientX - r.left) / (size * scale), fy = (e.clientY - r.top) / (size * scale);
-  const sq = fx >= 0 && fx < 1 && fy >= 0 && fy < 1 ? squareAt(fx, fy) : null;
+  const sq = squareAt((e.clientX - r.left) / scale, (e.clientY - r.top) / scale);
   if (!sq) { hover.style.display = "none"; info.textContent = "Hover a square."; return; }
-  const b = squares[key(board, sq[0], sq[1])].box;
-  Object.assign(hover.style, {display: "block", left: b[0] * size + "px", top: b[1] * size + "px",
-    width: (b[2] - b[0]) * size + "px", height: (b[3] - b[1]) * size + "px"});
-  info.innerHTML = `<b>${board}</b> board, <b>${sq[0]}</b> ring, square <b>${sq[1]}</b> of ${lens[board][sq[0]]}` +
+  const [b, lane, i] = sq, q = squares[key(b, lane, i)].box, [ox, oy] = ORIGIN[b], size = SIZE[b];
+  Object.assign(hover.style, {display: "block", left: ox + q[0] * size + "px", top: oy + q[1] * size + "px",
+    width: (q[2] - q[0]) * size + "px", height: (q[3] - q[1]) * size + "px"});
+  info.innerHTML = `<b>${b}</b> board, <b>${lane}</b> ring, square <b>${i}</b> of ${lens[b][lane]}` +
     `<br><span style="color:var(--muted)">${RING_NOTE}</span>`;
 });
 document.getElementById("step").onclick = () => {
@@ -141,14 +259,15 @@ document.getElementById("step").onclick = () => {
   drawTokens();
   setTimeout(() => { PLAYERS.forEach(p => { if (p.special) p.pose = "sit"; }); drawTokens(); }, 1500);
 };
-document.getElementById("fit").onclick = fit;
-document.querySelectorAll("#tabs button").forEach(x => x.onclick = () => showBoard(x.dataset.board));
-window.addEventListener("resize", fit);
+document.getElementById("evdraw").onclick = drawEvent;
+document.getElementById("evplace").onclick = placeEvent;
+document.querySelectorAll("#tabs button").forEach(b => b.onclick = () => look(b.dataset.look));
+window.addEventListener("resize", () => look(document.querySelector('#tabs button[aria-pressed="true"]').dataset.look));
 
 fetch("squares.json").then(r => r.json()).then(data => {
   squares = data;
   for (const k of Object.keys(data)) { const [b, lane] = k.split(":"); (lens[b] ||= {})[lane] = (lens[b][lane] || 0) + 1; }
-  showBoard("main");
+  buildTable();
 });
 </script>
 </body>

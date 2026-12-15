@@ -1,0 +1,17 @@
+{
+  "squares": [
+    {"board": "MainBoard", "ring": "second ring (the pink-bordered ring just inside the outer track)", "position": "top-left corner of that ring, printed rotated; red plug icon", "printed_text": "FREE PARKING", "text_legible": true, "effect_text_printed": false}
+  ],
+  "counts_by_board": {"MainBoard": 1, "SecondBoard": 0, "JailBoard": 0},
+  "pool_squares": [
+    {"board": "MainBoard", "ring": "third ring (blue-bordered), left side", "name": "TAX REFUND", "printed_text": "TAX REFUND / COLLECT 50% FROM POOL."},
+    {"board": "MainBoard", "ring": "innermost ring, right side", "name": "STOCK TAX", "printed_text": "STOCK TAX / PAY $50 PER SHARE", "note": "no pool wording printed"},
+    {"board": "SecondBoard", "ring": "second ring (green-bordered), bottom-left", "name": "TAX BREAK", "printed_text": "TAX BREAK / COLLECT 25% FROM POOL."},
+    {"board": "SecondBoard", "ring": "second ring, bottom-left", "name": "LOTTO", "printed_text": "ROLL FOUR DICE AS YOU PASS ... BANK PAYS YOU ... JACKPOT (rest too small to read reliably)", "text_legible": "partly"},
+    {"board": "JailBoard", "ring": "outer track, top", "name": "TAX EMBEZZLEMENT", "printed_text": "TAX EMBEZZLEMENT / COLLECT THE ENTIRE POOL"},
+    {"board": "JailBoard", "ring": "second track, left", "name": "CAUGHT WITH CONTRABAND", "printed_text": "CAUGHT WITH CONTRABAND / PAY $250 TO THE POOL"},
+    {"board": "JailBoard", "ring": "second track, left", "name": "LEGAL FINES", "printed_text": "LEGAL FINES / PAY $150 TO THE POOL"}
+  ],
+  "second_pass_notes": "Second pass (corners first, then edges) on all three pictures. MainBoard: corners are Pay Day, London Bridge, Chip Shot Challenge, Stock Exchange (outer ring); second-ring corners are Free Parking, Go To Jail, Bonus, Squeeze Play. Only the one Free Parking was found; the second pass found nothing the first missed. SecondBoard: corners are London Bridge, Stimulus Check (x2), Stock Exchange, Jail/Go To, Pyramid Scheme, Draw an Employee Card, Squeeze Play, Global Event, Subway, Cruise, Holland Tunnel, Lotto, Investment; no Parking/Rest/Free Parking wording anywhere. JailBoard: corners are Odd Jobs cards, Escape Tunnel, Place Token squares; no Free Parking. Nothing new found on the second pass. Checked by eye on downscaled images (about 1932 px views), so tiny print could be missed.",
+  "unsure": "No effect text is printed on the MainBoard Free Parking square, only the name and icon. Any link between Free Parking and the pool is therefore not printed. Small text on Lotto and some inner squares was too small to read fully."
+}

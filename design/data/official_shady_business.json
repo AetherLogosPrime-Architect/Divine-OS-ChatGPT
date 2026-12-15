@@ -1,0 +1,857 @@
+[
+ {
+  "n": 1,
+  "title": "Caught Insider Trading!",
+  "text": "Pay the Pool a fine equal to the dividends on all the stock you hold AND go directly to Jail. If you own no stock, you do not go to jail. Play immediately.",
+  "kind": "stock",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 2,
+  "title": "Pay Back!",
+  "text": "Go directly to jail for illegal business practices. While in jail, you may not collect rent; all rent due to you goes to the Pool. Play immediately.",
+  "kind": "jail",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 3,
+  "title": "Slick Move",
+  "text": "Steal a property from a player of your choice. It can't be part of a majority or monopoly. Keep until needed; play any time on your turn; may be traded or sold.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 4,
+  "title": "Credit Limit Increased!",
+  "text": "Collect $1000 from the Bank. Play immediately.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 5,
+  "title": "Betrayal!",
+  "text": "The player to your left steals a property of yours. They may not steal a property that is part of a majority or monopoly. Play immediately.",
+  "kind": "other",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 6,
+  "title": "Unfair Hiring!",
+  "text": "Draw an Employee of your choosing from the Employee Deck. Court Fees of $500. Keep until able to be removed.",
+  "kind": "court_fees",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 7,
+  "title": "Pinning the Blame",
+  "text": "Give this card to a player of your choice. Court Fees of $200. Keep until able to be removed.",
+  "kind": "court_fees",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 8,
+  "title": "Fine sent to the Wrong Address!",
+  "text": "Give this card to a player of your choice. Court Fees of $250. Keep until able to be removed.",
+  "kind": "court_fees",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 9,
+  "title": "NDA Breach!",
+  "text": "Pay the Bank $400 and discard this card, OR Court Fees of $800. Keep until able to be removed.",
+  "kind": "court_fees",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 10,
+  "title": "Undermine!",
+  "text": "Steal an unbuilt Public Works card from another player. Play immediately.",
+  "kind": "public_works",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 11,
+  "title": "Advance to Belvedere Place",
+  "text": "If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 12,
+  "title": "I'll See You in Court!",
+  "text": "You and a player of your choice each roll 2 dice. The player with the higher roll steals a property from the other. The stolen property cannot be part of a majority or monopoly. Play immediately.",
+  "kind": "other",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 13,
+  "title": "Health Code Violation",
+  "text": "Court Fees of $20 per House, $100 per Hotel and $150 per Skyscraper. Keep until able to be removed.",
+  "kind": "court_fees",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 14,
+  "title": "Safety Code Violation",
+  "text": "Court Fees of $50 per transit building and $100 per Public Works building built on any of your properties. Keep until able to be removed.",
+  "kind": "court_fees",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 15,
+  "title": "Workplace Code Violation",
+  "text": "Court Fees of $100 per Employee. Keep until able to be removed.",
+  "kind": "court_fees",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 16,
+  "title": "Advance to JFK Airport",
+  "text": "If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 17,
+  "title": "Advance to Delta Basin",
+  "text": "If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 18,
+  "title": "Advance to the Nearest Airport",
+  "text": "If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner twice the normal rent due. Play immediately.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 19,
+  "title": "You Forgot the Tip",
+  "text": "Charge an extra 20% rent. Keep until needed; play when collecting rent; may be traded or sold.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 20,
+  "title": "Advance to Abbey Road",
+  "text": "If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 21,
+  "title": "Reputation Ruined!",
+  "text": "Pay $750 for a marketing campaign to reclaim your social standing. Play immediately.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 22,
+  "title": "Strong-armed Deal",
+  "text": "Swap a property with a player of your choice. It can't be part of a majority or monopoly. Keep until needed; play any time on your turn; may be traded or sold.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 23,
+  "title": "Hostile Takeover!",
+  "text": "Purchase a property from another player, paying them twice its face value. It can't be part of a majority or monopoly. Keep until needed; play any time on your turn; traded or sold.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 24,
+  "title": "Dirty Bomb!",
+  "text": "Remove any one built building from the game. If it is a Public Works building, remove the card from play. Court Fees of $500. Keep until needed; any time on your turn; tradable.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 25,
+  "title": "Perform Renovations on All Your Property",
+  "text": "Pay the Bank $30 per house, $150 per hotel, $200 per skyscraper and $25 per transit building you own. Play immediately.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 26,
+  "title": "High Stakes Gambling",
+  "text": "You and a player of your choice each roll two dice. The player with the lower roll pays the other $1000. Play immediately.",
+  "kind": "other",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 27,
+  "title": "Advance to Ginza",
+  "text": "If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 28,
+  "title": "Building Code Violation",
+  "text": "Court Fees of $5 per House, $30 per Hotel and $50 per Skyscraper. Keep until able to be removed.",
+  "kind": "court_fees",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 29,
+  "title": "Transit Problems",
+  "text": "Court Fees of $75 per Train Depot, Cab Stand, Harbor Port, Airport Terminal and Monorail Station. Keep until able to be removed.",
+  "kind": "court_fees",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 30,
+  "title": "Public Defender",
+  "text": "Discard one card with Court Fees. Keep until needed; play at any time on your turn.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 31,
+  "title": "I'll Sue Ya!",
+  "text": "You and a player of your choice each roll 2 dice. The player with the higher roll steals $500 from the other. Play immediately.",
+  "kind": "other",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 32,
+  "title": "Freshly Squeezed",
+  "text": "Advance directly to Squeeze Play. Play immediately.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 33,
+  "title": "Avoid Jail!",
+  "text": "Play this card when you would otherwise be sent to Jail. Do not move your token. Your turn ends immediately. Keep until needed; any time on your turn; tradable.",
+  "kind": "jail",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 34,
+  "title": "Still Good",
+  "text": "Take any used or expired Travel Voucher. Play immediately.",
+  "kind": "other",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 35,
+  "title": "Advance to Compost Center",
+  "text": "If unowned, you may buy it from the Bank, or put it up for auction. If owned, roll two dice and pay the owner 75x your roll. Play immediately.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 36,
+  "title": "Accounting Error",
+  "text": "Add the current investment of any one other player to your own. The investment value of your target does not change. Play immediately.",
+  "kind": "investment",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 37,
+  "title": "Advance to the Nearest Harbor",
+  "text": "If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner twice the normal rent due. Play immediately.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 38,
+  "title": "Just Say \"NO\"!",
+  "text": "Ignore a card you drew, a card played (not drawn) by another player specifically targeting you and only you, or cancel a \"Just Say 'NO'!\" used against you. Keep until needed; any time; tradable.",
+  "kind": "held",
+  "held": true,
+  "copies": 2,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 39,
+  "title": "Hit the Brakes!",
+  "text": "Move any number of spaces less than the pips you rolled this turn. Passing a Transit Station follows total pips rolled. Resolve the space you stop at; remaining moves are voided. Keep until needed; tradable.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 40,
+  "title": "Tax Break!",
+  "text": "Advance to Tax Break. Play immediately.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 41,
+  "title": "Unsafe Construction!",
+  "text": "Court Fees of $200. This card is given to the player with the most Public Works buildings built when drawn; a tie is chosen by the drawer. Keep until able to be removed.",
+  "kind": "court_fees",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 42,
+  "title": "Business Expansion",
+  "text": "Advance to Draw an Employee Card. Play immediately.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 43,
+  "title": "Check Fraud!",
+  "text": "Do not pay rent. Your debtor collects the rent owed from the Bank. Keep until needed; play any time you owe rent; may be traded or sold.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 44,
+  "title": "Sued!",
+  "text": "Court Fees of $300. Keep until able to be removed.",
+  "kind": "court_fees",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 45,
+  "title": "House Demolition!",
+  "text": "Remove 1 house from each property in any opponent's 1 color group (skyscrapers to hotels; hotels to 4 houses). No houses: discarded. Court Fees equal to 50% of the value of the houses destroyed.",
+  "kind": "court_fees",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 46,
+  "title": "Advance to Strandvägen",
+  "text": "If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 47,
+  "title": "Group Trip to Rome!",
+  "text": "ALL players advance directly to Piazza di Trevi. If owned, all players except the owner split the rent evenly, payments rounded up to the nearest dollar. If unowned, you may purchase it or auction.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 48,
+  "title": "Advance to the Stock Exchange",
+  "text": "If you pass Cruise, collect $200. If you pass Bonus, collect $250. If you pass Pay Day, collect $300. If you pass Stimulus Check, collect $400. Play immediately.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 5,
+  "sheet": "ShadyBusinessCards1.png, ShadyBusinessCards2.png"
+ },
+ {
+  "n": 49,
+  "title": "Advance to Eight Mile Road",
+  "text": "If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner normal rent due. Play immediately.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 50,
+  "title": "Crash the Market!",
+  "text": "A player of your choice's investment is set to $0. Keep until needed; play any time on your turn; may be traded or sold.",
+  "kind": "investment",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 51,
+  "title": "GET OUT OF JAIL FREE",
+  "text": "Keep until needed. Play at any time on your turn. This card may be traded or sold.",
+  "kind": "jail",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 52,
+  "title": "GO TO JAIL",
+  "text": "Go directly to Jail. Do not pass any Pay Corners. Do not collect any income. Play immediately.",
+  "kind": "jail",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 53,
+  "title": "Overbooked Flights!",
+  "text": "If you own any Airports, pay each player $150 for poor service. If you own no Airports, each player with at least one Airport must pay you $150. Play immediately.",
+  "kind": "other",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 54,
+  "title": "Massive Fine!",
+  "text": "Court Fees of $500. Keep until able to be removed.",
+  "kind": "court_fees",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 55,
+  "title": "Bribed Official!",
+  "text": "Discard all of your pending Court Fees cards. Keep until needed; play any time on your turn; may be traded or sold.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 56,
+  "title": "HOT POTATO!",
+  "text": "Court Fees of $200. Anyone holding this card who pays another player rent passes this card to the player owed rent in addition to the rent paid. Keep until able to be removed.",
+  "kind": "court_fees",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 57,
+  "title": "Payment Due",
+  "text": "ALL players must immediately pay all of their pending Court Fees. Play immediately.",
+  "kind": "other",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 58,
+  "title": "Utility Scandal!",
+  "text": "Court Fees of $200. Given to the player with the most utilities when drawn; a tie is chosen by the drawer. Keep until able to be removed.",
+  "kind": "court_fees",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 59,
+  "title": "Roulette",
+  "text": "Every player rolls two dice. Any player whose total was within one of your total pays you $250. Play immediately.",
+  "kind": "other",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 60,
+  "title": "Slots",
+  "text": "Roll 3 dice, count evens. All odd: pay Bank $500. One even: pay Bank $100. Two even: collect $200 from Bank. All even: collect $600 from Bank. Play immediately.",
+  "kind": "other",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 61,
+  "title": "Framed!",
+  "text": "Give one of your pending Court Fees cards to a player of your choice. Keep until needed; play any time on your turn; may be traded or sold.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 62,
+  "title": "Presidential Pardon!",
+  "text": "Discard all of your pending Court Fees. Play immediately.",
+  "kind": "other",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 63,
+  "title": "Steamship Success",
+  "text": "Holders of Allied Steamships stock can immediately collect dividends. Holders who also own at least one harbor may collect triple dividends. Play immediately.",
+  "kind": "stock",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 64,
+  "title": "Off The Grid",
+  "text": "Pay no rent until the start of your next turn. Keep until needed; play any time on your turn; may be traded or sold.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 65,
+  "title": "Bribery Scandal!",
+  "text": "Court Fees of $250. Keep until able to be removed.",
+  "kind": "court_fees",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 66,
+  "title": "New Mayor Elected!",
+  "text": "All players must immediately return any unbuilt Public Works cards to the deck. Play immediately.",
+  "kind": "public_works",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 67,
+  "title": "Transit Scandal!",
+  "text": "Court Fees of $200. Given to the player with the most transit properties when drawn; a tie is chosen by the drawer. Keep until able to be removed.",
+  "kind": "court_fees",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 68,
+  "title": "Twelve Angry Men!",
+  "text": "All players vote simultaneously on who to give this card to; most votes gets it; ties broken by the drawer. Court Fees of $750. Keep until able to be removed.",
+  "kind": "court_fees",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 69,
+  "title": "Illegal Monopolies!",
+  "text": "Pay the Pool $100 for each complete monopoly (not majority) you own. Play immediately.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards1.png"
+ },
+ {
+  "n": 70,
+  "title": "Black Tuesday!",
+  "text": "ALL Stock Shares owned by players are sold back to the Bank at Par Value. Shares sold may be repurchased later. Play immediately.",
+  "kind": "stock",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards2.png"
+ },
+ {
+  "n": 71,
+  "title": "Black Thursday!",
+  "text": "All investments are set to $0. Play immediately.",
+  "kind": "investment",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards2.png"
+ },
+ {
+  "n": 72,
+  "title": "Black Friday!",
+  "text": "ALL players advance directly to Holiday Sale and may purchase a property at 20% off in turn order. The player who drew this card buys first at 50% off. Play immediately.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards2.png"
+ },
+ {
+  "n": 73,
+  "title": "Pyramid Foresight",
+  "text": "Reorder all the cards in the Pyramid Scheme deck and the Risky Pyramid Scheme deck in any order you choose. Play immediately.",
+  "kind": "pyramid",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards2.png"
+ },
+ {
+  "n": 74,
+  "title": "Go All In!",
+  "text": "Roll 2 dice. If even, collect $500 from the Bank. If odd, pay the Bank $500. Play immediately.",
+  "kind": "other",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards2.png"
+ },
+ {
+  "n": 75,
+  "title": "Employee Theft!",
+  "text": "You may steal an Employee from another player. If you elect not to, discard with no effect. Court Fees of $150. Keep until able to be removed.",
+  "kind": "court_fees",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards2.png"
+ },
+ {
+  "n": 76,
+  "title": "Counterfeit Voucher",
+  "text": "Play this card when using a Travel Voucher. Keep the Travel Voucher instead of discarding it. Court Fees of $150 if used. Any time on your turn; tradable; keep until able to be removed.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards2.png"
+ },
+ {
+  "n": 77,
+  "title": "Just Say \"YES\"!",
+  "text": "Cancel the effect of a \"Just Say 'NO'!\" card used by any other player at any time. Cannot be countered by a \"Just Say 'NO'!\" card. Keep until needed; any time; tradable.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards2.png"
+ },
+ {
+  "n": 78,
+  "title": "Major Demolition!",
+  "text": "Remove a Public Works building from another player's property. Court Fees of 50% of the removed building's cost. Keep until able to be removed.",
+  "kind": "court_fees",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards2.png"
+ },
+ {
+  "n": 79,
+  "title": "Advance to Rue de la Paix",
+  "text": "If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards2.png"
+ },
+ {
+  "n": 80,
+  "title": "Advance to Bahnhofstrasse",
+  "text": "If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards2.png"
+ },
+ {
+  "n": 81,
+  "title": "Forged Signature",
+  "text": "Steal a property from another player. It can't be part of a majority or monopoly. Court Fees equal to the face value of the stolen property. Play immediately; keep until able to be removed.",
+  "kind": "court_fees",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards2.png"
+ },
+ {
+  "n": 82,
+  "title": "Fire Code Violation!",
+  "text": "Court Fees of $250. Keep until able to be removed.",
+  "kind": "court_fees",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards2.png"
+ },
+ {
+  "n": 83,
+  "title": "Caught Price Fixing!",
+  "text": "Court Fees of $300. Keep until able to be removed.",
+  "kind": "court_fees",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards2.png"
+ },
+ {
+  "n": 84,
+  "title": "Bribe the Investigators!",
+  "text": "Cancel a \"Pyramid Scheme Collapses!\" card. Keep until needed; play any time on your turn; may be traded or sold.",
+  "kind": "pyramid",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards2.png"
+ },
+ {
+  "n": 85,
+  "title": "Guilty by Association",
+  "text": "If you have more cards with pending Court Fees than any other player, this card is discarded with no effect. Otherwise, Court Fees of $150. Keep until able to be removed.",
+  "kind": "court_fees",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards2.png"
+ },
+ {
+  "n": 86,
+  "title": "Get Taken to Brazil!",
+  "text": "Advance directly to Eixo Monumental. If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner triple the normal rent due. Play immediately.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards3.png"
+ },
+ {
+  "n": 87,
+  "title": "Advance to Postal Service",
+  "text": "If unowned, you may purchase it or put it up for auction. If owned, roll two dice and pay the owner 50x your roll. Play immediately.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards3.png"
+ },
+ {
+  "n": 88,
+  "title": "Investment Pays Dividends",
+  "text": "Collect $200 from the Bank. Play immediately.",
+  "kind": "investment",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards3.png"
+ },
+ {
+  "n": 89,
+  "title": "Stockholder Taxes",
+  "text": "Surrender 1 Stock to the Bank OR pay the Pool $100 per share of Stock you own. Play immediately.",
+  "kind": "stock",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards3.png"
+ },
+ {
+  "n": 90,
+  "title": "Steam Trains Hit The Market!",
+  "text": "Stockholders in National Utilities and United Railways collect dividends. The owner of Water Works collects triple dividends. Play immediately.",
+  "kind": "stock",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards3.png"
+ },
+ {
+  "n": 91,
+  "title": "Shady Stockbroking!",
+  "text": "Court Fees of $100 per Stock share you own. Keep until able to be removed.",
+  "kind": "court_fees",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards3.png"
+ },
+ {
+  "n": 92,
+  "title": "Illegal Investments!",
+  "text": "Court Fees equal to double the value of your Investment. Keep until able to be removed.",
+  "kind": "court_fees",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards3.png"
+ },
+ {
+  "n": 93,
+  "title": "Advance to Rue du Marché aux Fromages",
+  "text": "If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards3.png"
+ },
+ {
+  "n": 94,
+  "title": "Advance to Oriental Parade",
+  "text": "If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards3.png"
+ },
+ {
+  "n": 95,
+  "title": "Split The Bill!",
+  "text": "A player of your choice must pay half of the rent you owe. Keep until needed; play any time on your turn; may be traded or sold.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShadyBusinessCards3.png"
+ }
+]

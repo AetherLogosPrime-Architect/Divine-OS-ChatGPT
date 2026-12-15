@@ -1,0 +1,866 @@
+[
+ {
+  "n": 1,
+  "title": "Planning Permission",
+  "text": "Draw the top three cards of the Public Works deck. Keep one of them, and shuffle the other two back in the deck.",
+  "kind": "public_works",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards1.png"
+ },
+ {
+  "n": 2,
+  "title": "Just Say NO!",
+  "text": "Ignore a card you drew, a card played (not drawn) by another player targeting only you, or cancel a Just Say NO used against a card you played. Keep until needed; play at any time; may be traded or sold.",
+  "kind": "held",
+  "held": true,
+  "copies": 2,
+  "sheet": "ShenanigansCards1.png, ShenanigansCards2.png"
+ },
+ {
+  "n": 3,
+  "title": "Stock Market Soars",
+  "text": "All pending investments increase by 50%, rounded to the nearest dollar.",
+  "kind": "investment",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards1.png"
+ },
+ {
+  "n": 4,
+  "title": "Stock Market Slumps",
+  "text": "All pending investments decrease by 50%, rounded to the nearest dollar.",
+  "kind": "investment",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards1.png"
+ },
+ {
+  "n": 5,
+  "title": "Advance to Summit Circle",
+  "text": "If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards1.png"
+ },
+ {
+  "n": 6,
+  "title": "Risky Investment Pays Off",
+  "text": "Double your pending investment, if you have one.",
+  "kind": "investment",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards1.png"
+ },
+ {
+  "n": 7,
+  "title": "Advance to South Carolina Avenue",
+  "text": "If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards1.png"
+ },
+ {
+  "n": 8,
+  "title": "Bank Error",
+  "text": "All pending investments are lowered by $100.",
+  "kind": "investment",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards1.png"
+ },
+ {
+  "n": 9,
+  "title": "Risky Investment Fails",
+  "text": "Your pending investment decreases by 75%, rounded to the nearest dollar.",
+  "kind": "investment",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards1.png"
+ },
+ {
+  "n": 10,
+  "title": "Too Big to Fail",
+  "text": "Collect $500 from the Bank.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards1.png"
+ },
+ {
+  "n": 11,
+  "title": "Courtroom Turnabout",
+  "text": "Play when you would normally be sent to Jail: a player of your choice goes in your place. Your turn ends; any Mr. Monopoly bonus move or Bus Icon is voided. Keep until needed; play at any time; may be traded or sold.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShenanigansCards1.png"
+ },
+ {
+  "n": 12,
+  "title": "Relocate to Tax Haven",
+  "text": "Play this card to avoid paying when you land on any tax space. Keep until needed; play at any time; may be traded or sold.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShenanigansCards1.png"
+ },
+ {
+  "n": 13,
+  "title": "Advance to the Nearest Airport",
+  "text": "If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner twice the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards1.png"
+ },
+ {
+  "n": 14,
+  "title": "Advance to the Nearest Harbor",
+  "text": "If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner twice the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards1.png"
+ },
+ {
+  "n": 15,
+  "title": "GET OUT OF JAIL FREE",
+  "text": "Keep until needed; play at any time; may be traded or sold.",
+  "kind": "jail",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShenanigansCards1.png"
+ },
+ {
+  "n": 16,
+  "title": "GO TO JAIL",
+  "text": "Go directly to Jail. Do not pass any Pay Corners. Do not collect any Salary.",
+  "kind": "jail",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards1.png"
+ },
+ {
+  "n": 17,
+  "title": "Advance to Mayfair",
+  "text": "If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards1.png"
+ },
+ {
+  "n": 18,
+  "title": "Investment Theft!",
+  "text": "Steal $50 from all other pending Investments and add it to your own.",
+  "kind": "investment",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards1.png"
+ },
+ {
+  "n": 19,
+  "title": "Import Laws Tighten",
+  "text": "Advance directly to Import Tariff.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards1.png"
+ },
+ {
+  "n": 20,
+  "title": "Investment Turns a Profit",
+  "text": "Your pending investment increases by 20%, rounded to the nearest dollar.",
+  "kind": "investment",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards1.png"
+ },
+ {
+  "n": 21,
+  "title": "Economic Boom!",
+  "text": "All pending investments increase by 250%, rounded to the nearest dollar.",
+  "kind": "investment",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards1.png"
+ },
+ {
+  "n": 22,
+  "title": "Buy Low, Sell High",
+  "text": "Collect $300 from the Bank.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards1.png"
+ },
+ {
+  "n": 23,
+  "title": "Investment Revealed as Ponzi Scheme!",
+  "text": "Your pending investment is set to $0.",
+  "kind": "investment",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards1.png"
+ },
+ {
+  "n": 24,
+  "title": "Childhood Investment Matures",
+  "text": "Collect $300 from the Bank. -- OR -- Add $150 to your investment.",
+  "kind": "investment",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards1.png"
+ },
+ {
+  "n": 25,
+  "title": "Class Action Lawsuit",
+  "text": "All players receive $100 from the Bank.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards1.png"
+ },
+ {
+  "n": 26,
+  "title": "Market Surge",
+  "text": "All pending investments increase by 20%, rounded to the nearest dollar.",
+  "kind": "investment",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards1.png"
+ },
+ {
+  "n": 27,
+  "title": "Investment Pays Dividends",
+  "text": "Collect 50% the value of your Investment from the Bank. Keep until needed; play at any time; may be traded or sold.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShenanigansCards1.png"
+ },
+ {
+  "n": 28,
+  "title": "Volatile Investment",
+  "text": "Flip a coin. If heads, your investment is doubled. If tails, your investment is halved.",
+  "kind": "investment",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards1.png"
+ },
+ {
+  "n": 29,
+  "title": "Market Struggle",
+  "text": "All pending investments decrease by 10%, rounded to the nearest dollar.",
+  "kind": "investment",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards1.png"
+ },
+ {
+  "n": 30,
+  "title": "Invest in a Startup!",
+  "text": "Roll two dice. 2,3: set investment to $0. 4,5,6: lower investment by 50%. 7,8: no effect. 9,10: raise investment by 50%. 11: double investment. 12: triple investment. (rounded to nearest dollar)",
+  "kind": "investment",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards1.png"
+ },
+ {
+  "n": 31,
+  "title": "Advance to the Stock Exchange",
+  "text": "If you pass Cruise, collect $200. If you pass Bonus, collect $250. If you pass Pay Day, collect $300. If you pass Stimulus Check, collect $400.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards2.png"
+ },
+ {
+  "n": 32,
+  "title": "Advance to Arctic Ave.",
+  "text": "If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards2.png"
+ },
+ {
+  "n": 33,
+  "title": "Advance to Ocean Drive",
+  "text": "If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards2.png"
+ },
+ {
+  "n": 34,
+  "title": "Freebie!",
+  "text": "Collect $100 from the Bank and draw another Shenanigans card.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards2.png"
+ },
+ {
+  "n": 35,
+  "title": "Ride the Subway",
+  "text": "Advance directly to Subway.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards2.png"
+ },
+ {
+  "n": 36,
+  "title": "Corporate Tax",
+  "text": "Pay the Pool $200.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards2.png"
+ },
+ {
+  "n": 37,
+  "title": "Gas, Gas, Gas!",
+  "text": "Roll again using three dice for movement. Ignore doubles on the three dice; treat triples normally. Resolve any Mr. Monopoly bonus move or Bus Icon first. If you rolled doubles, resolve this then move again.",
+  "kind": "other",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards2.png"
+ },
+ {
+  "n": 38,
+  "title": "Advance to Potsdam Square",
+  "text": "If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards2.png"
+ },
+ {
+  "n": 39,
+  "title": "Electric Streetlights Installed on Every Block!",
+  "text": "Stockholders in National Utilities can immediately collect dividends. If any stockholder in National Utilities is the owner of Electric Company, they collect triple dividends.",
+  "kind": "stock",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards2.png"
+ },
+ {
+  "n": 40,
+  "title": "Take a Flight to Detroit!",
+  "text": "Advance directly to Cass Avenue. If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards2.png"
+ },
+ {
+  "n": 41,
+  "title": "Advance to Arbat Street",
+  "text": "If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards2.png"
+ },
+ {
+  "n": 42,
+  "title": "Huge Recession",
+  "text": "All investments are set to $0.",
+  "kind": "investment",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards2.png"
+ },
+ {
+  "n": 43,
+  "title": "Market Boom!",
+  "text": "All investments are doubled.",
+  "kind": "investment",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards2.png"
+ },
+ {
+  "n": 44,
+  "title": "Lane Change!",
+  "text": "If you are on the outermost track, move directly to the innermost track. If on the innermost track, move directly to the outermost track. If on any other track, do nothing.",
+  "kind": "other",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards2.png"
+ },
+ {
+  "n": 45,
+  "title": "Perform Maintenance on All Your Property",
+  "text": "Pay $30 per House, $150 per Hotel, $200 per Skyscraper, $75 per Public Works building and $50 per transit building you own.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards2.png"
+ },
+ {
+  "n": 46,
+  "title": "RENT DODGE!",
+  "text": "Play this card to avoid paying rent on another player's property. Keep until needed; play at any time; may be traded or sold.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShenanigansCards2.png"
+ },
+ {
+  "n": 47,
+  "title": "Retrial!",
+  "text": "Pay the Bank $100 and discard all of your pending Court Fees. Keep until needed; play at any time; may be traded or sold.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShenanigansCards2.png"
+ },
+ {
+  "n": 48,
+  "title": "Steam Power!",
+  "text": "Stockholders in Allied Steamships and/or United Railways can immediately collect dividends. Those who own at least one Railroad and one Harbor collect triple dividends.",
+  "kind": "stock",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards2.png"
+ },
+ {
+  "n": 49,
+  "title": "Award Winning Stunt Car",
+  "text": "Stockholders in American Motors and Motion Pictures can immediately collect dividends. Stockholders in both collect double dividends.",
+  "kind": "stock",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards2.png"
+ },
+ {
+  "n": 50,
+  "title": "A Diverse Portfolio Pays Off!",
+  "text": "All players collect $100 for every different stock type they own.",
+  "kind": "stock",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards2.png"
+ },
+ {
+  "n": 51,
+  "title": "INTERRUPTION!",
+  "text": "Interrupt another player's turn. Their turn ends immediately after resolving their current movement. Keep until needed; play at any time; may be traded or sold.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShenanigansCards2.png"
+ },
+ {
+  "n": 52,
+  "title": "Breaking News!",
+  "text": "Advance to Global Event.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards2.png"
+ },
+ {
+  "n": 53,
+  "title": "Medical Emergency",
+  "text": "Pay $500 to the Bank.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards2.png"
+ },
+ {
+  "n": 54,
+  "title": "Inheritance",
+  "text": "You may purchase any unowned property for 50% of its face value. If there are no unowned properties remaining, collect $300 from the Bank.",
+  "kind": "other",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards2.png"
+ },
+ {
+  "n": 55,
+  "title": "Snuck it in the Fine Print",
+  "text": "Steal $250 from a player of your choice.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards2.png"
+ },
+ {
+  "n": 56,
+  "title": "Advance to Maryland Ave.",
+  "text": "If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards2.png"
+ },
+ {
+  "n": 57,
+  "title": "Promotions",
+  "text": "Pay $100 to the Bank for every Employee you have.",
+  "kind": "employee",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards2.png"
+ },
+ {
+  "n": 58,
+  "title": "Cream of the Crop",
+  "text": "Look at the top three cards of the Employee deck. Pick one and shuffle the other two back in the deck.",
+  "kind": "employee",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards2.png"
+ },
+ {
+  "n": 59,
+  "title": "Union Violation",
+  "text": "Pay $150 for each Employee Card you have. If you have the Union Representative, you pay nothing.",
+  "kind": "employee",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards2.png"
+ },
+ {
+  "n": 60,
+  "title": "Paperwork Switcheroo",
+  "text": "Swap an unbuilt Public Works card with an unbuilt Public Works card of another player. If you have no unbuilt Public Works cards, draw one from the deck instead.",
+  "kind": "public_works",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards3.png"
+ },
+ {
+  "n": 61,
+  "title": "Account Switcheroo!",
+  "text": "Exchange all unbuilt Public Works cards with a player of your choice. If you have none, draw two from the deck instead.",
+  "kind": "public_works",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards3.png"
+ },
+ {
+  "n": 62,
+  "title": "Villainy!",
+  "text": "When nobody was looking, you took forty dollars from the Pool. You took 40 dollars. That's as many as four tens. And that's terrible.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards3.png"
+ },
+ {
+  "n": 63,
+  "title": "Voiding Contracts",
+  "text": "A player of your choice must return an unbuilt Public Works card of your choosing to the deck.",
+  "kind": "public_works",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards3.png"
+ },
+ {
+  "n": 64,
+  "title": "Utility Tax",
+  "text": "Pay the Pool $100 per Utility you own.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards3.png"
+ },
+ {
+  "n": 65,
+  "title": "Death AND Taxes!",
+  "text": "Pay 10% of your ready cash or $10 for every property you own to the Pool, then go directly to Jail. Also, you lose a turn.",
+  "kind": "jail",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards3.png"
+ },
+ {
+  "n": 66,
+  "title": "Nah. Not Feeling It.",
+  "text": "Draw a Chance, Community Chest or Shady Business card instead. Also, maybe think about what you've done to make Shenanigans feel this way.",
+  "kind": "other",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards3.png"
+ },
+ {
+  "n": 67,
+  "title": "Investment Opportunity",
+  "text": "Advance to Investment. You may invest up to $200 more than you would normally be able to.",
+  "kind": "investment",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards3.png"
+ },
+ {
+  "n": 68,
+  "title": "Criminal Lawsuit",
+  "text": "You and a player of your choice each roll 2 dice. The player with the lower total goes directly to Jail.",
+  "kind": "jail",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards3.png"
+ },
+ {
+  "n": 69,
+  "title": "Hiring Spree!",
+  "text": "Draw 2 Employee Cards.",
+  "kind": "employee",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards3.png"
+ },
+ {
+  "n": 70,
+  "title": "Holiday Season",
+  "text": "Each player draws an Employee Card. If there are not enough Employee Cards left in the deck for all players, nobody draws an Employee Card.",
+  "kind": "employee",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards3.png"
+ },
+ {
+  "n": 71,
+  "title": "Budget Cuts",
+  "text": "Each player must return an Employee Card to the deck, if they have any.",
+  "kind": "employee",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards3.png"
+ },
+ {
+  "n": 72,
+  "title": "Downsize!",
+  "text": "Return an Employee Card to the deck.",
+  "kind": "employee",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards3.png"
+ },
+ {
+  "n": 73,
+  "title": "Union Fees Due",
+  "text": "Pay $50 for each Employee Card you have to whoever has the Union Representative. If nobody has the Union Representative, pay the Bank instead.",
+  "kind": "employee",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards3.png"
+ },
+ {
+  "n": 74,
+  "title": "Cold Shoulder",
+  "text": "Use this card to avoid giving money or a Travel Voucher when someone lands on the Birthday Gift space. Keep until needed; play at any time; may be traded or sold.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShenanigansCards3.png"
+ },
+ {
+  "n": 75,
+  "title": "Voucher Renewal",
+  "text": "Use this card to keep ALL of your Travel Vouchers when they would otherwise expire. Keep until needed; play at any time; may be traded or sold.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShenanigansCards3.png"
+ },
+ {
+  "n": 76,
+  "title": "Advance to Kirkeveien",
+  "text": "If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards3.png"
+ },
+ {
+  "n": 77,
+  "title": "Advance to London Circuit",
+  "text": "If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards3.png"
+ },
+ {
+  "n": 78,
+  "title": "Accounting Error!",
+  "text": "Every player with an investment adds $100 to their investment.",
+  "kind": "investment",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards3.png"
+ },
+ {
+  "n": 79,
+  "title": "Pyramid Power!",
+  "text": "Double the value of your Pyramid Scheme.",
+  "kind": "pyramid",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards3.png"
+ },
+ {
+  "n": 80,
+  "title": "Play the Lottery",
+  "text": "Advance to Lotto. Roll the dice.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards3.png"
+ },
+ {
+  "n": 81,
+  "title": "Advance to the Nearest Utility",
+  "text": "If unowned, you may purchase it from the Bank, or put it up for auction. If owned, roll two dice and pay the owner 100x the amount rolled.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards3.png"
+ },
+ {
+  "n": 82,
+  "title": "Property Taxes Due",
+  "text": "Advance directly to Property Tax.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards3.png"
+ },
+ {
+  "n": 83,
+  "title": "Stock Surge!",
+  "text": "Collect double dividends the next time you collect stock dividends. Play this card the next time you collect stock dividends. This card may be traded or sold.",
+  "kind": "stock",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShenanigansCards3.png"
+ },
+ {
+  "n": 84,
+  "title": "Bonds Mature",
+  "text": "Add $100 to your investment. If you have no pending investment, set it to $100.",
+  "kind": "investment",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards3.png"
+ },
+ {
+  "n": 85,
+  "title": "Investment Taxes",
+  "text": "Advance to Investment Tax.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards3.png"
+ },
+ {
+  "n": 86,
+  "title": "Advance to the Stock Exchange",
+  "text": "If you pass Bonus, collect $250. If you pass Pay Day, collect $300. If you pass Go, collect $200. If you pass Stimulus Check, collect $400. (version without Cruise)",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 4,
+  "sheet": "ShenanigansCards3.png"
+ },
+ {
+  "n": 87,
+  "title": "Advance to Wild Card",
+  "text": "If you pass Bonus, collect $250. If you pass Pay Day, collect $300. If you pass Go, collect $200. If you pass Stimulus Check, collect $400.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards4.png"
+ },
+ {
+  "n": 88,
+  "title": "Monte Carlo Adventure!",
+  "text": "Advance to Place du Casino. If unowned, you may buy it or auction it; if owned, pay normal rent. Afterwards, you may wager any amount and roll two dice. On a 7 the Bank pays 5 times your wager; otherwise you lose it.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards4.png"
+ },
+ {
+  "n": 89,
+  "title": "DOUBLE THE RENT!",
+  "text": "Until the start of your next turn, rent values on all of your properties is doubled.",
+  "kind": "other",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards4.png"
+ },
+ {
+  "n": 90,
+  "title": "Radios Installed in Every Traincar!",
+  "text": "Stockholders in General Radio and United Railways collect dividends. Stockholders of both who also own at least one railroad collect triple dividends!",
+  "kind": "stock",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards4.png"
+ },
+ {
+  "n": 91,
+  "title": "Take a Big Risk",
+  "text": "Draw a Risky Pyramid Scheme card.",
+  "kind": "pyramid",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards4.png"
+ },
+ {
+  "n": 92,
+  "title": "Advance to Unaka Ave.",
+  "text": "If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards4.png"
+ },
+ {
+  "n": 93,
+  "title": "Ripped 'em Off!",
+  "text": "Collect $100 from every player.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards4.png"
+ },
+ {
+  "n": 94,
+  "title": "Blue Chip Investment",
+  "text": "Ignore the effects of a card which would affect your Investment. Keep until needed; play at any time; may be traded or sold.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "ShenanigansCards4.png"
+ },
+ {
+  "n": 95,
+  "title": "Overpriced Market",
+  "text": "All investments are lowered by 15%, rounded to the nearest dollar.",
+  "kind": "investment",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards4.png"
+ },
+ {
+  "n": 96,
+  "title": "Advance to Shinkansen",
+  "text": "If you pass Bonus, collect $250. If you pass Pay Day, collect $300. If you pass Go, collect $200. If you pass Stimulus Check, collect $400.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ShenanigansCards4.png"
+ }
+]

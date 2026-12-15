@@ -1,0 +1,848 @@
+[
+ {
+  "n": 1,
+  "title": "Advance to the Stock Exchange",
+  "text": "If you pass a Pay Corner, collect your income from the Bank.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 6,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 2,
+  "title": "Utility Regulation",
+  "text": "Stockholders in National Utilities must pay the Pool fines to Dividends.",
+  "kind": "stock",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 3,
+  "title": "Unions on Strike",
+  "text": "Stockholders in United Railways, Acme Motors, and Allied Steamships must pay the Pool fines to Dividends.",
+  "kind": "stock",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 4,
+  "title": "Inherit Stock",
+  "text": "You may chose any 1 share of any unpurchased stock to add to your portfolio.",
+  "kind": "stock",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 5,
+  "title": "Scandal in Hollywood!",
+  "text": "Stockholders in Motion Pictures and General Radio must pay the Pool fines to Dividends.",
+  "kind": "stock",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 6,
+  "title": "Insider Trading",
+  "text": "You may purchase an additional share of any stock when you land on Stock Exchange. Keep until needed; play when landing on Stock Exchange. May be traded or sold.",
+  "kind": "stock",
+  "held": true,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 7,
+  "title": "Lawyer on Retainer",
+  "text": "Avoid Stock Fine Penalties, \"See you in Court,\" or \"Caught Insider Trading\" cards. Keep until needed; play at any time. May be traded or sold.",
+  "kind": "stock",
+  "held": true,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 8,
+  "title": "Energy Crisis! Utilities Skyrocket!",
+  "text": "Dividend payouts for National Utilities are doubled for all stockholders for the next 2 payouts.",
+  "kind": "stock",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 9,
+  "title": "Canine Fertility Clinic Visit!",
+  "text": "Advance to Church Street. If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 10,
+  "title": "Advance to Lake Shore Drive",
+  "text": "If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 11,
+  "title": "Advance to Westheimer Road",
+  "text": "If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 12,
+  "title": "Advance to South Temple",
+  "text": "If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 13,
+  "title": "Advance to Andrew Young Intl.",
+  "text": "If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 14,
+  "title": "Advance to South Street",
+  "text": "If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 15,
+  "title": "STOCK REGULATION!",
+  "text": "ALL players must pay the Pool fines to Dividends on all the stock they own.",
+  "kind": "stock",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 16,
+  "title": "Changing Lanes",
+  "text": "Move directly to the space that is 1 Track below this one. If you are on the Outer Track, do nothing.",
+  "kind": "other",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 17,
+  "title": "Movie Madness!",
+  "text": "Dividend payouts for Motion Pictures are doubled for all stockholders for the next 2 payouts.",
+  "kind": "stock",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 18,
+  "title": "Elected District Attorney",
+  "text": "Send any other player of your choice directly to jail. Keep until needed; play at any time on your turn. May be traded or sold.",
+  "kind": "jail",
+  "held": true,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 19,
+  "title": "Free Samples",
+  "text": "The next time you land on (or advance to) an unowned property, buy it for free. Keep until needed; play when you land on an unowned property. May be traded or sold.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 20,
+  "title": "Sunk Cost Fallacy",
+  "text": "Draw 2 Roll 3 cards. Additionally, you may purchase up to 5 additional Roll 3 cards, at a cost of $100 per card.",
+  "kind": "other",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 21,
+  "title": "Entrepreneur of the Year!",
+  "text": "Collect $100 from each player in honor of your award.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 22,
+  "title": "You're getting Married",
+  "text": "Collect $150 from each player as a wedding gift.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 23,
+  "title": "Get Out of Jail Free!",
+  "text": "Keep until needed. Play at any time on your turn. This card may be traded or sold.",
+  "kind": "jail",
+  "held": true,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 24,
+  "title": "Doctor's Fee",
+  "text": "Pay $100 to the Bank.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 25,
+  "title": "Assessed for Street Repairs",
+  "text": "Pay the Bank $40 per House, $115 per Hotel, $150 per Skyscraper, $50 per Public Works building and $25 per transit building on any of your properties.",
+  "kind": "other",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 26,
+  "title": "Advance to this Track's Pay Corner",
+  "text": "Collect your income from the Bank. Commission 20x your roll; Go $200; Bonus $300; Pay Day $400; Stimulus Check $500; Cruise $300; Investment triple your investment.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 27,
+  "title": "Bank Error in Your Favor!",
+  "text": "Collect $600 from the Bank.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 28,
+  "title": "Go to Jail!",
+  "text": "Go directly to Jail. Do not pass any Pay Corner. Do not collect any money.",
+  "kind": "jail",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 29,
+  "title": "Income Tax Refund!",
+  "text": "Collect $200 from the Pool. If the Pool has less than $200, collect the difference from the Bank.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 30,
+  "title": "Life Insurance Matures",
+  "text": "Collect $150 from the Bank.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 31,
+  "title": "Pay Hospital Bills",
+  "text": "Pay $250 to the Bank.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 32,
+  "title": "Receive Consultancy Fee",
+  "text": "Collect $125 from the Bank.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 33,
+  "title": "You Won a Crossword Contest!",
+  "text": "Collect $100 from the Bank.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 34,
+  "title": "No Movement Clause",
+  "text": "Stops an opponent from stealing a property you own. A \"Just Say 'NO'!\" card may not cancel this card. Keep until needed; play at any time. May be traded or sold.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 35,
+  "title": "Tornado Hits!",
+  "text": "Remove one House from each property in any 1 of your color groups. (Downgrade Skyscrapers to Hotels; Hotels to 4 houses.)",
+  "kind": "other",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 36,
+  "title": "Quiet on the Green",
+  "text": "Advance to Chip Shot Challenge.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 37,
+  "title": "The Insider's Edge",
+  "text": "Innermost two tracks: collect $250 from the Bank. Outermost track: pay the Pool $50. Otherwise, do nothing.",
+  "kind": "other",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 38,
+  "title": "Kickstart some Fun!",
+  "text": "Your idea for a variant of a classic board game grows from a hobby to a crowdfunded success story! Collect $200 from the Bank.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 39,
+  "title": "Five Minutes Each For FIGHTING!",
+  "text": "You and a player of your choice are immediately sent to Jail.",
+  "kind": "jail",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 40,
+  "title": "Share in their Good Fortune",
+  "text": "Take 1/2 of any player's Roll 3 winnings. Keep until needed; play at any time. May be traded or sold.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 41,
+  "title": "Fluffy Takes First!",
+  "text": "Your pet wins the city pet show! Collect $250.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 42,
+  "title": "Internal Restructure",
+  "text": "Discard as many of your Employees as you like, then draw one Employee card for each discarded. Shuffle discards into the Employee deck after drawing.",
+  "kind": "employee",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 43,
+  "title": "Changing Lanes",
+  "text": "Move directly to the space that is 1 Track above this one. If you are on the Inner Track, do nothing.",
+  "kind": "other",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 44,
+  "title": "To the Corner Store!",
+  "text": "Advance to the nearest corner space. If you pass a Transit Station, do not switch tracks.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 45,
+  "title": "April 15, Taxes Due!",
+  "text": "Move directly to Income Tax (do not pass any Pay Corner, do not collect any money) and pay the fine - OR - go directly to Jail.",
+  "kind": "jail",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 46,
+  "title": "Discount Travel",
+  "text": "Advance to the nearest unowned transit property and buy it at 1/2 price (or put it up for auction).",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 47,
+  "title": "Advance to Bonus",
+  "text": "Collect $300 from the Bank.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 48,
+  "title": "Roll Fudging",
+  "text": "Add or subtract one to your movement total for this roll. Does not affect switching tracks at Transit Stations. Not playable after a Travel Voucher. Keep until needed; play any time on your turn.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 49,
+  "title": "VEHICLE IMPOUNDED!",
+  "text": "Pay $50 to the Pool, move directly to \"Just Visiting\" to pick up your car. Lose 1 turn.",
+  "kind": "jail",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 50,
+  "title": "Tech Bubble Bursts",
+  "text": "Pay $150 to the Pool.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 51,
+  "title": "Game Night!",
+  "text": "Pick an opponent. Both roll. Highest-roller collects $200 from the Bank.",
+  "kind": "other",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 52,
+  "title": "The Rent is Too Darn High!",
+  "text": "Only pay $50 Rent to any owned property. Keep until needed; play at any time on your turn. May be traded or sold.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 53,
+  "title": "IPO",
+  "text": "Your company goes public. Collect $500 from the Bank.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 54,
+  "title": "A Moving Experience",
+  "text": "Advance to the nearest Railroad, Cab Company, Harbor, Airport or Monorail. If unowned, you may purchase it or auction it. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 55,
+  "title": "I've Never Even Heard of Latvia!",
+  "text": "Advance to Albert Street. If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 56,
+  "title": "Shopping Spree!",
+  "text": "Advance directly to Rodeo Drive. Pay the Pool $150 for new clothes. If unowned, you may purchase it or auction it. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 57,
+  "title": "Deal Buster",
+  "text": "When another player is about to buy a property, play this card and buy it from the bank yourself. Keep until needed; play at any time. May be traded or sold.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 58,
+  "title": "Advance to Snug Harbor",
+  "text": "If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 59,
+  "title": "Earth, Water, Air & Fire",
+  "text": "Any player who owns at least one Railroad, Cab Company, Harbor, Airport and Monorail collects $750 from the Bank.",
+  "kind": "other",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 60,
+  "title": "Always Tip Your Driver",
+  "text": "Pay $200 to all other players who own at least one Cab Company.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 61,
+  "title": "Advance to O'Hare Airport",
+  "text": "If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 62,
+  "title": "You Inherit $100",
+  "text": "Collect $100 from the Bank.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 63,
+  "title": "HOSTILE TAKEOVER",
+  "text": "Steal a property card from a player of your choice. It can't be part of a majority or monopoly. Keep until needed; play any time on your turn. May be traded or sold.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 64,
+  "title": "Raises for Everyone!",
+  "text": "ALL players pay $50 for each Employee they have.",
+  "kind": "employee",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 65,
+  "title": "Opening Night Tickets!",
+  "text": "You won tickets to the hottest show in town! Sell them to each other player for $100. (Collect $100 from each player.)",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 66,
+  "title": "BARGAIN BUSINESS!",
+  "text": "When you land on an unowned property you want, buy it for only $100. Keep until needed; play any time on your turn. May be traded or sold.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 67,
+  "title": "Bridge Crossing",
+  "text": "Advance to London Bridge and cross to the other board on your next turn, regardless of your roll.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 68,
+  "title": "Happy Birthday!",
+  "text": "Collect $50 from each player, then advance to Birthday Gift.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 69,
+  "title": "REVERSE RENT!",
+  "text": "Collect the rent due when you land on another player's property. Keep until needed; play any time on your turn. May be traded or sold.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 70,
+  "title": "House Insurance",
+  "text": "Pay the Pool $10 per property with a House, Hotel or Skyscraper built on it.",
+  "kind": "other",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards1.png"
+ },
+ {
+  "n": 71,
+  "title": "Advance to Nyamiha St.",
+  "text": "If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards2.png"
+ },
+ {
+  "n": 72,
+  "title": "Advance to Ringstrasse",
+  "text": "If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards2.png"
+ },
+ {
+  "n": 73,
+  "title": "Advance to Herengracht",
+  "text": "If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards2.png"
+ },
+ {
+  "n": 74,
+  "title": "Advance to Al-Seef St.",
+  "text": "If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards2.png"
+ },
+ {
+  "n": 75,
+  "title": "Advance to New York Ave.",
+  "text": "If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards2.png"
+ },
+ {
+  "n": 76,
+  "title": "Just Say \"NO\"!",
+  "text": "Ignore a card you drew, a card played by another player specifically targeting only you, or cancel a \"Just Say 'NO'!\" used against a card you played. Keep until needed; play any time. May be traded or sold.",
+  "kind": "held",
+  "held": true,
+  "copies": 2,
+  "sheet": "CommunityChestCards2.png"
+ },
+ {
+  "n": 77,
+  "title": "Rigged Auction",
+  "text": "Win an auction you normally would have lost, paying $1 more than the winning bid. Keep until needed; play after you lose an auction. May be traded or sold.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "CommunityChestCards2.png"
+ },
+ {
+  "n": 78,
+  "title": "Build a Better Mousetrap",
+  "text": "Collect $350 from the Bank.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards2.png"
+ },
+ {
+  "n": 79,
+  "title": "Planes Replace Trains!",
+  "text": "Dividends for United Railways are 1/2 (rounded up to the nearest dollar) for the next two payouts from landing on Stock Exchange.",
+  "kind": "stock",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards2.png"
+ },
+ {
+  "n": 80,
+  "title": "Improvement Taxes",
+  "text": "Pay the Pool $20 for each property you own with a building on it (including transit buildings such as Train Depots, Ports, etc).",
+  "kind": "other",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards2.png"
+ },
+ {
+  "n": 81,
+  "title": "New Locomotive Engine Sells Everywhere!",
+  "text": "Shareholders in American Motors and United Railways collect dividends. Shareholders in both collect double dividends.",
+  "kind": "stock",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards2.png"
+ },
+ {
+  "n": 82,
+  "title": "Advance to the Nearest Unowned Property",
+  "text": "You may purchase it or put it up for auction. If all properties are owned, do nothing.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards2.png"
+ },
+ {
+  "n": 83,
+  "title": "The Rich Get Richer",
+  "text": "The player(s) with the most ready cash collects $300 from the Bank. ...Because of course they do.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards2.png"
+ },
+ {
+  "n": 84,
+  "title": "You Owe Me One",
+  "text": "A player of your choice pays you $150. Keep until needed. Play at any time. This card may be traded or sold.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "CommunityChestCards2.png"
+ },
+ {
+  "n": 85,
+  "title": "Advance to Paradeplatz",
+  "text": "If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards3.png"
+ },
+ {
+  "n": 86,
+  "title": "Advance to Wolska St.",
+  "text": "If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards3.png"
+ },
+ {
+  "n": 87,
+  "title": "Advance to Eje Central",
+  "text": "If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards3.png"
+ },
+ {
+  "n": 88,
+  "title": "Advance to Götgatan",
+  "text": "If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards3.png"
+ },
+ {
+  "n": 89,
+  "title": "Advance to Pilestredet",
+  "text": "If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards3.png"
+ },
+ {
+  "n": 90,
+  "title": "New Position Opens",
+  "text": "Advance to Draw an Employee Card.",
+  "kind": "employee",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards3.png"
+ },
+ {
+  "n": 91,
+  "title": "Bulk Purchasing",
+  "text": "Roll one die and advance that many spaces. You must purchase or auction any unowned properties you pass or land on. Do not resolve the space you land on unless unowned property.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards3.png"
+ },
+ {
+  "n": 92,
+  "title": "Advance to Cruise",
+  "text": "Collect $200 from the Bank.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards3.png"
+ },
+ {
+  "n": 93,
+  "title": "Local Subway",
+  "text": "Advance directly to any space on the same board as you.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards3.png"
+ },
+ {
+  "n": 94,
+  "title": "Employees Unionize!",
+  "text": "All players pay $150 per employee to whoever has the Union Representative. If no player has it, all players pay the Bank instead.",
+  "kind": "employee",
+  "held": false,
+  "copies": 1,
+  "sheet": "CommunityChestCards3.png"
+ }
+]

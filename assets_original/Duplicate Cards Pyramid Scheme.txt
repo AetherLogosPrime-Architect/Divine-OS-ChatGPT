@@ -1,0 +1,17 @@
+Stocks:
+There should be a total of 5 copies of each Stock Certificate
+
+Travel Vouchers:
+The 60 vouchers are distributed as follows:
+Move back/forward 1/2/3 spaces: 3 of each, for a total of 18 cards
+Plane Ticket: 3 copies
+Ferry Ticket: 3 copies
+Bridge Crossing: 5 copies
+Transit Token: 6 copies
+Bus Tickets: 13 copies
+Bus Tickets "Immediately Expire": 3 copies
+Greyhound: 3 copies
+Private Jet: 3 copies
+Monorail Pass: 3 copies
+Rideshare Move Back up to 5 Spaces: 3 copies
+Rideshare Move Ahead up to 5 Spaces: 2 copies

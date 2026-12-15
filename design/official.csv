@@ -1,0 +1,377 @@
+﻿deck,n,title,text,kind,held,copies
+Shenanigans,1,Planning Permission,"Draw the top three cards of the Public Works deck. Keep one of them, and shuffle the other two back in the deck.",public_works,False,1
+Shenanigans,2,Just Say NO!,"Ignore a card you drew, a card played (not drawn) by another player targeting only you, or cancel a Just Say NO used against a card you played. Keep until needed; play at any time; may be traded or sold.",held,True,2
+Shenanigans,3,Stock Market Soars,"All pending investments increase by 50%, rounded to the nearest dollar.",investment,False,1
+Shenanigans,4,Stock Market Slumps,"All pending investments decrease by 50%, rounded to the nearest dollar.",investment,False,1
+Shenanigans,5,Advance to Summit Circle,"If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Shenanigans,6,Risky Investment Pays Off,"Double your pending investment, if you have one.",investment,False,1
+Shenanigans,7,Advance to South Carolina Avenue,"If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Shenanigans,8,Bank Error,All pending investments are lowered by $100.,investment,False,1
+Shenanigans,9,Risky Investment Fails,"Your pending investment decreases by 75%, rounded to the nearest dollar.",investment,False,1
+Shenanigans,10,Too Big to Fail,Collect $500 from the Bank.,plain_money,False,1
+Shenanigans,11,Courtroom Turnabout,Play when you would normally be sent to Jail: a player of your choice goes in your place. Your turn ends; any Mr. Monopoly bonus move or Bus Icon is voided. Keep until needed; play at any time; may be traded or sold.,held,True,1
+Shenanigans,12,Relocate to Tax Haven,Play this card to avoid paying when you land on any tax space. Keep until needed; play at any time; may be traded or sold.,held,True,1
+Shenanigans,13,Advance to the Nearest Airport,"If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner twice the normal rent due.",advance_to_square,False,1
+Shenanigans,14,Advance to the Nearest Harbor,"If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner twice the normal rent due.",advance_to_square,False,1
+Shenanigans,15,GET OUT OF JAIL FREE,Keep until needed; play at any time; may be traded or sold.,jail,True,1
+Shenanigans,16,GO TO JAIL,Go directly to Jail. Do not pass any Pay Corners. Do not collect any Salary.,jail,False,1
+Shenanigans,17,Advance to Mayfair,"If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Shenanigans,18,Investment Theft!,Steal $50 from all other pending Investments and add it to your own.,investment,False,1
+Shenanigans,19,Import Laws Tighten,Advance directly to Import Tariff.,advance_to_square,False,1
+Shenanigans,20,Investment Turns a Profit,"Your pending investment increases by 20%, rounded to the nearest dollar.",investment,False,1
+Shenanigans,21,Economic Boom!,"All pending investments increase by 250%, rounded to the nearest dollar.",investment,False,1
+Shenanigans,22,"Buy Low, Sell High",Collect $300 from the Bank.,plain_money,False,1
+Shenanigans,23,Investment Revealed as Ponzi Scheme!,Your pending investment is set to $0.,investment,False,1
+Shenanigans,24,Childhood Investment Matures,Collect $300 from the Bank. -- OR -- Add $150 to your investment.,investment,False,1
+Shenanigans,25,Class Action Lawsuit,All players receive $100 from the Bank.,plain_money,False,1
+Shenanigans,26,Market Surge,"All pending investments increase by 20%, rounded to the nearest dollar.",investment,False,1
+Shenanigans,27,Investment Pays Dividends,Collect 50% the value of your Investment from the Bank. Keep until needed; play at any time; may be traded or sold.,held,True,1
+Shenanigans,28,Volatile Investment,"Flip a coin. If heads, your investment is doubled. If tails, your investment is halved.",investment,False,1
+Shenanigans,29,Market Struggle,"All pending investments decrease by 10%, rounded to the nearest dollar.",investment,False,1
+Shenanigans,30,Invest in a Startup!,"Roll two dice. 2,3: set investment to $0. 4,5,6: lower investment by 50%. 7,8: no effect. 9,10: raise investment by 50%. 11: double investment. 12: triple investment. (rounded to nearest dollar)",investment,False,1
+Shenanigans,31,Advance to the Stock Exchange,"If you pass Cruise, collect $200. If you pass Bonus, collect $250. If you pass Pay Day, collect $300. If you pass Stimulus Check, collect $400.",advance_to_square,False,1
+Shenanigans,32,Advance to Arctic Ave.,"If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Shenanigans,33,Advance to Ocean Drive,"If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Shenanigans,34,Freebie!,Collect $100 from the Bank and draw another Shenanigans card.,plain_money,False,1
+Shenanigans,35,Ride the Subway,Advance directly to Subway.,advance_to_square,False,1
+Shenanigans,36,Corporate Tax,Pay the Pool $200.,plain_money,False,1
+Shenanigans,37,"Gas, Gas, Gas!","Roll again using three dice for movement. Ignore doubles on the three dice; treat triples normally. Resolve any Mr. Monopoly bonus move or Bus Icon first. If you rolled doubles, resolve this then move again.",other,False,1
+Shenanigans,38,Advance to Potsdam Square,"If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Shenanigans,39,Electric Streetlights Installed on Every Block!,"Stockholders in National Utilities can immediately collect dividends. If any stockholder in National Utilities is the owner of Electric Company, they collect triple dividends.",stock,False,1
+Shenanigans,40,Take a Flight to Detroit!,"Advance directly to Cass Avenue. If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Shenanigans,41,Advance to Arbat Street,"If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Shenanigans,42,Huge Recession,All investments are set to $0.,investment,False,1
+Shenanigans,43,Market Boom!,All investments are doubled.,investment,False,1
+Shenanigans,44,Lane Change!,"If you are on the outermost track, move directly to the innermost track. If on the innermost track, move directly to the outermost track. If on any other track, do nothing.",other,False,1
+Shenanigans,45,Perform Maintenance on All Your Property,"Pay $30 per House, $150 per Hotel, $200 per Skyscraper, $75 per Public Works building and $50 per transit building you own.",plain_money,False,1
+Shenanigans,46,RENT DODGE!,Play this card to avoid paying rent on another player's property. Keep until needed; play at any time; may be traded or sold.,held,True,1
+Shenanigans,47,Retrial!,Pay the Bank $100 and discard all of your pending Court Fees. Keep until needed; play at any time; may be traded or sold.,held,True,1
+Shenanigans,48,Steam Power!,Stockholders in Allied Steamships and/or United Railways can immediately collect dividends. Those who own at least one Railroad and one Harbor collect triple dividends.,stock,False,1
+Shenanigans,49,Award Winning Stunt Car,Stockholders in American Motors and Motion Pictures can immediately collect dividends. Stockholders in both collect double dividends.,stock,False,1
+Shenanigans,50,A Diverse Portfolio Pays Off!,All players collect $100 for every different stock type they own.,stock,False,1
+Shenanigans,51,INTERRUPTION!,Interrupt another player's turn. Their turn ends immediately after resolving their current movement. Keep until needed; play at any time; may be traded or sold.,held,True,1
+Shenanigans,52,Breaking News!,Advance to Global Event.,advance_to_square,False,1
+Shenanigans,53,Medical Emergency,Pay $500 to the Bank.,plain_money,False,1
+Shenanigans,54,Inheritance,"You may purchase any unowned property for 50% of its face value. If there are no unowned properties remaining, collect $300 from the Bank.",other,False,1
+Shenanigans,55,Snuck it in the Fine Print,Steal $250 from a player of your choice.,plain_money,False,1
+Shenanigans,56,Advance to Maryland Ave.,"If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Shenanigans,57,Promotions,Pay $100 to the Bank for every Employee you have.,employee,False,1
+Shenanigans,58,Cream of the Crop,Look at the top three cards of the Employee deck. Pick one and shuffle the other two back in the deck.,employee,False,1
+Shenanigans,59,Union Violation,"Pay $150 for each Employee Card you have. If you have the Union Representative, you pay nothing.",employee,False,1
+Shenanigans,60,Paperwork Switcheroo,"Swap an unbuilt Public Works card with an unbuilt Public Works card of another player. If you have no unbuilt Public Works cards, draw one from the deck instead.",public_works,False,1
+Shenanigans,61,Account Switcheroo!,"Exchange all unbuilt Public Works cards with a player of your choice. If you have none, draw two from the deck instead.",public_works,False,1
+Shenanigans,62,Villainy!,"When nobody was looking, you took forty dollars from the Pool. You took 40 dollars. That's as many as four tens. And that's terrible.",plain_money,False,1
+Shenanigans,63,Voiding Contracts,A player of your choice must return an unbuilt Public Works card of your choosing to the deck.,public_works,False,1
+Shenanigans,64,Utility Tax,Pay the Pool $100 per Utility you own.,plain_money,False,1
+Shenanigans,65,Death AND Taxes!,"Pay 10% of your ready cash or $10 for every property you own to the Pool, then go directly to Jail. Also, you lose a turn.",jail,False,1
+Shenanigans,66,Nah. Not Feeling It.,"Draw a Chance, Community Chest or Shady Business card instead. Also, maybe think about what you've done to make Shenanigans feel this way.",other,False,1
+Shenanigans,67,Investment Opportunity,Advance to Investment. You may invest up to $200 more than you would normally be able to.,investment,False,1
+Shenanigans,68,Criminal Lawsuit,You and a player of your choice each roll 2 dice. The player with the lower total goes directly to Jail.,jail,False,1
+Shenanigans,69,Hiring Spree!,Draw 2 Employee Cards.,employee,False,1
+Shenanigans,70,Holiday Season,"Each player draws an Employee Card. If there are not enough Employee Cards left in the deck for all players, nobody draws an Employee Card.",employee,False,1
+Shenanigans,71,Budget Cuts,"Each player must return an Employee Card to the deck, if they have any.",employee,False,1
+Shenanigans,72,Downsize!,Return an Employee Card to the deck.,employee,False,1
+Shenanigans,73,Union Fees Due,"Pay $50 for each Employee Card you have to whoever has the Union Representative. If nobody has the Union Representative, pay the Bank instead.",employee,False,1
+Shenanigans,74,Cold Shoulder,Use this card to avoid giving money or a Travel Voucher when someone lands on the Birthday Gift space. Keep until needed; play at any time; may be traded or sold.,held,True,1
+Shenanigans,75,Voucher Renewal,Use this card to keep ALL of your Travel Vouchers when they would otherwise expire. Keep until needed; play at any time; may be traded or sold.,held,True,1
+Shenanigans,76,Advance to Kirkeveien,"If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Shenanigans,77,Advance to London Circuit,"If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Shenanigans,78,Accounting Error!,Every player with an investment adds $100 to their investment.,investment,False,1
+Shenanigans,79,Pyramid Power!,Double the value of your Pyramid Scheme.,pyramid,False,1
+Shenanigans,80,Play the Lottery,Advance to Lotto. Roll the dice.,advance_to_square,False,1
+Shenanigans,81,Advance to the Nearest Utility,"If unowned, you may purchase it from the Bank, or put it up for auction. If owned, roll two dice and pay the owner 100x the amount rolled.",advance_to_square,False,1
+Shenanigans,82,Property Taxes Due,Advance directly to Property Tax.,advance_to_square,False,1
+Shenanigans,83,Stock Surge!,Collect double dividends the next time you collect stock dividends. Play this card the next time you collect stock dividends. This card may be traded or sold.,stock,True,1
+Shenanigans,84,Bonds Mature,"Add $100 to your investment. If you have no pending investment, set it to $100.",investment,False,1
+Shenanigans,85,Investment Taxes,Advance to Investment Tax.,advance_to_square,False,1
+Shenanigans,86,Advance to the Stock Exchange,"If you pass Bonus, collect $250. If you pass Pay Day, collect $300. If you pass Go, collect $200. If you pass Stimulus Check, collect $400. (version without Cruise)",advance_to_square,False,4
+Shenanigans,87,Advance to Wild Card,"If you pass Bonus, collect $250. If you pass Pay Day, collect $300. If you pass Go, collect $200. If you pass Stimulus Check, collect $400.",advance_to_square,False,1
+Shenanigans,88,Monte Carlo Adventure!,"Advance to Place du Casino. If unowned, you may buy it or auction it; if owned, pay normal rent. Afterwards, you may wager any amount and roll two dice. On a 7 the Bank pays 5 times your wager; otherwise you lose it.",advance_to_square,False,1
+Shenanigans,89,DOUBLE THE RENT!,"Until the start of your next turn, rent values on all of your properties is doubled.",other,False,1
+Shenanigans,90,Radios Installed in Every Traincar!,Stockholders in General Radio and United Railways collect dividends. Stockholders of both who also own at least one railroad collect triple dividends!,stock,False,1
+Shenanigans,91,Take a Big Risk,Draw a Risky Pyramid Scheme card.,pyramid,False,1
+Shenanigans,92,Advance to Unaka Ave.,"If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Shenanigans,93,Ripped 'em Off!,Collect $100 from every player.,plain_money,False,1
+Shenanigans,94,Blue Chip Investment,Ignore the effects of a card which would affect your Investment. Keep until needed; play at any time; may be traded or sold.,held,True,1
+Shenanigans,95,Overpriced Market,"All investments are lowered by 15%, rounded to the nearest dollar.",investment,False,1
+Shenanigans,96,Advance to Shinkansen,"If you pass Bonus, collect $250. If you pass Pay Day, collect $300. If you pass Go, collect $200. If you pass Stimulus Check, collect $400.",advance_to_square,False,1
+Chance,1,Advance to the Pay Corner,Collect your income for landing there from the Bank. Commission 20x your roll; Bonus $300; Stimulus Check $500; Go $200; Pay Day $400; Cruise $300; Investment: triple your Investment.,advance_to_square,False,2
+Chance,2,Advance to the Nearest Railroad,"If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner twice the normal rent due.",advance_to_square,False,2
+Chance,3,Advance to the Nearest Utility,"If unowned, you may buy it from the Bank or put it up for auction. If owned, roll two dice and pay the owner 80x your roll.",advance_to_square,False,1
+Chance,4,Ride the Subway,"Move directly to the Subway space. On your next turn, move to any space on the board.",advance_to_square,False,1
+Chance,5,Social Media Fail!,Someone posting to your company's official online presence made you look bad. Pay each other player $100 to restore good PR.,plain_money,False,1
+Chance,6,Capital Gains Tax,Pay 50% the value of your stock dividends to the Pool.,stock,False,1
+Chance,7,We've Got Diversity!,Collect $20 from the Bank for each different color group you own at least one property in (including transit properties and cell blocks).,plain_money,False,1
+Chance,8,New Fitness Craze,The latest trend in exercise is here. Pay each player $100 for lessons and equipment.,plain_money,False,1
+Chance,9,Advance to Tax Refund,"Collect 50% of the Pool, if any. Give each player $100 for their help in doing your taxes.",advance_to_square,False,1
+Chance,10,Advance to Broad Street,"If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Chance,11,Stock Market CRASH!,All Stockholders turn in 1/2 (rounded up) of all of their stocks for each company to the bank. (They may be repurchased later.),stock,False,1
+Chance,12,Caught Insider Trading!,"Pay the Pool a fine equal to the dividends on all the stock you hold AND Go directly to Jail. If you do not own any stock, you do not go to jail.",jail,False,1
+Chance,13,Short the Market!,Play this card when your Investment value decreases. Increase your Investment by that amount instead. Keep until needed. Play at any time on your turn. May be traded or sold.,investment,True,1
+Chance,14,Excellent Accounting,Advance to Tax Refund. Collect ALL of the Pool. Keep until needed. Play at any time on your turn. This card may be traded or sold.,held,True,1
+Chance,15,Forward Thinker,"Advance forward 3 spaces. If you pass a Transit Station, do not switch tracks.",advance_to_square,False,1
+Chance,16,Advance to Boylston Street,"If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Chance,17,Advance to Lombard Street,"If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Chance,18,Advance to Squeeze Play,"If you pass a Pay Corner, collect your income from the Bank.",advance_to_square,False,1
+Chance,19,Changing Lanes,"Move directly to the space that is 1 Track above this one. If you are on the Inner Track, do nothing.",other,False,1
+Chance,20,Advance to High Street,"If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Chance,21,Advance to Randolph Street,"If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Chance,22,Foreign Cars Flood the Market!,Dividends for American Motors are 1/2 (rounded up to the nearest dollar) for all stockholders for the next 2 payouts.,stock,False,1
+Chance,23,Travel is all the Rage!,"Stockholders in United Railways, Acme Motors, and Allied Steamships can immediately collect dividends.",stock,False,1
+Chance,24,Entertainment Rocks!,Stockholders in Motion Pictures and General Radio can immediately collect dividends.,stock,False,1
+Chance,25,Property Taxes,Pay $10 to the Pool for each unmortgaged property you own.,plain_money,False,1
+Chance,26,HEY! TAXI!!! *whistle*,"Advance to Black & White Cab Co. If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Chance,27,Get Rollin',Advance to Roll 3! Roll the dice.,advance_to_square,False,1
+Chance,28,Advance to Via Sacra,"If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Chance,29,Shouldn't the Train be here already?,"If you own any railroads or United Railways stock, pay each other player $100 as a refund for poor service.",plain_money,False,1
+Chance,30,"Just Say ""NO""!","Ignore a card you drew, a card played (not drawn) by another player specifically targeting you and only you, or cancel a Just Say NO used against a card you played. Keep until needed. Play at any time. May be traded or sold.",held,True,2
+Chance,31,Advance to Katy Freeway,"If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Chance,32,Advance to West Temple,"If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Chance,33,Advance to the Stock Exchange,"If you pass a Pay Corner, collect your income from the Bank.",advance_to_square,False,6
+Chance,34,Electric Car Shocking Success!,Stockholders in Acme Motors and National Utilities can immediately collect dividends. Owner of Electric Company collects TRIPLE dividends!,stock,False,1
+Chance,35,Loan Matures!,Collect $300 from the Bank.,plain_money,False,1
+Chance,36,Holiday Bonus!,Collect $300 from the Bank.,plain_money,False,1
+Chance,37,Hurricane makes landfall!,Remove 1 House from each property in any player's 1 color group. (Downgrade Skyscrapers to Hotels; Hotels to 4 houses.),other,False,1
+Chance,38,Always Bank on Family,Your cousin becomes the President of the Bank. The Bank will add $100 to your final bid in the next auction. Keep until needed. Play during the next auction. May be traded or sold.,held,True,1
+Chance,39,Advance to Dekalb Ave.,"If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Chance,40,Same Day Delivery,"You may purchase any unowned property from the Bank. If you do, pay a $100 convenience fee to the Bank and advance directly to that space. If you choose not to purchase, do nothing.",advance_to_square,False,1
+Chance,41,Occupy Wall Street,"Advance to Wall Street. If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Chance,42,You are elected as the Chairperson,Pay each player $100.,plain_money,False,1
+Chance,43,Advance to Bourbon Street,"If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Chance,44,Advance to Saint Charles Place,"If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Chance,45,Advance to Ponte Vedra Boulevard,"If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Chance,46,Taxi Wars are not Fare!,"Take any 1 Cab Company from any player. If none are owned by other players and at least one is unowned, purchase your choice from the Bank and advance to that space.",other,False,1
+Chance,47,Get Taken for a Ride,"Go directly to the nearest Cab Company. If owned, pay double rent. If unowned, do nothing (you cannot purchase or auction it).",advance_to_square,False,1
+Chance,48,Win the Marathon!,Take a victory lap around the board (on your current Track) and collect the Pay Corner income from the Bank.,advance_to_square,False,1
+Chance,49,See You In Court!,Sue any player for unfair business practices. Take $250 from any player of your choice. Keep until needed. Play at any time on your turn.,held,True,1
+Chance,50,Advance to Boardwalk,"If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Chance,51,Ride on the Reading,"Advance to Reading Railroad. If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Chance,52,Get Out of Jail Free!,Keep until needed. Play at any time on your turn. This card may be traded or sold.,jail,True,1
+Chance,53,Go Back Three (3) Spaces,"If you pass a Transit Station, do not switch tracks.",other,False,1
+Chance,54,Go To Jail!,Go directly to Jail. Do not pass any Pay Corner. Do not collect any money.,jail,False,1
+Chance,55,MARDI GRAS!,"ALL players must move directly to Canal Street. If owned, all players pay rent with a 50% discount (rounded up). If unowned, you may purchase it or put it up for auction.",other,False,1
+Chance,56,Fatal Heart Attack!,"Play this card when you would normally lose money. Instead of losing money, fake your own death and move directly to Free Parking. May be used while in Jail. Keep until needed. Play at any time. Tradable.",held,True,1
+Chance,57,Garbage Day,"Advance to Trash Collector. If unowned, you may purchase it, or put it up for auction. If owned, roll 2 dice and pay the owner 75x the amount rolled.",public_works,False,1
+Chance,58,Buyer's Market!,Move to any unowned Outer Track property on the same board you are on. Buy it from the Bank for 1/2 Price. Keep until needed. Play at any time on your turn.,held,True,1
+Chance,59,Foreclosed Property Sale!,Foreclose on any opponent's mortgaged property. Pay the mortgage value to the Bank to claim it. It may not be part of a monopoly or majority. Keep until needed. Play at any time on your turn.,held,True,1
+Chance,60,Make General Repairs to all your properties.,$25 per House and transit building. $100 per Hotel and Skyscraper. $50 per Public Works building.,public_works,False,1
+Chance,61,Go Touch Grass,"Advance to Grass Street. If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Chance,62,School Fees,Pay the Pool $150.,plain_money,False,1
+Chance,63,Zero Dollars Down!,"Build 1 FREE House on all properties you own in a majority or monopoly of your choice (upgrade 4 Houses to Hotels, Hotels to Skyscrapers if needed). Keep until needed. Play at any time. Tradable.",held,True,1
+Chance,64,Hiring Fair,Draw an Employee Card.,employee,False,1
+Chance,65,Layoffs,"Return an Employee Card to the deck. If you have no Employee Cards, do nothing.",employee,False,1
+Chance,66,Advance to Illinois Ave.,"If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Chance,67,FIFTEEN DOLLARS!,Collect $15 from the Bank. Add $15 to your Pyramid Scheme. Add $15 to your Investment.,pyramid,False,1
+Chance,68,Advance to Gran Vía,"If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Chance,69,Advance to Majura Road,"If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Chance,70,Advance to Rue Lafayette,"If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Chance,71,Ride on the Central,"Advance to Central Railroad. If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Chance,72,Deflect Rent!,Force someone else to pay the rent you owe another player. You cannot target the player who you owe rent. Keep until needed. Play at any time on your turn. May be traded or sold.,held,True,1
+Chance,73,New Investor!,Collect $400 from the Bank.,plain_money,False,1
+Chance,74,Investor Pulls Out,Pay $250 to the Bank.,plain_money,False,1
+Chance,75,Tunnel Vision,Advance to Holland Tunnel. Cross to the other side.,advance_to_square,False,1
+Chance,76,Purchase Opportunity!,"Advance to the nearest unowned property and buy it from the Bank, or put it up for auction. If you cannot reach any unowned properties, this card is discarded without effect.",advance_to_square,False,1
+Chance,77,Take a Risk,Draw a Pyramid Scheme card.,pyramid,False,1
+Chance,78,Advance to Lago Sul,"If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Chance,79,Advance to Kalku Street,"If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Chance,80,Advance to Rua Garrett,"If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Chance,81,Advance to Avenue Princesse Grace,"If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Chance,82,Loaded Die,"Play this card before you roll the dice. Select one die and do not roll it. After rolling the remaining dice, select the value for your loaded die. Keep until needed. Play at any time on your turn. Tradable.",held,True,1
+Chance,83,Advance to the Nearest Monorail,"If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner twice the normal rent due.",advance_to_square,False,2
+Chance,84,A Property? I'll Steal It! No One Will Ever Know!,Steal a property from any other player. It may not be part of a majority or monopoly. Keep until needed. Play at any time. This card may be traded or sold.,held,True,1
+Chance,85,Cunning Disguise,"Steal the rent due to another player, collecting it for yourself. You may not play this card if you are the player who owes rent. Keep until needed. Play at any time. Tradable.",held,True,1
+Chance,86,Advance to Vermont Avenue,"If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Chance,87,Advance to Marvin Gardens,"If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Chance,88,Ride on the Yellow Monorail,"Advance to Yellow Monorail. If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Chance,89,Utility Problems,"If you own any Utilities, pay every other player $100. If you own no Utilities, every other player who owns at least one Utility pays you $100.",plain_money,False,1
+Chance,90,Mega-Jackpot!,"The Bank adds $10,000 to the Lotto Jackpot.",plain_money,False,1
+Chance,91,09:30 A.M.,Advance to Opening Bell.,advance_to_square,False,1
+Community Chest,1,Advance to the Stock Exchange,"If you pass a Pay Corner, collect your income from the Bank.",advance_to_square,False,6
+Community Chest,2,Utility Regulation,Stockholders in National Utilities must pay the Pool fines to Dividends.,stock,False,1
+Community Chest,3,Unions on Strike,"Stockholders in United Railways, Acme Motors, and Allied Steamships must pay the Pool fines to Dividends.",stock,False,1
+Community Chest,4,Inherit Stock,You may chose any 1 share of any unpurchased stock to add to your portfolio.,stock,False,1
+Community Chest,5,Scandal in Hollywood!,Stockholders in Motion Pictures and General Radio must pay the Pool fines to Dividends.,stock,False,1
+Community Chest,6,Insider Trading,You may purchase an additional share of any stock when you land on Stock Exchange. Keep until needed; play when landing on Stock Exchange. May be traded or sold.,stock,True,1
+Community Chest,7,Lawyer on Retainer,"Avoid Stock Fine Penalties, ""See you in Court,"" or ""Caught Insider Trading"" cards. Keep until needed; play at any time. May be traded or sold.",stock,True,1
+Community Chest,8,Energy Crisis! Utilities Skyrocket!,Dividend payouts for National Utilities are doubled for all stockholders for the next 2 payouts.,stock,False,1
+Community Chest,9,Canine Fertility Clinic Visit!,"Advance to Church Street. If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Community Chest,10,Advance to Lake Shore Drive,"If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Community Chest,11,Advance to Westheimer Road,"If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Community Chest,12,Advance to South Temple,"If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Community Chest,13,Advance to Andrew Young Intl.,"If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Community Chest,14,Advance to South Street,"If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Community Chest,15,STOCK REGULATION!,ALL players must pay the Pool fines to Dividends on all the stock they own.,stock,False,1
+Community Chest,16,Changing Lanes,"Move directly to the space that is 1 Track below this one. If you are on the Outer Track, do nothing.",other,False,1
+Community Chest,17,Movie Madness!,Dividend payouts for Motion Pictures are doubled for all stockholders for the next 2 payouts.,stock,False,1
+Community Chest,18,Elected District Attorney,Send any other player of your choice directly to jail. Keep until needed; play at any time on your turn. May be traded or sold.,jail,True,1
+Community Chest,19,Free Samples,"The next time you land on (or advance to) an unowned property, buy it for free. Keep until needed; play when you land on an unowned property. May be traded or sold.",held,True,1
+Community Chest,20,Sunk Cost Fallacy,"Draw 2 Roll 3 cards. Additionally, you may purchase up to 5 additional Roll 3 cards, at a cost of $100 per card.",other,False,1
+Community Chest,21,Entrepreneur of the Year!,Collect $100 from each player in honor of your award.,plain_money,False,1
+Community Chest,22,You're getting Married,Collect $150 from each player as a wedding gift.,plain_money,False,1
+Community Chest,23,Get Out of Jail Free!,Keep until needed. Play at any time on your turn. This card may be traded or sold.,jail,True,1
+Community Chest,24,Doctor's Fee,Pay $100 to the Bank.,plain_money,False,1
+Community Chest,25,Assessed for Street Repairs,"Pay the Bank $40 per House, $115 per Hotel, $150 per Skyscraper, $50 per Public Works building and $25 per transit building on any of your properties.",other,False,1
+Community Chest,26,Advance to this Track's Pay Corner,Collect your income from the Bank. Commission 20x your roll; Go $200; Bonus $300; Pay Day $400; Stimulus Check $500; Cruise $300; Investment triple your investment.,advance_to_square,False,1
+Community Chest,27,Bank Error in Your Favor!,Collect $600 from the Bank.,plain_money,False,1
+Community Chest,28,Go to Jail!,Go directly to Jail. Do not pass any Pay Corner. Do not collect any money.,jail,False,1
+Community Chest,29,Income Tax Refund!,"Collect $200 from the Pool. If the Pool has less than $200, collect the difference from the Bank.",plain_money,False,1
+Community Chest,30,Life Insurance Matures,Collect $150 from the Bank.,plain_money,False,1
+Community Chest,31,Pay Hospital Bills,Pay $250 to the Bank.,plain_money,False,1
+Community Chest,32,Receive Consultancy Fee,Collect $125 from the Bank.,plain_money,False,1
+Community Chest,33,You Won a Crossword Contest!,Collect $100 from the Bank.,plain_money,False,1
+Community Chest,34,No Movement Clause,"Stops an opponent from stealing a property you own. A ""Just Say 'NO'!"" card may not cancel this card. Keep until needed; play at any time. May be traded or sold.",held,True,1
+Community Chest,35,Tornado Hits!,Remove one House from each property in any 1 of your color groups. (Downgrade Skyscrapers to Hotels; Hotels to 4 houses.),other,False,1
+Community Chest,36,Quiet on the Green,Advance to Chip Shot Challenge.,advance_to_square,False,1
+Community Chest,37,The Insider's Edge,"Innermost two tracks: collect $250 from the Bank. Outermost track: pay the Pool $50. Otherwise, do nothing.",other,False,1
+Community Chest,38,Kickstart some Fun!,Your idea for a variant of a classic board game grows from a hobby to a crowdfunded success story! Collect $200 from the Bank.,plain_money,False,1
+Community Chest,39,Five Minutes Each For FIGHTING!,You and a player of your choice are immediately sent to Jail.,jail,False,1
+Community Chest,40,Share in their Good Fortune,Take 1/2 of any player's Roll 3 winnings. Keep until needed; play at any time. May be traded or sold.,held,True,1
+Community Chest,41,Fluffy Takes First!,Your pet wins the city pet show! Collect $250.,plain_money,False,1
+Community Chest,42,Internal Restructure,"Discard as many of your Employees as you like, then draw one Employee card for each discarded. Shuffle discards into the Employee deck after drawing.",employee,False,1
+Community Chest,43,Changing Lanes,"Move directly to the space that is 1 Track above this one. If you are on the Inner Track, do nothing.",other,False,1
+Community Chest,44,To the Corner Store!,"Advance to the nearest corner space. If you pass a Transit Station, do not switch tracks.",advance_to_square,False,1
+Community Chest,45,"April 15, Taxes Due!","Move directly to Income Tax (do not pass any Pay Corner, do not collect any money) and pay the fine - OR - go directly to Jail.",jail,False,1
+Community Chest,46,Discount Travel,Advance to the nearest unowned transit property and buy it at 1/2 price (or put it up for auction).,advance_to_square,False,1
+Community Chest,47,Advance to Bonus,Collect $300 from the Bank.,advance_to_square,False,1
+Community Chest,48,Roll Fudging,Add or subtract one to your movement total for this roll. Does not affect switching tracks at Transit Stations. Not playable after a Travel Voucher. Keep until needed; play any time on your turn.,held,True,1
+Community Chest,49,VEHICLE IMPOUNDED!,"Pay $50 to the Pool, move directly to ""Just Visiting"" to pick up your car. Lose 1 turn.",jail,False,1
+Community Chest,50,Tech Bubble Bursts,Pay $150 to the Pool.,plain_money,False,1
+Community Chest,51,Game Night!,Pick an opponent. Both roll. Highest-roller collects $200 from the Bank.,other,False,1
+Community Chest,52,The Rent is Too Darn High!,Only pay $50 Rent to any owned property. Keep until needed; play at any time on your turn. May be traded or sold.,held,True,1
+Community Chest,53,IPO,Your company goes public. Collect $500 from the Bank.,plain_money,False,1
+Community Chest,54,A Moving Experience,"Advance to the nearest Railroad, Cab Company, Harbor, Airport or Monorail. If unowned, you may purchase it or auction it. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Community Chest,55,I've Never Even Heard of Latvia!,"Advance to Albert Street. If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Community Chest,56,Shopping Spree!,"Advance directly to Rodeo Drive. Pay the Pool $150 for new clothes. If unowned, you may purchase it or auction it. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Community Chest,57,Deal Buster,"When another player is about to buy a property, play this card and buy it from the bank yourself. Keep until needed; play at any time. May be traded or sold.",held,True,1
+Community Chest,58,Advance to Snug Harbor,"If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Community Chest,59,"Earth, Water, Air & Fire","Any player who owns at least one Railroad, Cab Company, Harbor, Airport and Monorail collects $750 from the Bank.",other,False,1
+Community Chest,60,Always Tip Your Driver,Pay $200 to all other players who own at least one Cab Company.,plain_money,False,1
+Community Chest,61,Advance to O'Hare Airport,"If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Community Chest,62,You Inherit $100,Collect $100 from the Bank.,plain_money,False,1
+Community Chest,63,HOSTILE TAKEOVER,Steal a property card from a player of your choice. It can't be part of a majority or monopoly. Keep until needed; play any time on your turn. May be traded or sold.,held,True,1
+Community Chest,64,Raises for Everyone!,ALL players pay $50 for each Employee they have.,employee,False,1
+Community Chest,65,Opening Night Tickets!,You won tickets to the hottest show in town! Sell them to each other player for $100. (Collect $100 from each player.),plain_money,False,1
+Community Chest,66,BARGAIN BUSINESS!,"When you land on an unowned property you want, buy it for only $100. Keep until needed; play any time on your turn. May be traded or sold.",held,True,1
+Community Chest,67,Bridge Crossing,"Advance to London Bridge and cross to the other board on your next turn, regardless of your roll.",advance_to_square,False,1
+Community Chest,68,Happy Birthday!,"Collect $50 from each player, then advance to Birthday Gift.",plain_money,False,1
+Community Chest,69,REVERSE RENT!,Collect the rent due when you land on another player's property. Keep until needed; play any time on your turn. May be traded or sold.,held,True,1
+Community Chest,70,House Insurance,"Pay the Pool $10 per property with a House, Hotel or Skyscraper built on it.",other,False,1
+Community Chest,71,Advance to Nyamiha St.,"If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Community Chest,72,Advance to Ringstrasse,"If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Community Chest,73,Advance to Herengracht,"If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Community Chest,74,Advance to Al-Seef St.,"If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Community Chest,75,Advance to New York Ave.,"If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Community Chest,76,"Just Say ""NO""!","Ignore a card you drew, a card played by another player specifically targeting only you, or cancel a ""Just Say 'NO'!"" used against a card you played. Keep until needed; play any time. May be traded or sold.",held,True,2
+Community Chest,77,Rigged Auction,"Win an auction you normally would have lost, paying $1 more than the winning bid. Keep until needed; play after you lose an auction. May be traded or sold.",held,True,1
+Community Chest,78,Build a Better Mousetrap,Collect $350 from the Bank.,plain_money,False,1
+Community Chest,79,Planes Replace Trains!,Dividends for United Railways are 1/2 (rounded up to the nearest dollar) for the next two payouts from landing on Stock Exchange.,stock,False,1
+Community Chest,80,Improvement Taxes,"Pay the Pool $20 for each property you own with a building on it (including transit buildings such as Train Depots, Ports, etc).",other,False,1
+Community Chest,81,New Locomotive Engine Sells Everywhere!,Shareholders in American Motors and United Railways collect dividends. Shareholders in both collect double dividends.,stock,False,1
+Community Chest,82,Advance to the Nearest Unowned Property,"You may purchase it or put it up for auction. If all properties are owned, do nothing.",advance_to_square,False,1
+Community Chest,83,The Rich Get Richer,The player(s) with the most ready cash collects $300 from the Bank. ...Because of course they do.,plain_money,False,1
+Community Chest,84,You Owe Me One,A player of your choice pays you $150. Keep until needed. Play at any time. This card may be traded or sold.,held,True,1
+Community Chest,85,Advance to Paradeplatz,"If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Community Chest,86,Advance to Wolska St.,"If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Community Chest,87,Advance to Eje Central,"If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Community Chest,88,Advance to Götgatan,"If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Community Chest,89,Advance to Pilestredet,"If unowned, you may purchase it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Community Chest,90,New Position Opens,Advance to Draw an Employee Card.,employee,False,1
+Community Chest,91,Bulk Purchasing,Roll one die and advance that many spaces. You must purchase or auction any unowned properties you pass or land on. Do not resolve the space you land on unless unowned property.,advance_to_square,False,1
+Community Chest,92,Advance to Cruise,Collect $200 from the Bank.,advance_to_square,False,1
+Community Chest,93,Local Subway,Advance directly to any space on the same board as you.,advance_to_square,False,1
+Community Chest,94,Employees Unionize!,"All players pay $150 per employee to whoever has the Union Representative. If no player has it, all players pay the Bank instead.",employee,False,1
+Shady Business,1,Caught Insider Trading!,"Pay the Pool a fine equal to the dividends on all the stock you hold AND go directly to Jail. If you own no stock, you do not go to jail. Play immediately.",stock,False,1
+Shady Business,2,Pay Back!,"Go directly to jail for illegal business practices. While in jail, you may not collect rent; all rent due to you goes to the Pool. Play immediately.",jail,False,1
+Shady Business,3,Slick Move,Steal a property from a player of your choice. It can't be part of a majority or monopoly. Keep until needed; play any time on your turn; may be traded or sold.,held,True,1
+Shady Business,4,Credit Limit Increased!,Collect $1000 from the Bank. Play immediately.,plain_money,False,1
+Shady Business,5,Betrayal!,The player to your left steals a property of yours. They may not steal a property that is part of a majority or monopoly. Play immediately.,other,False,1
+Shady Business,6,Unfair Hiring!,Draw an Employee of your choosing from the Employee Deck. Court Fees of $500. Keep until able to be removed.,court_fees,True,1
+Shady Business,7,Pinning the Blame,Give this card to a player of your choice. Court Fees of $200. Keep until able to be removed.,court_fees,True,1
+Shady Business,8,Fine sent to the Wrong Address!,Give this card to a player of your choice. Court Fees of $250. Keep until able to be removed.,court_fees,True,1
+Shady Business,9,NDA Breach!,"Pay the Bank $400 and discard this card, OR Court Fees of $800. Keep until able to be removed.",court_fees,True,1
+Shady Business,10,Undermine!,Steal an unbuilt Public Works card from another player. Play immediately.,public_works,False,1
+Shady Business,11,Advance to Belvedere Place,"If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Shady Business,12,I'll See You in Court!,You and a player of your choice each roll 2 dice. The player with the higher roll steals a property from the other. The stolen property cannot be part of a majority or monopoly. Play immediately.,other,False,1
+Shady Business,13,Health Code Violation,"Court Fees of $20 per House, $100 per Hotel and $150 per Skyscraper. Keep until able to be removed.",court_fees,True,1
+Shady Business,14,Safety Code Violation,Court Fees of $50 per transit building and $100 per Public Works building built on any of your properties. Keep until able to be removed.,court_fees,True,1
+Shady Business,15,Workplace Code Violation,Court Fees of $100 per Employee. Keep until able to be removed.,court_fees,True,1
+Shady Business,16,Advance to JFK Airport,"If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Shady Business,17,Advance to Delta Basin,"If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Shady Business,18,Advance to the Nearest Airport,"If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner twice the normal rent due. Play immediately.",advance_to_square,False,1
+Shady Business,19,You Forgot the Tip,Charge an extra 20% rent. Keep until needed; play when collecting rent; may be traded or sold.,held,True,1
+Shady Business,20,Advance to Abbey Road,"If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Shady Business,21,Reputation Ruined!,Pay $750 for a marketing campaign to reclaim your social standing. Play immediately.,plain_money,False,1
+Shady Business,22,Strong-armed Deal,Swap a property with a player of your choice. It can't be part of a majority or monopoly. Keep until needed; play any time on your turn; may be traded or sold.,held,True,1
+Shady Business,23,Hostile Takeover!,"Purchase a property from another player, paying them twice its face value. It can't be part of a majority or monopoly. Keep until needed; play any time on your turn; traded or sold.",held,True,1
+Shady Business,24,Dirty Bomb!,"Remove any one built building from the game. If it is a Public Works building, remove the card from play. Court Fees of $500. Keep until needed; any time on your turn; tradable.",held,True,1
+Shady Business,25,Perform Renovations on All Your Property,"Pay the Bank $30 per house, $150 per hotel, $200 per skyscraper and $25 per transit building you own. Play immediately.",plain_money,False,1
+Shady Business,26,High Stakes Gambling,You and a player of your choice each roll two dice. The player with the lower roll pays the other $1000. Play immediately.,other,False,1
+Shady Business,27,Advance to Ginza,"If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Shady Business,28,Building Code Violation,"Court Fees of $5 per House, $30 per Hotel and $50 per Skyscraper. Keep until able to be removed.",court_fees,True,1
+Shady Business,29,Transit Problems,"Court Fees of $75 per Train Depot, Cab Stand, Harbor Port, Airport Terminal and Monorail Station. Keep until able to be removed.",court_fees,True,1
+Shady Business,30,Public Defender,Discard one card with Court Fees. Keep until needed; play at any time on your turn.,held,True,1
+Shady Business,31,I'll Sue Ya!,You and a player of your choice each roll 2 dice. The player with the higher roll steals $500 from the other. Play immediately.,other,False,1
+Shady Business,32,Freshly Squeezed,Advance directly to Squeeze Play. Play immediately.,advance_to_square,False,1
+Shady Business,33,Avoid Jail!,Play this card when you would otherwise be sent to Jail. Do not move your token. Your turn ends immediately. Keep until needed; any time on your turn; tradable.,jail,True,1
+Shady Business,34,Still Good,Take any used or expired Travel Voucher. Play immediately.,other,False,1
+Shady Business,35,Advance to Compost Center,"If unowned, you may buy it from the Bank, or put it up for auction. If owned, roll two dice and pay the owner 75x your roll. Play immediately.",advance_to_square,False,1
+Shady Business,36,Accounting Error,Add the current investment of any one other player to your own. The investment value of your target does not change. Play immediately.,investment,False,1
+Shady Business,37,Advance to the Nearest Harbor,"If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner twice the normal rent due. Play immediately.",advance_to_square,False,1
+Shady Business,38,"Just Say ""NO""!","Ignore a card you drew, a card played (not drawn) by another player specifically targeting you and only you, or cancel a ""Just Say 'NO'!"" used against you. Keep until needed; any time; tradable.",held,True,2
+Shady Business,39,Hit the Brakes!,Move any number of spaces less than the pips you rolled this turn. Passing a Transit Station follows total pips rolled. Resolve the space you stop at; remaining moves are voided. Keep until needed; tradable.,held,True,1
+Shady Business,40,Tax Break!,Advance to Tax Break. Play immediately.,advance_to_square,False,1
+Shady Business,41,Unsafe Construction!,Court Fees of $200. This card is given to the player with the most Public Works buildings built when drawn; a tie is chosen by the drawer. Keep until able to be removed.,court_fees,True,1
+Shady Business,42,Business Expansion,Advance to Draw an Employee Card. Play immediately.,advance_to_square,False,1
+Shady Business,43,Check Fraud!,Do not pay rent. Your debtor collects the rent owed from the Bank. Keep until needed; play any time you owe rent; may be traded or sold.,held,True,1
+Shady Business,44,Sued!,Court Fees of $300. Keep until able to be removed.,court_fees,True,1
+Shady Business,45,House Demolition!,Remove 1 house from each property in any opponent's 1 color group (skyscrapers to hotels; hotels to 4 houses). No houses: discarded. Court Fees equal to 50% of the value of the houses destroyed.,court_fees,True,1
+Shady Business,46,Advance to Strandvägen,"If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Shady Business,47,Group Trip to Rome!,"ALL players advance directly to Piazza di Trevi. If owned, all players except the owner split the rent evenly, payments rounded up to the nearest dollar. If unowned, you may purchase it or auction.",advance_to_square,False,1
+Shady Business,48,Advance to the Stock Exchange,"If you pass Cruise, collect $200. If you pass Bonus, collect $250. If you pass Pay Day, collect $300. If you pass Stimulus Check, collect $400. Play immediately.",advance_to_square,False,5
+Shady Business,49,Advance to Eight Mile Road,"If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner normal rent due. Play immediately.",advance_to_square,False,1
+Shady Business,50,Crash the Market!,A player of your choice's investment is set to $0. Keep until needed; play any time on your turn; may be traded or sold.,investment,True,1
+Shady Business,51,GET OUT OF JAIL FREE,Keep until needed. Play at any time on your turn. This card may be traded or sold.,jail,True,1
+Shady Business,52,GO TO JAIL,Go directly to Jail. Do not pass any Pay Corners. Do not collect any income. Play immediately.,jail,False,1
+Shady Business,53,Overbooked Flights!,"If you own any Airports, pay each player $150 for poor service. If you own no Airports, each player with at least one Airport must pay you $150. Play immediately.",other,False,1
+Shady Business,54,Massive Fine!,Court Fees of $500. Keep until able to be removed.,court_fees,True,1
+Shady Business,55,Bribed Official!,Discard all of your pending Court Fees cards. Keep until needed; play any time on your turn; may be traded or sold.,held,True,1
+Shady Business,56,HOT POTATO!,Court Fees of $200. Anyone holding this card who pays another player rent passes this card to the player owed rent in addition to the rent paid. Keep until able to be removed.,court_fees,True,1
+Shady Business,57,Payment Due,ALL players must immediately pay all of their pending Court Fees. Play immediately.,other,False,1
+Shady Business,58,Utility Scandal!,Court Fees of $200. Given to the player with the most utilities when drawn; a tie is chosen by the drawer. Keep until able to be removed.,court_fees,True,1
+Shady Business,59,Roulette,Every player rolls two dice. Any player whose total was within one of your total pays you $250. Play immediately.,other,False,1
+Shady Business,60,Slots,"Roll 3 dice, count evens. All odd: pay Bank $500. One even: pay Bank $100. Two even: collect $200 from Bank. All even: collect $600 from Bank. Play immediately.",other,False,1
+Shady Business,61,Framed!,Give one of your pending Court Fees cards to a player of your choice. Keep until needed; play any time on your turn; may be traded or sold.,held,True,1
+Shady Business,62,Presidential Pardon!,Discard all of your pending Court Fees. Play immediately.,other,False,1
+Shady Business,63,Steamship Success,Holders of Allied Steamships stock can immediately collect dividends. Holders who also own at least one harbor may collect triple dividends. Play immediately.,stock,False,1
+Shady Business,64,Off The Grid,Pay no rent until the start of your next turn. Keep until needed; play any time on your turn; may be traded or sold.,held,True,1
+Shady Business,65,Bribery Scandal!,Court Fees of $250. Keep until able to be removed.,court_fees,True,1
+Shady Business,66,New Mayor Elected!,All players must immediately return any unbuilt Public Works cards to the deck. Play immediately.,public_works,False,1
+Shady Business,67,Transit Scandal!,Court Fees of $200. Given to the player with the most transit properties when drawn; a tie is chosen by the drawer. Keep until able to be removed.,court_fees,True,1
+Shady Business,68,Twelve Angry Men!,All players vote simultaneously on who to give this card to; most votes gets it; ties broken by the drawer. Court Fees of $750. Keep until able to be removed.,court_fees,True,1
+Shady Business,69,Illegal Monopolies!,Pay the Pool $100 for each complete monopoly (not majority) you own. Play immediately.,plain_money,False,1
+Shady Business,70,Black Tuesday!,ALL Stock Shares owned by players are sold back to the Bank at Par Value. Shares sold may be repurchased later. Play immediately.,stock,False,1
+Shady Business,71,Black Thursday!,All investments are set to $0. Play immediately.,investment,False,1
+Shady Business,72,Black Friday!,ALL players advance directly to Holiday Sale and may purchase a property at 20% off in turn order. The player who drew this card buys first at 50% off. Play immediately.,advance_to_square,False,1
+Shady Business,73,Pyramid Foresight,Reorder all the cards in the Pyramid Scheme deck and the Risky Pyramid Scheme deck in any order you choose. Play immediately.,pyramid,False,1
+Shady Business,74,Go All In!,"Roll 2 dice. If even, collect $500 from the Bank. If odd, pay the Bank $500. Play immediately.",other,False,1
+Shady Business,75,Employee Theft!,"You may steal an Employee from another player. If you elect not to, discard with no effect. Court Fees of $150. Keep until able to be removed.",court_fees,True,1
+Shady Business,76,Counterfeit Voucher,Play this card when using a Travel Voucher. Keep the Travel Voucher instead of discarding it. Court Fees of $150 if used. Any time on your turn; tradable; keep until able to be removed.,held,True,1
+Shady Business,77,"Just Say ""YES""!","Cancel the effect of a ""Just Say 'NO'!"" card used by any other player at any time. Cannot be countered by a ""Just Say 'NO'!"" card. Keep until needed; any time; tradable.",held,True,1
+Shady Business,78,Major Demolition!,Remove a Public Works building from another player's property. Court Fees of 50% of the removed building's cost. Keep until able to be removed.,court_fees,True,1
+Shady Business,79,Advance to Rue de la Paix,"If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Shady Business,80,Advance to Bahnhofstrasse,"If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Shady Business,81,Forged Signature,Steal a property from another player. It can't be part of a majority or monopoly. Court Fees equal to the face value of the stolen property. Play immediately; keep until able to be removed.,court_fees,True,1
+Shady Business,82,Fire Code Violation!,Court Fees of $250. Keep until able to be removed.,court_fees,True,1
+Shady Business,83,Caught Price Fixing!,Court Fees of $300. Keep until able to be removed.,court_fees,True,1
+Shady Business,84,Bribe the Investigators!,"Cancel a ""Pyramid Scheme Collapses!"" card. Keep until needed; play any time on your turn; may be traded or sold.",pyramid,True,1
+Shady Business,85,Guilty by Association,"If you have more cards with pending Court Fees than any other player, this card is discarded with no effect. Otherwise, Court Fees of $150. Keep until able to be removed.",court_fees,True,1
+Shady Business,86,Get Taken to Brazil!,"Advance directly to Eixo Monumental. If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner triple the normal rent due. Play immediately.",advance_to_square,False,1
+Shady Business,87,Advance to Postal Service,"If unowned, you may purchase it or put it up for auction. If owned, roll two dice and pay the owner 50x your roll. Play immediately.",advance_to_square,False,1
+Shady Business,88,Investment Pays Dividends,Collect $200 from the Bank. Play immediately.,investment,False,1
+Shady Business,89,Stockholder Taxes,Surrender 1 Stock to the Bank OR pay the Pool $100 per share of Stock you own. Play immediately.,stock,False,1
+Shady Business,90,Steam Trains Hit The Market!,Stockholders in National Utilities and United Railways collect dividends. The owner of Water Works collects triple dividends. Play immediately.,stock,False,1
+Shady Business,91,Shady Stockbroking!,Court Fees of $100 per Stock share you own. Keep until able to be removed.,court_fees,True,1
+Shady Business,92,Illegal Investments!,Court Fees equal to double the value of your Investment. Keep until able to be removed.,court_fees,True,1
+Shady Business,93,Advance to Rue du Marché aux Fromages,"If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Shady Business,94,Advance to Oriental Parade,"If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",advance_to_square,False,1
+Shady Business,95,Split The Bill!,A player of your choice must pay half of the rent you owe. Keep until needed; play any time on your turn; may be traded or sold.,held,True,1

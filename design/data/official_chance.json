@@ -1,0 +1,821 @@
+[
+ {
+  "n": 1,
+  "title": "Advance to the Pay Corner",
+  "text": "Collect your income for landing there from the Bank. Commission 20x your roll; Bonus $300; Stimulus Check $500; Go $200; Pay Day $400; Cruise $300; Investment: triple your Investment.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 2,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 2,
+  "title": "Advance to the Nearest Railroad",
+  "text": "If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner twice the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 2,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 3,
+  "title": "Advance to the Nearest Utility",
+  "text": "If unowned, you may buy it from the Bank or put it up for auction. If owned, roll two dice and pay the owner 80x your roll.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 4,
+  "title": "Ride the Subway",
+  "text": "Move directly to the Subway space. On your next turn, move to any space on the board.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 5,
+  "title": "Social Media Fail!",
+  "text": "Someone posting to your company's official online presence made you look bad. Pay each other player $100 to restore good PR.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 6,
+  "title": "Capital Gains Tax",
+  "text": "Pay 50% the value of your stock dividends to the Pool.",
+  "kind": "stock",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 7,
+  "title": "We've Got Diversity!",
+  "text": "Collect $20 from the Bank for each different color group you own at least one property in (including transit properties and cell blocks).",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 8,
+  "title": "New Fitness Craze",
+  "text": "The latest trend in exercise is here. Pay each player $100 for lessons and equipment.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 9,
+  "title": "Advance to Tax Refund",
+  "text": "Collect 50% of the Pool, if any. Give each player $100 for their help in doing your taxes.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 10,
+  "title": "Advance to Broad Street",
+  "text": "If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 11,
+  "title": "Stock Market CRASH!",
+  "text": "All Stockholders turn in 1/2 (rounded up) of all of their stocks for each company to the bank. (They may be repurchased later.)",
+  "kind": "stock",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 12,
+  "title": "Caught Insider Trading!",
+  "text": "Pay the Pool a fine equal to the dividends on all the stock you hold AND Go directly to Jail. If you do not own any stock, you do not go to jail.",
+  "kind": "jail",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 13,
+  "title": "Short the Market!",
+  "text": "Play this card when your Investment value decreases. Increase your Investment by that amount instead. Keep until needed. Play at any time on your turn. May be traded or sold.",
+  "kind": "investment",
+  "held": true,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 14,
+  "title": "Excellent Accounting",
+  "text": "Advance to Tax Refund. Collect ALL of the Pool. Keep until needed. Play at any time on your turn. This card may be traded or sold.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 15,
+  "title": "Forward Thinker",
+  "text": "Advance forward 3 spaces. If you pass a Transit Station, do not switch tracks.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 16,
+  "title": "Advance to Boylston Street",
+  "text": "If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 17,
+  "title": "Advance to Lombard Street",
+  "text": "If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 18,
+  "title": "Advance to Squeeze Play",
+  "text": "If you pass a Pay Corner, collect your income from the Bank.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 19,
+  "title": "Changing Lanes",
+  "text": "Move directly to the space that is 1 Track above this one. If you are on the Inner Track, do nothing.",
+  "kind": "other",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 20,
+  "title": "Advance to High Street",
+  "text": "If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 21,
+  "title": "Advance to Randolph Street",
+  "text": "If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 22,
+  "title": "Foreign Cars Flood the Market!",
+  "text": "Dividends for American Motors are 1/2 (rounded up to the nearest dollar) for all stockholders for the next 2 payouts.",
+  "kind": "stock",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 23,
+  "title": "Travel is all the Rage!",
+  "text": "Stockholders in United Railways, Acme Motors, and Allied Steamships can immediately collect dividends.",
+  "kind": "stock",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 24,
+  "title": "Entertainment Rocks!",
+  "text": "Stockholders in Motion Pictures and General Radio can immediately collect dividends.",
+  "kind": "stock",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 25,
+  "title": "Property Taxes",
+  "text": "Pay $10 to the Pool for each unmortgaged property you own.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 26,
+  "title": "HEY! TAXI!!! *whistle*",
+  "text": "Advance to Black & White Cab Co. If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 27,
+  "title": "Get Rollin'",
+  "text": "Advance to Roll 3! Roll the dice.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 28,
+  "title": "Advance to Via Sacra",
+  "text": "If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 29,
+  "title": "Shouldn't the Train be here already?",
+  "text": "If you own any railroads or United Railways stock, pay each other player $100 as a refund for poor service.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 30,
+  "title": "Just Say \"NO\"!",
+  "text": "Ignore a card you drew, a card played (not drawn) by another player specifically targeting you and only you, or cancel a Just Say NO used against a card you played. Keep until needed. Play at any time. May be traded or sold.",
+  "kind": "held",
+  "held": true,
+  "copies": 2,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 31,
+  "title": "Advance to Katy Freeway",
+  "text": "If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 32,
+  "title": "Advance to West Temple",
+  "text": "If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 33,
+  "title": "Advance to the Stock Exchange",
+  "text": "If you pass a Pay Corner, collect your income from the Bank.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 6,
+  "sheet": "ChanceCards1.png, ChanceCards3.png"
+ },
+ {
+  "n": 34,
+  "title": "Electric Car Shocking Success!",
+  "text": "Stockholders in Acme Motors and National Utilities can immediately collect dividends. Owner of Electric Company collects TRIPLE dividends!",
+  "kind": "stock",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 35,
+  "title": "Loan Matures!",
+  "text": "Collect $300 from the Bank.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 36,
+  "title": "Holiday Bonus!",
+  "text": "Collect $300 from the Bank.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 37,
+  "title": "Hurricane makes landfall!",
+  "text": "Remove 1 House from each property in any player's 1 color group. (Downgrade Skyscrapers to Hotels; Hotels to 4 houses.)",
+  "kind": "other",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 38,
+  "title": "Always Bank on Family",
+  "text": "Your cousin becomes the President of the Bank. The Bank will add $100 to your final bid in the next auction. Keep until needed. Play during the next auction. May be traded or sold.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 39,
+  "title": "Advance to Dekalb Ave.",
+  "text": "If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 40,
+  "title": "Same Day Delivery",
+  "text": "You may purchase any unowned property from the Bank. If you do, pay a $100 convenience fee to the Bank and advance directly to that space. If you choose not to purchase, do nothing.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 41,
+  "title": "Occupy Wall Street",
+  "text": "Advance to Wall Street. If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 42,
+  "title": "You are elected as the Chairperson",
+  "text": "Pay each player $100.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 43,
+  "title": "Advance to Bourbon Street",
+  "text": "If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 44,
+  "title": "Advance to Saint Charles Place",
+  "text": "If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 45,
+  "title": "Advance to Ponte Vedra Boulevard",
+  "text": "If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 46,
+  "title": "Taxi Wars are not Fare!",
+  "text": "Take any 1 Cab Company from any player. If none are owned by other players and at least one is unowned, purchase your choice from the Bank and advance to that space.",
+  "kind": "other",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 47,
+  "title": "Get Taken for a Ride",
+  "text": "Go directly to the nearest Cab Company. If owned, pay double rent. If unowned, do nothing (you cannot purchase or auction it).",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 48,
+  "title": "Win the Marathon!",
+  "text": "Take a victory lap around the board (on your current Track) and collect the Pay Corner income from the Bank.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 49,
+  "title": "See You In Court!",
+  "text": "Sue any player for unfair business practices. Take $250 from any player of your choice. Keep until needed. Play at any time on your turn.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 50,
+  "title": "Advance to Boardwalk",
+  "text": "If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 51,
+  "title": "Ride on the Reading",
+  "text": "Advance to Reading Railroad. If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 52,
+  "title": "Get Out of Jail Free!",
+  "text": "Keep until needed. Play at any time on your turn. This card may be traded or sold.",
+  "kind": "jail",
+  "held": true,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 53,
+  "title": "Go Back Three (3) Spaces",
+  "text": "If you pass a Transit Station, do not switch tracks.",
+  "kind": "other",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 54,
+  "title": "Go To Jail!",
+  "text": "Go directly to Jail. Do not pass any Pay Corner. Do not collect any money.",
+  "kind": "jail",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 55,
+  "title": "MARDI GRAS!",
+  "text": "ALL players must move directly to Canal Street. If owned, all players pay rent with a 50% discount (rounded up). If unowned, you may purchase it or put it up for auction.",
+  "kind": "other",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 56,
+  "title": "Fatal Heart Attack!",
+  "text": "Play this card when you would normally lose money. Instead of losing money, fake your own death and move directly to Free Parking. May be used while in Jail. Keep until needed. Play at any time. Tradable.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 57,
+  "title": "Garbage Day",
+  "text": "Advance to Trash Collector. If unowned, you may purchase it, or put it up for auction. If owned, roll 2 dice and pay the owner 75x the amount rolled.",
+  "kind": "public_works",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 58,
+  "title": "Buyer's Market!",
+  "text": "Move to any unowned Outer Track property on the same board you are on. Buy it from the Bank for 1/2 Price. Keep until needed. Play at any time on your turn.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 59,
+  "title": "Foreclosed Property Sale!",
+  "text": "Foreclose on any opponent's mortgaged property. Pay the mortgage value to the Bank to claim it. It may not be part of a monopoly or majority. Keep until needed. Play at any time on your turn.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 60,
+  "title": "Make General Repairs to all your properties.",
+  "text": "$25 per House and transit building. $100 per Hotel and Skyscraper. $50 per Public Works building.",
+  "kind": "public_works",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 61,
+  "title": "Go Touch Grass",
+  "text": "Advance to Grass Street. If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 62,
+  "title": "School Fees",
+  "text": "Pay the Pool $150.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 63,
+  "title": "Zero Dollars Down!",
+  "text": "Build 1 FREE House on all properties you own in a majority or monopoly of your choice (upgrade 4 Houses to Hotels, Hotels to Skyscrapers if needed). Keep until needed. Play at any time. Tradable.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 64,
+  "title": "Hiring Fair",
+  "text": "Draw an Employee Card.",
+  "kind": "employee",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 65,
+  "title": "Layoffs",
+  "text": "Return an Employee Card to the deck. If you have no Employee Cards, do nothing.",
+  "kind": "employee",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 66,
+  "title": "Advance to Illinois Ave.",
+  "text": "If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 67,
+  "title": "FIFTEEN DOLLARS!",
+  "text": "Collect $15 from the Bank. Add $15 to your Pyramid Scheme. Add $15 to your Investment.",
+  "kind": "pyramid",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards1.png"
+ },
+ {
+  "n": 68,
+  "title": "Advance to Gran Vía",
+  "text": "If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards2.png"
+ },
+ {
+  "n": 69,
+  "title": "Advance to Majura Road",
+  "text": "If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards2.png"
+ },
+ {
+  "n": 70,
+  "title": "Advance to Rue Lafayette",
+  "text": "If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards2.png"
+ },
+ {
+  "n": 71,
+  "title": "Ride on the Central",
+  "text": "Advance to Central Railroad. If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards2.png"
+ },
+ {
+  "n": 72,
+  "title": "Deflect Rent!",
+  "text": "Force someone else to pay the rent you owe another player. You cannot target the player who you owe rent. Keep until needed. Play at any time on your turn. May be traded or sold.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "ChanceCards2.png"
+ },
+ {
+  "n": 73,
+  "title": "New Investor!",
+  "text": "Collect $400 from the Bank.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards2.png"
+ },
+ {
+  "n": 74,
+  "title": "Investor Pulls Out",
+  "text": "Pay $250 to the Bank.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards2.png"
+ },
+ {
+  "n": 75,
+  "title": "Tunnel Vision",
+  "text": "Advance to Holland Tunnel. Cross to the other side.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards2.png"
+ },
+ {
+  "n": 76,
+  "title": "Purchase Opportunity!",
+  "text": "Advance to the nearest unowned property and buy it from the Bank, or put it up for auction. If you cannot reach any unowned properties, this card is discarded without effect.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards2.png"
+ },
+ {
+  "n": 77,
+  "title": "Take a Risk",
+  "text": "Draw a Pyramid Scheme card.",
+  "kind": "pyramid",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards2.png"
+ },
+ {
+  "n": 78,
+  "title": "Advance to Lago Sul",
+  "text": "If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards3.png"
+ },
+ {
+  "n": 79,
+  "title": "Advance to Kalku Street",
+  "text": "If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards3.png"
+ },
+ {
+  "n": 80,
+  "title": "Advance to Rua Garrett",
+  "text": "If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards3.png"
+ },
+ {
+  "n": 81,
+  "title": "Advance to Avenue Princesse Grace",
+  "text": "If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards3.png"
+ },
+ {
+  "n": 82,
+  "title": "Loaded Die",
+  "text": "Play this card before you roll the dice. Select one die and do not roll it. After rolling the remaining dice, select the value for your loaded die. Keep until needed. Play at any time on your turn. Tradable.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "ChanceCards3.png"
+ },
+ {
+  "n": 83,
+  "title": "Advance to the Nearest Monorail",
+  "text": "If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner twice the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 2,
+  "sheet": "ChanceCards3.png"
+ },
+ {
+  "n": 84,
+  "title": "A Property? I'll Steal It! No One Will Ever Know!",
+  "text": "Steal a property from any other player. It may not be part of a majority or monopoly. Keep until needed. Play at any time. This card may be traded or sold.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "ChanceCards3.png"
+ },
+ {
+  "n": 85,
+  "title": "Cunning Disguise",
+  "text": "Steal the rent due to another player, collecting it for yourself. You may not play this card if you are the player who owes rent. Keep until needed. Play at any time. Tradable.",
+  "kind": "held",
+  "held": true,
+  "copies": 1,
+  "sheet": "ChanceCards3.png"
+ },
+ {
+  "n": 86,
+  "title": "Advance to Vermont Avenue",
+  "text": "If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards3.png"
+ },
+ {
+  "n": 87,
+  "title": "Advance to Marvin Gardens",
+  "text": "If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards3.png"
+ },
+ {
+  "n": 88,
+  "title": "Ride on the Yellow Monorail",
+  "text": "Advance to Yellow Monorail. If unowned, you may buy it from the Bank, or put it up for auction. If owned, pay the owner the normal rent due.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards3.png"
+ },
+ {
+  "n": 89,
+  "title": "Utility Problems",
+  "text": "If you own any Utilities, pay every other player $100. If you own no Utilities, every other player who owns at least one Utility pays you $100.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards3.png"
+ },
+ {
+  "n": 90,
+  "title": "Mega-Jackpot!",
+  "text": "The Bank adds $10,000 to the Lotto Jackpot.",
+  "kind": "plain_money",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards3.png"
+ },
+ {
+  "n": 91,
+  "title": "09:30 A.M.",
+  "text": "Advance to Opening Bell.",
+  "kind": "advance_to_square",
+  "held": false,
+  "copies": 1,
+  "sheet": "ChanceCards3.png"
+ }
+]
