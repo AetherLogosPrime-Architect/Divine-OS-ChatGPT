@@ -165,7 +165,9 @@ def verify_backup(backup: Path, *, occupant: str) -> tuple[bool, str]:
     return True, f"BACKUP VERIFIED ({count} events)"
 
 
-def restore_backup(backup: Path, destination_home: Path, *, occupant: str) -> Path:
+def restore_backup(
+    backup: Path, destination_home: Path, *, occupant: str, witness: Path | None = None
+) -> Path:
     """Restore only into a home that does not already contain state."""
     ok, message = verify_backup(backup, occupant=occupant)
     if not ok:
@@ -175,6 +177,11 @@ def restore_backup(backup: Path, destination_home: Path, *, occupant: str) -> Pa
     if restored.exists():
         raise FileExistsError(f"restore destination already has state: {restored}")
     home.mkdir(parents=True, exist_ok=True)
+    if any(home.iterdir()):
+        raise FileExistsError(f"restore requires an empty destination: {home}")
+    if witness is not None:
+        witness = validate_location(witness, home)
+    restored.touch(exist_ok=False)
     try:
         _copy_database(backup, restored)
         verified, state_message, _ = _verify_state(restored, occupant)
@@ -184,6 +191,10 @@ def restore_backup(backup: Path, destination_home: Path, *, occupant: str) -> Pa
             verified, state_message, _ = _verify_state_on(conn, occupant)
             if not verified:
                 raise RuntimeError(f"restored state changed: {state_message}")
+            if witness is not None:
+                ok, reason = verify_witness_on(conn, witness, occupant)
+                if not ok:
+                    raise RuntimeError(reason)
             append_event(
                 conn,
                 "backup.restored",

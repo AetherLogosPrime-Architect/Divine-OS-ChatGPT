@@ -128,7 +128,10 @@ def _run(argv: list[str] | None = None) -> int:
         print(message)
         return 0 if ok else 1
     if args.command == "backup" and args.backup_command == "restore":
-        restored = restore_backup(args.path, args.to_home, occupant=runtime.provenance.occupant)
+        restored = restore_backup(
+            args.path, args.to_home, occupant=runtime.provenance.occupant,
+            witness=runtime.provenance.witness,
+        )
         print(f"Backup restored and verified: {restored}")
         return 0
     if args.command == "repair" and args.repair_command == "rebuild-projections":

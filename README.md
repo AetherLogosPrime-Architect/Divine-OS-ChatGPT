@@ -96,3 +96,19 @@ Experimental's _ledger_base.py supports sharing a ledger through a
 mechanism. Never point this installation at another occupant's data.
 This check cannot detect a missing home if the entire folder disappeared.
 It also cannot identify personal information inside imported text or transcripts.
+
+## Recovery after a workspace change
+
+Recover the matching repository revision as well as the database snapshot
+and its adjacent .manifest.json. Keep the most recent trusted witness receipt
+separate. Set DIVINEOS_HOME to an empty absolute destination and DIVINEOS_WITNESS
+to the absolute receipt path outside it. Run
+`divineos backup restore SNAPSHOT --to-home "$DIVINEOS_HOME"`, then
+`divineos briefing`. Confirm the receipt sequence, identity, expected goals,
+memories and handoff. If the receipt rejects the snapshot, find the correct
+history. Never initialize over a recovery problem.
+
+Without a receipt an internally consistent but outdated backup can pass.
+A receipt only covers events through its recorded sequence. The standing
+instructions in SEREIN.md travel with the repository separately. Backups
+contain readable records. Keep personal data private and out of Git.

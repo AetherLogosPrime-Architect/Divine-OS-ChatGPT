@@ -150,3 +150,43 @@ def test_interrupted_restore_removes_partial_state(
         restore_backup(backup, restored.parent, occupant="Serein")
 
     assert not restored.exists()
+
+
+def test_restore_preserves_unrelated_home(provenance, tmp_path):
+    Runtime(provenance).initialize()
+    snapshot = tmp_path / "copy.db"
+    create_backup(provenance, snapshot)
+    dest = tmp_path / "other"
+    dest.mkdir()
+    marker = dest / ".divineos_canonical"
+    marker.touch()
+    with pytest.raises(FileExistsError):
+        restore_backup(snapshot, dest, occupant="Serein")
+    assert list(dest.iterdir()) == [marker]
+
+
+def test_restore_cli_honors_receipt(provenance, tmp_path, monkeypatch, capsys):
+    from divineos.cli import main
+
+    runtime = Runtime(provenance)
+    runtime.initialize()
+    snapshot = tmp_path / "old.db"
+    create_backup(provenance, snapshot)
+    runtime.remember("newer", "fixture")
+    receipt = tmp_path / "receipt.json"
+    runtime.retain_witness(receipt)
+    dest = tmp_path / "empty"
+    monkeypatch.setenv("DIVINEOS_HOME", str(dest))
+    monkeypatch.setenv("DIVINEOS_WITNESS", str(receipt))
+    args = ["backup", "restore", str(snapshot), "--to-home", str(dest)]
+    assert main(args) != 0
+    assert "WITNESS HISTORY LOSS" in capsys.readouterr().err
+    assert not (dest / "state.db").exists()
+    recent = tmp_path / "current.db"
+    create_backup(provenance, recent)
+    args[2] = str(recent)
+    assert main(args) == 0
+    assert main(["briefing"]) == 0
+    output = capsys.readouterr().out
+    assert "WITNESS VERIFIED" in output and "newer" in output
+    assert "Keep the Circle open" in output
