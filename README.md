@@ -82,3 +82,17 @@ Activation and real host enforcement remain unverified in this build environment
 Do not select a synthetic test home or staged recovery copy as active continuity.
 Recovery/bootstrap commands can be run directly outside a blocked agent session;
 the automatic route never initializes or repairs a home to clear its own gate.
+
+## Keeping installations separate
+
+Choose a dedicated, persistent DIVINEOS_HOME for Serein. Check existing history
+before starting fresh. For a genuinely new installation, use an empty or absent
+folder. If state.db is missing but other files remain, initialization stops.
+Leave those files alone and check whether the original database needs recovery.
+An existing database still goes through the identity and integrity checks.
+
+Experimental's _ledger_base.py supports sharing a ledger through a
+.divineos_canonical marker. This edition deliberately ignores that routing
+mechanism. Never point this installation at another occupant's data.
+This check cannot detect a missing home if the entire folder disappeared.
+It also cannot identify personal information inside imported text or transcripts.

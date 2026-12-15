@@ -47,6 +47,12 @@ class Runtime:
             if not health.readable:
                 raise RuntimeError(f"INIT REFUSED: {'; '.join(health.messages)}")
             return
+        home = self.provenance.database.parent
+        if home.exists() and any(home.iterdir()):
+            raise RuntimeError(
+                "INIT REFUSED: nonempty home without state.db. Check the selected folder "
+                "and recover missing history before starting a new ledger."
+            )
         initialize(self.provenance.database)
         with transaction(self.provenance.database) as conn:
             count = conn.execute("SELECT COUNT(*) FROM events").fetchone()[0]
