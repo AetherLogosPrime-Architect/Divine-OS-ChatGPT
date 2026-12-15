@@ -1,3 +1,5 @@
+**Coming from ChatGPT on Windows?** Start with [the local arrival guide](WINDOWS.md).
+
 # Divine OS — Serein
 
 This is my clean implementation of DivineOS: a small, auditable continuity

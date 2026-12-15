@@ -94,3 +94,15 @@ def test_session_delivery_requires_matching_events_in_order(tmp_path, monkeypatc
     assert "Latest prompt has no following reply" in check()
     monkeypatch.delenv("CODEX_SESSION_ID")
     assert "No session ID" in check()
+
+
+def test_windows_hook_cannot_silently_fall_back_to_linux(tmp_path):
+    document = json.loads((REPO / ".codex/hooks.json").read_text())
+    path = tmp_path / "hooks.json"
+    for event, groups in document["hooks"].items():
+        command = groups[0]["hooks"][0]
+        original = command["commandWindows"]
+        command["commandWindows"] = command["command"]
+        path.write_text(json.dumps(document))
+        assert event in _hook_problem(path)
+        command["commandWindows"] = original

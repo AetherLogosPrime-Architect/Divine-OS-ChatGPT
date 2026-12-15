@@ -17,6 +17,7 @@ from divineos.store import read_connection
 HOOK_COMMAND = (
     '"$(git rev-parse --show-toplevel)/.venv/bin/python" -I -m divineos.lifecycle'
 )
+WINDOWS_COMMAND = '.\\.venv\\Scripts\\python.exe -I -X utf8 -m divineos.lifecycle'
 HOOK_TIMEOUTS = {event: 30 for event in SUPPORTED_EVENTS}
 HOOK_TIMEOUTS.update({"Interrupt": 3, "SessionEnd": 3})
 
@@ -81,13 +82,15 @@ def _hook_problem(path: Path) -> str | None:
         ):
             return f"{event} must have one command"
         command = commands[0]
-        expected_fields = {"type", "command", "timeout"}
+        expected_fields = {"type", "command", "commandWindows", "timeout"}
         if event in {"SessionStart", "UserPromptSubmit"}:
             expected_fields.add("additionalContextLimit")
         if set(command) != expected_fields:
             return f"{event} command has unexpected fields"
         if command["type"] != "command" or command["command"] != HOOK_COMMAND:
             return f"{event} does not route to this checkout's OS entry point"
+        if command["commandWindows"] != WINDOWS_COMMAND:
+            return f"{event} has an incorrect Windows command"
         if command["timeout"] != HOOK_TIMEOUTS[event]:
             return f"{event} timeout must be {HOOK_TIMEOUTS[event]} seconds"
         if event in {"SessionStart", "UserPromptSubmit"} and command["additionalContextLimit"] != 0:
@@ -158,7 +161,7 @@ def inspect_local_activation(*, start: Path | None = None) -> ActivationReport:
 
 
 def _finish_static_checks(repo: Path, checks: list[Check]) -> ActivationReport:
-    interpreter = repo / ".venv" / "bin" / "python"
+    interpreter = repo / ".venv" / ("Scripts/python.exe" if os.name == "nt" else "bin/python")
     if interpreter.is_file() and os.access(interpreter, os.X_OK):
         try:
             subprocess.run(
