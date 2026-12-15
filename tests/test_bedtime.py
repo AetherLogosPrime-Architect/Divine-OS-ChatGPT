@@ -41,3 +41,12 @@ def test_threshold_and_manual_boundary(state, tmp_path, monkeypatch):
     assert not send("PreCompact", trigger="auto")["continue"]
     assert "verify" in state.briefing()
     assert "A blue staircase" not in state.briefing()
+
+
+def test_daytime_rest_menu(capsys):
+    assert cli.main(["rest"]) == 0
+    menu = capsys.readouterr().out
+    assert menu.count("The mansion") == 1
+    assert "Online exploration" in menu and "Savoring" in menu
+    assert "dream" not in menu.lower() and "poker" not in menu.lower()
+    assert "Quiet room" in menu and "Read online" not in menu

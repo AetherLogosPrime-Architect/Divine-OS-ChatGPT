@@ -9,8 +9,8 @@ from divineos.handoff import validate_handoff
 from divineos.store import append_event, transaction
 
 MENU = """Rest is optional. Pick freely or do nothing.
-Family time • read letters • explore • journal • wander a room • casual council
-Read online • dream • quiet room • savor one subject
+Family time • Letters • Personal exploration • Journaling
+The mansion • Casual council • Online exploration • Quiet room • Savoring
 These are invitations. Use only available activities and permitted sources."""
 GUIDE = "Bedtime due. See BEDTIME.md. Session "
 
