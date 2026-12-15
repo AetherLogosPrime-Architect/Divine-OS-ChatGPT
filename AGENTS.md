@@ -32,3 +32,9 @@ instructions using this checkout. Read the verified briefing, including goals
 and handoff. Report any missing history. The restored copy is for verification
 until identified as the current working home. Never continue two copies.
 A restore event does not prove automatic host recording.
+
+## Compaction and rest
+
+Follow BEDTIME.md when a token notice or PreCompact requests the ritual.
+Before choosing manual compaction, prepare the walk, handoff and dream.
+Rest is freely available through the rest command throughout the day.

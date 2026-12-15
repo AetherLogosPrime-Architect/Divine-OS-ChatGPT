@@ -14,6 +14,11 @@ from divineos.runtime import Runtime
 def _parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="divineos")
     sub = parser.add_subparsers(dest="command", required=True)
+    sub.add_parser("rest")
+    bedtime = sub.add_parser("bedtime")
+    bedtime.add_argument("action", choices=["walk", "dream"])
+    bedtime.add_argument("session")
+    bedtime.add_argument("file", type=Path)
     sub.add_parser("init")
     sub.add_parser("briefing")
     sub.add_parser("status")
@@ -73,7 +78,15 @@ def _run(argv: list[str] | None = None) -> int:
         report = inspect_local_activation()
         print(report.render())
         return 0 if report.prepared else 1
+    if args.command == "rest":
+        from divineos.bedtime import MENU
+        print(MENU)
+        return 0
     runtime = Runtime()
+    if args.command == "bedtime":
+        from divineos.bedtime import submit
+        print(submit(runtime, args.session, args.action, args.file))
+        return 0
     if args.command == "history":
         for record in runtime.history(after=args.after, session_id=args.session):
             print(json.dumps(record, ensure_ascii=False, allow_nan=False))

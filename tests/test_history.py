@@ -77,8 +77,10 @@ def test_identical_arrivals_and_retries_remain_distinct(state):
 )
 def test_each_added_boundary_is_routed_and_recorded(state, event, fields):
     payload = request(event, **fields)
-    assert invoke(event, request=payload).get("continue", True) is True
-    assert state.history()[-1]["payload"]["request"] == payload
+    result = invoke(event, request=payload)
+    assert result.get("continue", True) is (event != "PreCompact")
+    records = state.history(session_id=payload["session_id"])
+    assert records[-1]["payload"]["request"] == payload
 
 
 def test_recording_failure_refuses_continuation_before_delivery(state, monkeypatch):

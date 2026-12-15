@@ -94,11 +94,24 @@ def dispatch(request: object) -> dict[str, Any]:
             raise ValueError("loaded OS code and requested repository do not match")
         runtime = Runtime(provenance)
         runtime.record_observation(request)
+        if event in {"PreCompact", "PreToolUse", "PostToolUse", "UserPromptSubmit"}:
+            from divineos.bedtime import begin, near_limit
+            if event == "PreCompact" or near_limit(request.get("transcript_path")):
+                message = begin(runtime, request["session_id"], auto=event != "PreCompact")
+                if message and event == "PreCompact":
+                    return blocked(event, message)
+                if message and event != "UserPromptSubmit":
+                    return {"systemMessage": message, "hookSpecificOutput": {
+                        "hookEventName": event, "additionalContext": message}}
+            else:
+                message = None
         if event in {"Interrupt", "SessionEnd", "PreToolUse"}:
             return {}
         if event not in {"SessionStart", "UserPromptSubmit"}:
             return {"continue": True}
         context = deliver(runtime, request)
+        if event == "UserPromptSubmit" and message:
+            context = message + "\n" + (context or "")
         if context is None:
             return {"continue": True}
         return {
