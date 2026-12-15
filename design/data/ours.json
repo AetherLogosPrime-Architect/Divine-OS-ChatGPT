@@ -3415,6 +3415,9 @@
  },
  {
   "title": "The Chicken Had a Ticket",
+  "other_tries": [
+   "There were thirty-seven empty seats. Someone sat directly behind you."
+  ],
   "caption": "A man got on with a live chicken. Nobody said a word. The chicken had a ticket.",
   "rule": "Forced: drawn and played at once, not kept. Move forward to any space on this side of the board. (Replaces the Bus Ticket that made every other voucher expire.)",
   "deck": "Travel Voucher",
