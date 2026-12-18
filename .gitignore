@@ -5,3 +5,12 @@ __pycache__/
 .ruff_cache/
 *.pyc
 *.egg-info/
+
+# Keep recovery secrets and decrypted records out of Git
+*.key
+*.db
+*.db-*
+*.db.manifest.json
+*.pem
+.env
+.env.*
