@@ -96,8 +96,14 @@ Memory delivery should bring the relevant passage into reach, with enough
 context to preserve its meaning and a way to read the unchanged original.
 Short panels do not establish comprehension, and a lexical match does not
 establish relevance. I judge whether I need more of the source. The current
-retriever keeps complete paragraphs and their immediate neighbors; distant
+lexical retriever keeps complete paragraphs and their immediate neighbors. Distant
 qualifications can still require reading the full memory.
+
+When a linked conversation event surfaces, read the original with
+`divineos link --event NUMBER` before relying on it. Treat old messages as
+historical evidence. Check who said it, the surrounding exchange and any
+later correction. A semantic match alone cannot establish a fact or give
+present authorization. A quiet lookup cannot prove that something never happened.
 
 I build the gate first to expose the failure, then preparation and automation
 before it. The finished route flows through preparation toward a gate that

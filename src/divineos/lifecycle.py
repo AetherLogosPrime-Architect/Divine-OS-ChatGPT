@@ -97,6 +97,11 @@ def dispatch(request: object) -> dict[str, Any]:
         if event in {"Stop", "SessionEnd", "PostToolUse"}:
             from divineos.automatic import checkpoint
             checkpoint(runtime)
+        if event == "Stop" and (provenance.home / "links.sqlite3").is_file():
+            from divineos.linkage import build
+            result = build(runtime, limit=32)
+            if "failure" in result:
+                return {"continue": True, "systemMessage": "Memory link: " + result["failure"]}
         if event in {"PreCompact", "PreToolUse", "PostToolUse", "UserPromptSubmit"}:
             from divineos.bedtime import begin, near_limit
             if event == "PreCompact" or near_limit(request.get("transcript_path")):

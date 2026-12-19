@@ -157,3 +157,29 @@ Serein-Recovery-326.key from the original archive.
 This produces an isolated verification copy. Check newer receipts before any
 activation. Never replace a newer home with this snapshot. Keep the decrypted
 directory outside Git. The automatic policy covers local snapshots only.
+
+## Local memory linkage
+
+Install the linkage extra alongside the usual project extras with
+`uv sync --extra dev --extra linkage`. The worker expects the local Hugging Face
+snapshot of sentence-transformers/all-MiniLM-L6-v2 under
+`~/.cache/huggingface/hub/models--sentence-transformers--all-MiniLM-L6-v2/snapshots`
+with tokenizer.json and model.safetensors. Hooks never download it.
+
+For the selected, verified home, run `divineos link` until missing reaches zero.
+Repeat this after restoring into an empty home. Keep links.sqlite3 private.
+It is a disposable index of vectors keyed by model revision and passage digest.
+The ledger supplies every candidate on each lookup. Active memories and recorded
+user prompts and final replies of at least 20 characters participate. Tool logs
+and raw transcript chunks stay outside the index. Long records use overlapping
+800-character windows, with at most 256 model tokens encoded per window.
+
+After initial setup Stop fills up to 32 missing passages per reply. The prompt
+worker has four seconds to load the local model and score cached passages.
+A previous hit can reorder candidates above the 0.47 cosine floor for one turn.
+One additional semantic result fits alongside direct recall. Orientation resets
+the shown list to the five briefing memories. Conversation hits carry an event
+pointer. Use `divineos link --event NUMBER` to read only that verified message.
+Check neighboring turns for qualifications. A timeout, unavailable model, worker
+error or backlog over ten passages produces a warning. Direct recall remains
+available. Without the index file only direct recall runs.

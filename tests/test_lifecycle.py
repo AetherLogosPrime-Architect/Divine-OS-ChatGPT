@@ -215,3 +215,40 @@ def test_auto_snapshot_on_real_command_route(state, tmp_path):
                    last_assistant_message="test reply")
     assert invoke("Stop", request=request)["continue"]
     assert len(list(root.glob("*/witness.json"))) == 1
+
+def test_semantic_hook_and_compaction(state):
+    from divineos.linkage import build, read_event
+    original = "The veterinarian treated the injured puppy at the animal hospital."
+    state.record_observation(dict(hook_event_name="UserPromptSubmit", session_id="older",
+                                  cwd=str(REPO), prompt=original))
+    seq = state.health().event_count
+    result = build(state)
+    if result.get("failure", "").startswith("UNAVAILABLE"):
+        pytest.skip("requires local MiniLM and linkage extras")
+    assert result["missing"] == 0
+    assert read_event(state, seq)["text"] == original
+    request = dict(hook_event_name="UserPromptSubmit", session_id="synthetic-test-session",
+                   cwd=str(REPO), prompt="Who helped the wounded dog at the pet clinic?")
+    def ask():
+        return invoke("UserPromptSubmit", request=request).get(
+            "hookSpecificOutput", {}).get("additionalContext", "")
+    invoke()
+    assert f"link --event {seq}" in ask()
+    assert not ask()
+    invoke(source="compact")
+    assert f"link --event {seq}" in ask()
+    assert invoke("Stop", request=dict(hook_event_name="Stop",session_id=request["session_id"],
+                  cwd=str(REPO),last_assistant_message="A test reply about seaside fishing.")) == {
+                      "continue": True}
+    assert build(state)["added"] == 0
+
+
+def test_link_failure_preserves_direct_delivery(state, monkeypatch):
+    from divineos import linkage, delivery
+    invoke()
+    (state.provenance.home/"links.sqlite3").touch()
+    monkeypatch.setattr(linkage, "worker", lambda *a, **kw: {"failure":"TIMEOUT"})
+    result = delivery.deliver(state, dict(hook_event_name="UserPromptSubmit",
+                              session_id="synthetic-test-session",prompt="memory orchard"))
+    assert "TIMEOUT" in result
+    assert "memory 1 orchard" in result

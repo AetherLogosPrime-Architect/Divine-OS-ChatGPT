@@ -16,6 +16,8 @@ def _parser() -> argparse.ArgumentParser:
     sub = parser.add_subparsers(dest="command", required=True)
     from divineos.house import configure
     configure(sub)
+    link = sub.add_parser("link")
+    link.add_argument("--event", type=int)
     sub.add_parser("rest")
     bedtime = sub.add_parser("bedtime")
     bedtime.add_argument("action", choices=["walk", "dream"])
@@ -88,6 +90,11 @@ def _run(argv: list[str] | None = None) -> int:
         return 0
     select_desktop_history()
     runtime = Runtime()
+    if args.command == "link":
+        from divineos.linkage import build, read_event
+        result = build(runtime) if args.event is None else read_event(runtime, args.event)
+        print(json.dumps(result, ensure_ascii=False))
+        return int("failure" in result)
     if args.command in {"room", "study", "autobackup"}:
         from divineos.house import run
         print(run(runtime, args))

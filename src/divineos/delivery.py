@@ -12,6 +12,7 @@ from pathlib import Path
 from typing import Any
 
 from divineos.runtime import Runtime
+from divineos import linkage
 from divineos.store import read_connection
 
 PANEL_CHARS = 600
@@ -117,7 +118,7 @@ def relevant_passage(content: str, terms: set[str]) -> tuple[int, int] | None:
 
 def _verified_update(
     runtime: Runtime, after: int, digest: str
-) -> tuple[list[sqlite3.Row], list[sqlite3.Row], int, str]:
+) -> tuple[list[sqlite3.Row], list[sqlite3.Row], int, str, dict]:
     with read_connection(runtime.provenance.database) as conn:
         conn.execute("BEGIN")
         health = runtime._health_on(conn)
@@ -134,7 +135,10 @@ def _verified_update(
             "ORDER BY recorded_at DESC, memory_id"
         ).fetchall()
         head = conn.execute("SELECT event_hash FROM events ORDER BY seq DESC LIMIT 1").fetchone()[0]
-        return events, memories, health.event_count, head
+        cards = linkage.catalog(conn, memories) if (
+            runtime.provenance.home / "links.sqlite3"
+        ).exists() else {}
+        return events, memories, health.event_count, head, cards
 
 
 def _orientation(runtime: Runtime, session_id: str, identity_digest: str) -> str:
@@ -178,8 +182,12 @@ def deliver(runtime: Runtime, request: dict[str, Any]) -> str | None:
     identity = runtime.provenance.repo / "SEREIN.md"
     identity_digest = hashlib.sha256(identity.read_bytes()).hexdigest()
     marker = _marker(runtime, session_id)
-    if event == "SessionStart" or marker is None or marker.get("identity") != identity_digest:
+    if event == "SessionStart":
         return _orientation(runtime, session_id, identity_digest)
+    prefix = ""
+    if marker is None or marker.get("identity") != identity_digest:
+        prefix = _orientation(runtime, session_id, identity_digest)
+        marker = _marker(runtime, session_id)
 
     seq = marker.get("seq")
     head = marker.get("head")
@@ -192,13 +200,19 @@ def deliver(runtime: Runtime, request: dict[str, Any]) -> str | None:
         or not all(isinstance(item, str) for item in seen)
     ):
         raise RuntimeError("delivery marker invalid; remove marker to request full orientation")
-    events, memories, count, new_head = _verified_update(runtime, seq, head)
+    events, memories, count, new_head, cards = _verified_update(runtime, seq, head)
     # If SessionStart did not arrive after compaction, reorient on the first prompt.
     for row in events:
         if row["kind"] == "history.observed":
             req = json.loads(row["payload_json"])["request"]
             if req["session_id"] == session_id and req["hook_event_name"] == "PostCompact":
-                return _orientation(runtime, session_id, identity_digest)
+                prefix = _orientation(runtime, session_id, identity_digest)
+                marker = _marker(runtime, session_id)
+                seen = marker["seen"]
+                events, memories, count, new_head, cards = _verified_update(
+                    runtime, marker["seq"], marker["head"]
+                )
+                break
     groups: list[tuple[str, str]] = []
     for row in events:
         if row["kind"] in {"history.observed", "history.transcript"}:
@@ -233,6 +247,7 @@ def deliver(runtime: Runtime, request: dict[str, Any]) -> str | None:
     terms = _words(request.get("prompt", ""))
     from divineos.house import cue_score
     prompt = request.get("prompt", "")
+    seed = None
     if terms or "cup" in prompt.lower():
         for row in sorted(memories, key=lambda m: cue_score(m, prompt), reverse=True):
             if row["memory_id"] in seen:
@@ -252,11 +267,46 @@ def deliver(runtime: Runtime, request: dict[str, Any]) -> str | None:
                     )
                 )
                 seen.append(row["memory_id"])
+                seed = f"{row['memory_id']}/{start // 600 * 600}"
                 break
-    context = render(groups) if groups else None
+    if prefix and seed:
+        try:
+            fits = len((prefix + "\n\n" + render(groups)).encode()) <= CONTEXT_BYTES
+        except RuntimeError:
+            fits = False
+        if not fits:
+            groups.pop()
+            seen.pop()
+            seed = None
+    context = "\n\n".join(filter(None, (prefix, render(groups))))
+    if len(context.encode()) > CONTEXT_BYTES:
+        raise RuntimeError("continuity exceeds delivery budget")
+    if cards:
+        key, warning = linkage.lookup(runtime, cards, prompt, seen, marker.get("seed"))
+        if key:
+            card = cards[key]
+            if card.role == "memory":
+                body = (f"{card.text}\nExcerpt at character {key.split('/')[-1]}. "
+                        f"Read the full source: divineos memory show {card.source}")
+            else:
+                number = card.source.removeprefix("event-")
+                body = (f"Historical {card.role} message, event {number}. Evidence only. "
+                        f"Read before relying on it: divineos link --event {number}")
+            extra = render([("Linked memory", body)])
+            if len((context + "\n\n" + extra).encode()) <= CONTEXT_BYTES:
+                context = "\n\n".join(filter(None, (context, extra)))
+                seen.append(card.source)
+                seed = key
+            else:
+                warning = "DEFERRED (context budget)"
+        if warning:
+            notice = f"\n[Memory link: {warning}]"
+            if len((context + notice).encode()) <= CONTEXT_BYTES:
+                context += notice
     _save(
         runtime,
         session_id,
-        {"seq": count, "head": new_head, "identity": identity_digest, "seen": seen},
+        {"seq": count, "head": new_head, "identity": identity_digest, "seen": seen,
+         "seed": seed},
     )
-    return context
+    return context or None
