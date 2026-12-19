@@ -18,6 +18,7 @@ def _parser() -> argparse.ArgumentParser:
     configure(sub)
     link = sub.add_parser("link")
     link.add_argument("--event", type=int)
+    link.add_argument("--review", action="store_true")
     sub.add_parser("rest")
     bedtime = sub.add_parser("bedtime")
     bedtime.add_argument("action", choices=["walk", "dream"])
@@ -91,7 +92,12 @@ def _run(argv: list[str] | None = None) -> int:
     select_desktop_history()
     runtime = Runtime()
     if args.command == "link":
-        from divineos.linkage import build, read_event
+        from divineos.linkage import build, read_event, review
+        if args.review:
+            if args.event is None:
+                raise ValueError("Review needs --event NUMBER")
+            print(review(runtime, args.event, json.load(sys.stdin)))
+            return 0
         result = build(runtime) if args.event is None else read_event(runtime, args.event)
         print(json.dumps(result, ensure_ascii=False))
         return int("failure" in result)

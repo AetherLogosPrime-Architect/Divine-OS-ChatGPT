@@ -252,3 +252,34 @@ def test_link_failure_preserves_direct_delivery(state, monkeypatch):
                               session_id="synthetic-test-session",prompt="memory orchard"))
     assert "TIMEOUT" in result
     assert "memory 1 orchard" in result
+
+
+def test_link_review_checks_source_and_context(state):
+    from divineos.linkage import read_event, review
+
+    def say(text, session="one"):
+        state.record_observation(dict(hook_event_name="UserPromptSubmit", session_id=session,
+                                      cwd=str(REPO), prompt=text))
+        return state.health().event_count
+
+    say("Earlier detail")
+    say("Different context", "other")
+    seq = say("Check the source before making the claim.")
+    source = read_event(state, seq)
+    assert source["before"]["text"] == "Earlier detail"
+    judgment = dict(window=source["window"], role="user", quote="Check the source",
+                    decision="use", reason="Directly addresses attribution")
+    for bad in [dict(role="assistant"), dict(quote="Earlier detail"), dict(reason=" "),
+                dict(decision="maybe")]:
+        with pytest.raises(ValueError):
+            review(state, seq, judgment | bad)
+    assert state.health().event_count == seq
+    say("One more qualification")
+    with pytest.raises(ValueError, match="changed"):
+        review(state, seq, judgment)
+    updated = read_event(state, seq)
+    assert updated["after"]["text"] == "One more qualification"
+    review(state, seq, judgment | dict(window=updated["window"], decision="uncertain"))
+    assert state.health().healthy
+    with connect(state.provenance.database) as conn:
+        assert conn.execute("SELECT count(*) FROM events WHERE kind='link.reviewed'").fetchone()[0] == 1

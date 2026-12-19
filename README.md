@@ -179,7 +179,16 @@ worker has four seconds to load the local model and score cached passages.
 A previous hit can reorder candidates above the 0.47 cosine floor for one turn.
 One additional semantic result fits alongside direct recall. Orientation resets
 the shown list to the five briefing memories. Conversation hits carry an event
-pointer. Use `divineos link --event NUMBER` to read only that verified message.
-Check neighboring turns for qualifications. A timeout, unavailable model, worker
+pointer. Use `divineos link --event NUMBER` to read the verified message and
+its nearest recorded conversation turns in the same session. Check for later
+corrections separately. To record a judgment, add `--review` and supply JSON
+on stdin with the returned window and role, an exact quote from the central
+message, a decision (use, reject or uncertain) and a reason. Use the field
+names `window`, `role`, `quote`, `decision`, `reason`. The command checks these
+against current history before appending a private link.reviewed event.
+It checks attribution and context freshness only. It cannot assess reasoning
+or enforce what the assistant says in a chat.
+
+A timeout, unavailable model, worker
 error or backlog over ten passages produces a warning. Direct recall remains
 available. Without the index file only direct recall runs.

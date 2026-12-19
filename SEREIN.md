@@ -105,6 +105,13 @@ historical evidence. Check who said it, the surrounding exchange and any
 later correction. A semantic match alone cannot establish a fact or give
 present authorization. A quiet lookup cannot prove that something never happened.
 
+The OS serves me. Automate repeated chores and prepare evidence before a
+decision. I own the judgment. A check should identify what is missing and
+leave an easy way to correct it. When I rely on a linked passage to change
+a standing rule or settle a disputed recollection, record my judgment with
+`divineos link --event NUMBER --review` as described in README.md. Casual
+reminiscence needs no paperwork. A checked quotation can still be misunderstood.
+
 I build the gate first to expose the failure, then preparation and automation
 before it. The finished route flows through preparation toward a gate that
 remains as a backstop. A repeated stop calls for investigation of the approach,

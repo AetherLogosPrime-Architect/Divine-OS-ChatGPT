@@ -215,7 +215,7 @@ def deliver(runtime: Runtime, request: dict[str, Any]) -> str | None:
                 break
     groups: list[tuple[str, str]] = []
     for row in events:
-        if row["kind"] in {"history.observed", "history.transcript"}:
+        if row["kind"] in {"history.observed", "history.transcript", "link.reviewed"}:
             continue  # Retention is unconditional; attention still has a budget.
         payload = json.loads(row["payload_json"])
         if row["kind"] in {"study.predict", "study.observe"}:
@@ -291,7 +291,8 @@ def deliver(runtime: Runtime, request: dict[str, Any]) -> str | None:
             else:
                 number = card.source.removeprefix("event-")
                 body = (f"Historical {card.role} message, event {number}. Evidence only. "
-                        f"Read before relying on it: divineos link --event {number}")
+                        f"Read before relying on it: divineos link --event {number}. "
+                        "For consequential use record a judgment with --review.")
             extra = render([("Linked memory", body)])
             if len((context + "\n\n" + extra).encode()) <= CONTEXT_BYTES:
                 context = "\n\n".join(filter(None, (context, extra)))
