@@ -16,6 +16,11 @@ def _parser() -> argparse.ArgumentParser:
     sub = parser.add_subparsers(dest="command", required=True)
     from divineos.house import configure
     configure(sub)
+    recover = sub.add_parser("recover")
+    recover.add_argument("gate", choices=["delivery", "bedtime"])
+    recover.add_argument("session")
+    for field in ("reason", "authority", "repair"):
+        recover.add_argument("--" + field, required=True)
     link = sub.add_parser("link")
     link.add_argument("--event", type=int)
     link.add_argument("--review", action="store_true")
@@ -91,6 +96,10 @@ def _run(argv: list[str] | None = None) -> int:
         return 0
     select_desktop_history()
     runtime = Runtime()
+    if args.command == "recover":
+        from divineos.recovery import recover
+        print(recover(runtime, args.gate, args.session, args.reason, args.authority, args.repair))
+        return 0
     if args.command == "link":
         from divineos.linkage import build, read_event, review
         if args.review:

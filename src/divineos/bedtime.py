@@ -65,6 +65,9 @@ def begin(runtime, session, auto=False):
     with transaction(runtime.provenance.database) as conn:
         runtime._require_write_integrity(conn)
         kind, data = stage(conn, session)
+        from divineos.recovery import defer, passed
+        if not auto and kind in ("bedtime.due", "bedtime.sleep") and defer(conn, session, kind):
+            return None
         if kind == "new":
             append_event(conn, "bedtime.due", {"session": session})
             return GUIDE + session + ". Start the walk."
@@ -76,6 +79,7 @@ def begin(runtime, session, auto=False):
             raise ValueError("Unknown bedtime stage")
         if not auto:
             append_event(conn, "bedtime.used", {"session": session, "checkpoint": data["checkpoint"]})
+            passed(conn, session, "bedtime")
         return None
 
 

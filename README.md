@@ -160,6 +160,8 @@ directory outside Git. The automatic policy covers local snapshots only.
 
 ## Local memory linkage
 
+If a delivery cursor or bedtime gate traps the session, see [RECOVERY.md](RECOVERY.md).
+
 Install the linkage extra alongside the usual project extras with
 `uv sync --extra dev --extra linkage`. The worker expects the local Hugging Face
 snapshot of sentence-transformers/all-MiniLM-L6-v2 under

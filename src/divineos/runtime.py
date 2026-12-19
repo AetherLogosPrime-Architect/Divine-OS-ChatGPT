@@ -334,6 +334,13 @@ class Runtime:
                                 + ("HANDOFF REQUIRED: record a checkpoint",),
                             )
                         handoff_lines = briefing_handoff(conn)
+                        from divineos.recovery import outstanding
+                        pending = outstanding(conn)
+                        if pending:
+                            handoff_lines.append(
+                                f"Recovery pending ({len(pending)}). Investigate, repair and "
+                                f"verify normal operation. See RECOVERY.md. First gate: {pending[0][0]}"
+                            )
                         memories = conn.execute(
                             "SELECT text, evidence FROM memories WHERE active = 1 "
                             "ORDER BY recorded_at DESC, memory_id"

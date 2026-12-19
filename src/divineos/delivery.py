@@ -199,7 +199,7 @@ def deliver(runtime: Runtime, request: dict[str, Any]) -> str | None:
         or not isinstance(seen, list)
         or not all(isinstance(item, str) for item in seen)
     ):
-        raise RuntimeError("delivery marker invalid; remove marker to request full orientation")
+        raise RuntimeError("delivery marker invalid; see RECOVERY.md for verified reorientation")
     events, memories, count, new_head, cards = _verified_update(runtime, seq, head)
     # If SessionStart did not arrive after compaction, reorient on the first prompt.
     for row in events:
@@ -310,4 +310,13 @@ def deliver(runtime: Runtime, request: dict[str, Any]) -> str | None:
         {"seq": count, "head": new_head, "identity": identity_digest, "seen": seen,
          "seed": seed},
     )
+    from divineos.recovery import latest, passed
+    from divineos.store import transaction
+    with read_connection(runtime.provenance.database) as conn:
+        pending = latest(conn, session_id, "delivery")
+    if pending and pending[0] == "recovery.requested":
+        with transaction(runtime.provenance.database) as conn:
+            runtime._require_write_integrity(conn)
+            if latest(conn, session_id, "delivery")[2] == pending[2]:
+                passed(conn, session_id, "delivery")
     return context or None
