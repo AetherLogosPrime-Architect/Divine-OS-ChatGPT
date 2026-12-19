@@ -14,6 +14,8 @@ from divineos.runtime import Runtime
 def _parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="divineos")
     sub = parser.add_subparsers(dest="command", required=True)
+    from divineos.house import configure
+    configure(sub)
     sub.add_parser("rest")
     bedtime = sub.add_parser("bedtime")
     bedtime.add_argument("action", choices=["walk", "dream"])
@@ -73,6 +75,8 @@ def main(argv: list[str] | None = None) -> int:
 
 
 def _run(argv: list[str] | None = None) -> int:
+    from divineos.paths import select_desktop_history
+
     args = _parser().parse_args(argv)
     if args.command == "activation" and args.activation_command == "check":
         report = inspect_local_activation()
@@ -82,7 +86,12 @@ def _run(argv: list[str] | None = None) -> int:
         from divineos.bedtime import MENU
         print(MENU)
         return 0
+    select_desktop_history()
     runtime = Runtime()
+    if args.command in {"room", "study", "autobackup"}:
+        from divineos.house import run
+        print(run(runtime, args))
+        return 0
     if args.command == "bedtime":
         from divineos.bedtime import submit
         print(submit(runtime, args.session, args.action, args.file))

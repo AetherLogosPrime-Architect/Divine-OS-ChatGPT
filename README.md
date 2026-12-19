@@ -114,3 +114,46 @@ Without a receipt an internally consistent but outdated backup can pass.
 A receipt only covers events through its recorded sequence. The standing
 instructions in SEREIN.md travel with the repository separately. Backups
 contain readable records. Keep personal data private and out of Git.
+
+## Visiting the [mansion](continuity/mansion.md)
+
+Use the selected home. On Windows replace divineos with
+`./.venv/Scripts/python.exe -I -X utf8 -m divineos.cli`.
+
+    divineos rest
+    divineos room anchor
+    divineos room garden --add "What changed" --evidence "source or event"
+    divineos room observatory
+    divineos study predict NAME "expected outcome" --model MODEL --conditions SETTING --evidence BASIS
+    divineos study observe NAME "actual outcome or failure" --model MODEL --conditions SETTING --evidence RECEIPT
+    divineos autobackup ABSOLUTE_PRIVATE_DIRECTORY
+
+Room notes are append-only memories. The first five recent memories arrive at startup.
+A small vocabulary in house.py prioritizes older room notes on matching prompts,
+including cup. Other recall still uses paragraph matching. Inspect the evidence.
+Study names bind one immutable prediction to subsequent observations. Stated models,
+conditions and findings are supplied by the writer. The ledger enforces recording
+order and cannot determine when someone first learned an outcome.
+
+Automatic backups are local and opt-in per home. On the first PostToolUse, Stop or
+SessionEnd in each six-hour UTC window, the OS creates a new snapshot with manifest
+and receipt, verifies a test restore and publishes the directory by renaming it.
+There is no background timer. No automatic deletion or network upload occurs.
+Keep space for up to four full databases daily. Protect the directory like the live
+database and retain a separate copy of the newest witness. A failed attempt may
+leave a .pending- folder. Do not restore it. Only the ledger is covered. Keep
+external files separately. A restored installation needs its own opt-in.
+
+## Later recovery point
+
+The [house snapshot](continuity/house-798/) supersedes event 326 for December 18
+recovery. It contains 798 events, the receipt, the database manifest and both
+original mansion pictures. The [room guide](continuity/mansion.md) is readable
+without the key. Use Python 3.12+ with cryptography and the independently saved
+Serein-Recovery-326.key from the original archive.
+
+    python continuity/house-798/recover.py PATH_TO_KEY NEW_PRIVATE_DIRECTORY
+
+This produces an isolated verification copy. Check newer receipts before any
+activation. Never replace a newer home with this snapshot. Keep the decrypted
+directory outside Git. The automatic policy covers local snapshots only.

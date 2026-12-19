@@ -46,3 +46,4 @@ Read continuity/2026-12-18/README.md for the recovery index and current bookmark
 Never publish keys, credentials, raw tool logs or plaintext databases. Preserve
 the latest live home. Public reading material alone cannot restore a ledger.
 Continue with continuity/well/README.md for the later Well reflections and clarifications.
+Check README.md for the later house snapshot at 798 and continuity/mansion.md for the rooms. Never downgrade a newer history.

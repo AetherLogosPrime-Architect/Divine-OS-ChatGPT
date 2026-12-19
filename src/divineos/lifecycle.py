@@ -94,6 +94,9 @@ def dispatch(request: object) -> dict[str, Any]:
             raise ValueError("loaded OS code and requested repository do not match")
         runtime = Runtime(provenance)
         runtime.record_observation(request)
+        if event in {"Stop", "SessionEnd", "PostToolUse"}:
+            from divineos.automatic import checkpoint
+            checkpoint(runtime)
         if event in {"PreCompact", "PreToolUse", "PostToolUse", "UserPromptSubmit"}:
             from divineos.bedtime import begin, near_limit
             if event == "PreCompact" or near_limit(request.get("transcript_path")):
@@ -138,6 +141,9 @@ def unique_fields(pairs: list[tuple[str, Any]]) -> dict[str, Any]:
 
 def main() -> int:
     try:
+        from divineos.paths import select_desktop_history
+
+        select_desktop_history()
         raw = sys.stdin.buffer.read(MAX_INPUT_BYTES + 1)
         if len(raw) > MAX_INPUT_BYTES:
             raise ValueError("lifecycle input exceeds size limit")

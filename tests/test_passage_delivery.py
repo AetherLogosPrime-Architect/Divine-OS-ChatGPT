@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+from contextlib import closing
 import json
 import os
 import subprocess
@@ -90,7 +91,7 @@ class PassageDeliveryTests(unittest.TestCase):
             )
             self.assertEqual(read.returncode, 0, read.stderr)
             self.assertEqual(json.loads(read.stdout)["text"], original)
-            with connect(runtime.provenance.database) as conn:
+            with closing(connect(runtime.provenance.database)) as conn, conn:
                 conn.execute(
                     "UPDATE memories SET text = 'tampered' WHERE memory_id = ?", (memory_id,)
                 )

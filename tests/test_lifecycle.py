@@ -38,7 +38,8 @@ def state(tmp_path, monkeypatch):
 
 
 def invoke(event="SessionStart", source="startup", *, request=None):
-    command = CONFIG["hooks"][event][0]["hooks"][0]["command"]
+    hook = CONFIG["hooks"][event][0]["hooks"][0]
+    command = hook["commandWindows" if os.name == "nt" else "command"]
     payload = (
         request
         if request is not None
@@ -53,7 +54,7 @@ def invoke(event="SessionStart", source="startup", *, request=None):
     result = subprocess.run(
         command,
         shell=True,
-        cwd=REPO / "src",
+        cwd=REPO if os.name == "nt" else REPO / "src",
         env=os.environ.copy(),
         input=json.dumps(payload),
         text=True,
@@ -94,7 +95,10 @@ def test_prompt_hook_rechecks_state_and_blocks_tampering(state):
 
 def test_no_implicit_home_or_database_creation(tmp_path, monkeypatch):
     monkeypatch.delenv("DIVINEOS_HOME", raising=False)
+    # Never let the missing-home case opt into a real desktop installation.
+    monkeypatch.setenv("DIVINEOS_WITNESS", str(tmp_path / "unused.json"))
     assert invoke()["continue"] is False
+    monkeypatch.delenv("DIVINEOS_WITNESS")
     missing = tmp_path / "missing"
     monkeypatch.setenv("DIVINEOS_HOME", str(missing))
     result = invoke()
@@ -194,3 +198,20 @@ def test_wrong_repository_and_malformed_event_block(state, tmp_path):
     assert result["continue"] is False
     assert "do not match" in result["stopReason"]
     assert invoke(request=[])["continue"] is False
+
+def test_postcompact_without_start_reorients_once(state):
+    invoke()
+    assert invoke("PostCompact")["continue"]
+    result = invoke("UserPromptSubmit")
+    assert "Observe an actual host lifecycle event" in result["hookSpecificOutput"]["additionalContext"]
+    assert invoke("UserPromptSubmit") == {"continue": True}
+
+
+def test_auto_snapshot_on_real_command_route(state, tmp_path):
+    from divineos.automatic import enable
+    root = tmp_path / "copies"
+    enable(state, root)
+    request = dict(hook_event_name="Stop", cwd=str(REPO), session_id="fixture",
+                   last_assistant_message="test reply")
+    assert invoke("Stop", request=request)["continue"]
+    assert len(list(root.glob("*/witness.json"))) == 1

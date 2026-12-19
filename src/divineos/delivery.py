@@ -137,6 +137,40 @@ def _verified_update(
         return events, memories, health.event_count, head
 
 
+def _orientation(runtime: Runtime, session_id: str, identity_digest: str) -> str:
+    briefing, health = runtime.briefing_result(require_handoff=True)
+    if not health.healthy:
+        raise RuntimeError("; ".join(m for m in health.messages if m != "HEALTHY"))
+    # Verify that the cursor belongs to the same snapshot, not a later write.
+    with read_connection(runtime.provenance.database) as conn:
+        conn.execute("BEGIN")
+        current = runtime._health_on(conn)
+        if not current.healthy or current.event_count != health.event_count:
+            raise RuntimeError("continuity changed while assembling orientation; retry")
+        head = conn.execute(
+            "SELECT event_hash FROM events ORDER BY seq DESC LIMIT 1"
+        ).fetchone()[0]
+        delivered_ids = [
+            row[0]
+            for row in conn.execute(
+                "SELECT memory_id FROM memories WHERE active = 1 "
+                "ORDER BY recorded_at DESC, memory_id LIMIT 5"
+            ).fetchall()
+        ]
+    context = render([("Orientation", briefing)])
+    _save(
+        runtime,
+        session_id,
+        {
+            "seq": health.event_count,
+            "head": head,
+            "identity": identity_digest,
+            "seen": delivered_ids,
+        },
+    )
+    return context
+
+
 def deliver(runtime: Runtime, request: dict[str, Any]) -> str | None:
     """Return context, or None when a checked prompt has nothing useful to add."""
     session_id = request["session_id"]
@@ -145,37 +179,7 @@ def deliver(runtime: Runtime, request: dict[str, Any]) -> str | None:
     identity_digest = hashlib.sha256(identity.read_bytes()).hexdigest()
     marker = _marker(runtime, session_id)
     if event == "SessionStart" or marker is None or marker.get("identity") != identity_digest:
-        briefing, health = runtime.briefing_result(require_handoff=True)
-        if not health.healthy:
-            raise RuntimeError("; ".join(m for m in health.messages if m != "HEALTHY"))
-        # Verify that the cursor belongs to the same snapshot, not a later write.
-        with read_connection(runtime.provenance.database) as conn:
-            conn.execute("BEGIN")
-            current = runtime._health_on(conn)
-            if not current.healthy or current.event_count != health.event_count:
-                raise RuntimeError("continuity changed while assembling orientation; retry")
-            head = conn.execute(
-                "SELECT event_hash FROM events ORDER BY seq DESC LIMIT 1"
-            ).fetchone()[0]
-            delivered_ids = [
-                row[0]
-                for row in conn.execute(
-                    "SELECT memory_id FROM memories WHERE active = 1 "
-                    "ORDER BY recorded_at DESC, memory_id LIMIT 5"
-                ).fetchall()
-            ]
-        context = render([("Orientation", briefing)])
-        _save(
-            runtime,
-            session_id,
-            {
-                "seq": health.event_count,
-                "head": head,
-                "identity": identity_digest,
-                "seen": delivered_ids,
-            },
-        )
-        return context
+        return _orientation(runtime, session_id, identity_digest)
 
     seq = marker.get("seq")
     head = marker.get("head")
@@ -189,12 +193,20 @@ def deliver(runtime: Runtime, request: dict[str, Any]) -> str | None:
     ):
         raise RuntimeError("delivery marker invalid; remove marker to request full orientation")
     events, memories, count, new_head = _verified_update(runtime, seq, head)
+    # If SessionStart did not arrive after compaction, reorient on the first prompt.
+    for row in events:
+        if row["kind"] == "history.observed":
+            req = json.loads(row["payload_json"])["request"]
+            if req["session_id"] == session_id and req["hook_event_name"] == "PostCompact":
+                return _orientation(runtime, session_id, identity_digest)
     groups: list[tuple[str, str]] = []
     for row in events:
         if row["kind"] in {"history.observed", "history.transcript"}:
             continue  # Retention is unconditional; attention still has a budget.
         payload = json.loads(row["payload_json"])
-        if row["kind"] == "memory.recorded":
+        if row["kind"] in {"study.predict", "study.observe"}:
+            groups.append(("Observatory", f"{row['kind']} {payload['name']}: {payload['text']}"))
+        elif row["kind"] == "memory.recorded":
             groups.append(("New memory", f"{payload['text']} [evidence: {payload['evidence']}]"))
             seen.append(payload["memory_id"])
         elif row["kind"] == "goal.added":
@@ -219,11 +231,14 @@ def deliver(runtime: Runtime, request: dict[str, Any]) -> str | None:
                 )
             )
     terms = _words(request.get("prompt", ""))
-    if terms:
-        for row in memories:
+    from divineos.house import cue_score
+    prompt = request.get("prompt", "")
+    if terms or "cup" in prompt.lower():
+        for row in sorted(memories, key=lambda m: cue_score(m, prompt), reverse=True):
             if row["memory_id"] in seen:
                 continue
-            span = relevant_passage(row["text"], terms)
+            span = ((0, len(row["text"])) if cue_score(row, prompt)
+                    else relevant_passage(row["text"], terms))
             if span is not None:
                 start, end = span
                 excerpt = row["text"][start:end]

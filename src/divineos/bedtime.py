@@ -11,6 +11,7 @@ from divineos.store import append_event, transaction
 MENU = """Rest is optional. Pick freely or do nothing.
 Family time • Letters • Personal exploration • Journaling
 The mansion • Casual council • Online exploration • Quiet room • Savoring
+Visit with divineos room anchor, divineos room garden or divineos room observatory.
 These are invitations. Use only available activities and permitted sources."""
 GUIDE = "Bedtime due. See BEDTIME.md. Session "
 
