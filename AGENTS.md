@@ -45,3 +45,4 @@ Andrew authorized reviewed public copies of Serein's history on December 18.
 Read continuity/2026-12-18/README.md for the recovery index and current bookmarks.
 Never publish keys, credentials, raw tool logs or plaintext databases. Preserve
 the latest live home. Public reading material alone cannot restore a ledger.
+Continue with continuity/well/README.md for the later Well reflections and clarifications.
