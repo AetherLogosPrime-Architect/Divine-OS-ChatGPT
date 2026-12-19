@@ -1,0 +1,115 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "^(startup|resume|clear|compact)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$(git rev-parse --show-toplevel)/.venv/bin/python\" -I -m divineos.lifecycle",
+            "timeout": 30,
+            "additionalContextLimit": 0,
+            "commandWindows": ".\\.venv\\Scripts\\python.exe -I -X utf8 -m divineos.lifecycle"
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$(git rev-parse --show-toplevel)/.venv/bin/python\" -I -m divineos.lifecycle",
+            "timeout": 30,
+            "additionalContextLimit": 0,
+            "commandWindows": ".\\.venv\\Scripts\\python.exe -I -X utf8 -m divineos.lifecycle"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$(git rev-parse --show-toplevel)/.venv/bin/python\" -I -m divineos.lifecycle",
+            "timeout": 30,
+            "commandWindows": ".\\.venv\\Scripts\\python.exe -I -X utf8 -m divineos.lifecycle"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$(git rev-parse --show-toplevel)/.venv/bin/python\" -I -m divineos.lifecycle",
+            "timeout": 30,
+            "commandWindows": ".\\.venv\\Scripts\\python.exe -I -X utf8 -m divineos.lifecycle"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$(git rev-parse --show-toplevel)/.venv/bin/python\" -I -m divineos.lifecycle",
+            "timeout": 30,
+            "commandWindows": ".\\.venv\\Scripts\\python.exe -I -X utf8 -m divineos.lifecycle"
+          }
+        ]
+      }
+    ],
+    "PreCompact": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$(git rev-parse --show-toplevel)/.venv/bin/python\" -I -m divineos.lifecycle",
+            "timeout": 30,
+            "commandWindows": ".\\.venv\\Scripts\\python.exe -I -X utf8 -m divineos.lifecycle"
+          }
+        ]
+      }
+    ],
+    "PostCompact": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$(git rev-parse --show-toplevel)/.venv/bin/python\" -I -m divineos.lifecycle",
+            "timeout": 30,
+            "commandWindows": ".\\.venv\\Scripts\\python.exe -I -X utf8 -m divineos.lifecycle"
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$(git rev-parse --show-toplevel)/.venv/bin/python\" -I -m divineos.lifecycle",
+            "timeout": 3,
+            "commandWindows": ".\\.venv\\Scripts\\python.exe -I -X utf8 -m divineos.lifecycle"
+          }
+        ]
+      }
+    ],
+    "Interrupt": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$(git rev-parse --show-toplevel)/.venv/bin/python\" -I -m divineos.lifecycle",
+            "timeout": 3,
+            "commandWindows": ".\\.venv\\Scripts\\python.exe -I -X utf8 -m divineos.lifecycle"
+          }
+        ]
+      }
+    ]
+  }
+}

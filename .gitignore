@@ -1,0 +1,18 @@
+.venv/
+.divineos/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.pyc
+*.egg-info/
+
+# Keep recovery secrets and decrypted records out of Git
+*.key
+*.db
+*.db-*
+*.sqlite3
+*.sqlite3-*
+*.db.manifest.json
+*.pem
+.env
+.env.*
